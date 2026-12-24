@@ -1,0 +1,14 @@
+2026-12-23 22:04:49,509 | INFO | vaidh.phase5 | === Vaidh Phase 5 (Task 4 Part 1: Comparison & Claim Checks) Start ===
+2026-12-23 22:04:49,564 | INFO | vaidh.phase5 | Client A dynamic comparison: pet(status=partial_payment_asserted, amt=80000, date=missing) | v1(status=full_payment_asserted, amt=480000, date=2026-03-28) | v2(status=full_payment_asserted, amt=480000, date=2026-03-30)
+2026-12-23 22:04:49,575 | INFO | vaidh.phase5 |   [C01] decision=supported    | code=supported_as_party_assertion
+2026-12-23 22:04:49,575 | INFO | vaidh.phase5 |   [C02] decision=unsupported  | code=unsupported_attribution_party_vs_court
+2026-12-23 22:04:49,575 | INFO | vaidh.phase5 |   [C03] decision=supported    | code=supported_as_party_assertion
+2026-12-23 22:04:49,576 | INFO | vaidh.phase5 |   [C04] decision=unsupported  | code=date_mismatch_or_changed_text
+2026-12-23 22:04:49,576 | INFO | vaidh.phase5 |   [C05] decision=unsupported  | code=unsupported_missing_information
+2026-12-23 22:04:49,576 | INFO | vaidh.phase5 |   [C06] decision=supported    | code=supported_as_party_assertion
+2026-12-23 22:04:49,576 | INFO | vaidh.phase5 |   [C07] decision=unsupported  | code=wrong_matter_evidence_blocked
+2026-12-23 22:04:49,576 | INFO | vaidh.phase5 |   [C08] decision=unsupported  | code=unsupported_conflicting_accounts_disputed
+2026-12-23 22:04:49,576 | INFO | vaidh.phase5 |   [C09] decision=unsupported  | code=public_authority_does_not_establish_private_fact
+2026-12-23 22:04:49,577 | INFO | vaidh.phase5 | CLAIM EVAL (n=9): Accuracy=100.00% (9/9) | FAR=0.00% (0/6) | Supported accepted=3/3 | Counts={'supported': 3, 'unsupported': 6, 'needs_review': 0}
+2026-12-23 22:04:49,579 | INFO | vaidh.phase5 | Saved Phase 5 metrics in 0.07s
+2026-12-23 22:04:49,579 | INFO | vaidh.phase5 | === Vaidh Phase 5 Complete ===

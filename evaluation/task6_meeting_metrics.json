@@ -1,0 +1,522 @@
+{
+  "generated_at": "2026-12-23T17:14:33.987477+00:00",
+  "elapsed_seconds": 757.46,
+  "rss_ram_mib": 627.1,
+  "architecture_and_training": {
+    "base_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "num_parameters": 22717836,
+    "num_labels": 12,
+    "label_order": [
+      "OTHER",
+      "FACT",
+      "LEGAL_REFERENCE",
+      "LEGAL_INTERPRETATION",
+      "DOCUMENT_STATUS",
+      "ACTION_ITEM",
+      "DECISION",
+      "RECOMMENDATION",
+      "OPEN_QUESTION",
+      "RISK",
+      "SCHEDULED_EVENT",
+      "DEADLINE"
+    ],
+    "context_strategy": "Segment A: SPEAKER + target SPAN | Segment B: PREV turn tail (110 chars) + NEXT turn head (110 chars) (truncation='only_second', max_length=128)",
+    "baseline_explanation": "Identical MiniLM-L6 architecture with freshly initialized random 12-label linear classification head before any gradient update.",
+    "hyperparams": {
+      "epochs": 4,
+      "batch_size": 64,
+      "lr": 0.00015,
+      "weight_decay": 0.01,
+      "seed": 42,
+      "unfreeze_top_layers": 2,
+      "trainable_params": 3701388,
+      "total_params": 22717836,
+      "class_weights": "sqrt_inverse_freq_clipped_0.5_2.5"
+    },
+    "selected_epoch_on_dev": 4,
+    "best_dev_macro_f1": 0.7721
+  },
+  "split_counts": {
+    "train_meetings": 80,
+    "train_spans": 3893,
+    "dev_meetings": 10,
+    "dev_spans": 316,
+    "public_eval_meetings": 10,
+    "public_eval_spans": 337,
+    "client_a_in_train_or_dev": false
+  },
+  "epoch_logs": [
+    {
+      "epoch": 1,
+      "train_loss": 2.2777,
+      "dev_macro_f1": 0.2128,
+      "dev_micro_accuracy": 0.2468,
+      "epoch_seconds": 156.8,
+      "rss_ram_mib": 783.8
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.4551,
+      "dev_macro_f1": 0.6313,
+      "dev_micro_accuracy": 0.6361,
+      "epoch_seconds": 234.7,
+      "rss_ram_mib": 466.3
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7749,
+      "dev_macro_f1": 0.754,
+      "dev_micro_accuracy": 0.75,
+      "epoch_seconds": 198.1,
+      "rss_ram_mib": 496.8
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.5053,
+      "dev_macro_f1": 0.7721,
+      "dev_micro_accuracy": 0.769,
+      "epoch_seconds": 155.7,
+      "rss_ram_mib": 542.8
+    }
+  ],
+  "public_eval_comparison": {
+    "baseline_macro_f1": 0.0591,
+    "trained_macro_f1": 0.7701,
+    "macro_f1_delta": 0.711,
+    "baseline_micro_accuracy": 0.1098,
+    "trained_micro_accuracy": 0.7626,
+    "baseline": {
+      "span_count": 337,
+      "macro_f1": 0.0591,
+      "macro_f1_percent": 5.91,
+      "micro_accuracy": 0.1098,
+      "micro_accuracy_percent": 10.98,
+      "per_class": [
+        {
+          "id": 0,
+          "label": "OTHER",
+          "tp": 0,
+          "fp": 0,
+          "fn": 34,
+          "support": 34,
+          "predicted": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": 1,
+          "label": "FACT",
+          "tp": 0,
+          "fp": 0,
+          "fn": 41,
+          "support": 41,
+          "predicted": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": 2,
+          "label": "LEGAL_REFERENCE",
+          "tp": 9,
+          "fp": 125,
+          "fn": 7,
+          "support": 16,
+          "predicted": 134,
+          "precision": 0.0672,
+          "recall": 0.5625,
+          "f1": 0.12
+        },
+        {
+          "id": 3,
+          "label": "LEGAL_INTERPRETATION",
+          "tp": 0,
+          "fp": 14,
+          "fn": 13,
+          "support": 13,
+          "predicted": 14,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": 4,
+          "label": "DOCUMENT_STATUS",
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "support": 16,
+          "predicted": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": 5,
+          "label": "ACTION_ITEM",
+          "tp": 18,
+          "fp": 48,
+          "fn": 40,
+          "support": 58,
+          "predicted": 66,
+          "precision": 0.2727,
+          "recall": 0.3103,
+          "f1": 0.2903
+        },
+        {
+          "id": 6,
+          "label": "DECISION",
+          "tp": 7,
+          "fp": 70,
+          "fn": 30,
+          "support": 37,
+          "predicted": 77,
+          "precision": 0.0909,
+          "recall": 0.1892,
+          "f1": 0.1228
+        },
+        {
+          "id": 7,
+          "label": "RECOMMENDATION",
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "support": 45,
+          "predicted": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": 8,
+          "label": "OPEN_QUESTION",
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "support": 24,
+          "predicted": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "id": 9,
+          "label": "RISK",
+          "tp": 1,
+          "fp": 5,
+          "fn": 13,
+          "support": 14,
+          "predicted": 6,
+          "precision": 0.1667,
+          "recall": 0.0714,
+          "f1": 0.1
+        },
+        {
+          "id": 10,
+          "label": "SCHEDULED_EVENT",
+          "tp": 2,
+          "fp": 35,
+          "fn": 14,
+          "support": 16,
+          "predicted": 37,
+          "precision": 0.0541,
+          "recall": 0.125,
+          "f1": 0.0755
+        },
+        {
+          "id": 11,
+          "label": "DEADLINE",
+          "tp": 0,
+          "fp": 3,
+          "fn": 23,
+          "support": 23,
+          "predicted": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "top_confusions": [
+        {
+          "true_label": "RECOMMENDATION",
+          "predicted_label": "LEGAL_REFERENCE",
+          "count": 19
+        },
+        {
+          "true_label": "FACT",
+          "predicted_label": "DECISION",
+          "count": 18
+        },
+        {
+          "true_label": "ACTION_ITEM",
+          "predicted_label": "LEGAL_REFERENCE",
+          "count": 17
+        },
+        {
+          "true_label": "DECISION",
+          "predicted_label": "LEGAL_REFERENCE",
+          "count": 17
+        },
+        {
+          "true_label": "DEADLINE",
+          "predicted_label": "LEGAL_REFERENCE",
+          "count": 16
+        },
+        {
+          "true_label": "ACTION_ITEM",
+          "predicted_label": "DECISION",
+          "count": 16
+        },
+        {
+          "true_label": "OTHER",
+          "predicted_label": "LEGAL_REFERENCE",
+          "count": 14
+        },
+        {
+          "true_label": "OPEN_QUESTION",
+          "predicted_label": "LEGAL_REFERENCE",
+          "count": 14
+        },
+        {
+          "true_label": "OTHER",
+          "predicted_label": "DECISION",
+          "count": 10
+        },
+        {
+          "true_label": "RECOMMENDATION",
+          "predicted_label": "ACTION_ITEM",
+          "count": 10
+        }
+      ]
+    },
+    "trained": {
+      "span_count": 337,
+      "macro_f1": 0.7701,
+      "macro_f1_percent": 77.01,
+      "micro_accuracy": 0.7626,
+      "micro_accuracy_percent": 76.26,
+      "per_class": [
+        {
+          "id": 0,
+          "label": "OTHER",
+          "tp": 25,
+          "fp": 18,
+          "fn": 9,
+          "support": 34,
+          "predicted": 43,
+          "precision": 0.5814,
+          "recall": 0.7353,
+          "f1": 0.6494
+        },
+        {
+          "id": 1,
+          "label": "FACT",
+          "tp": 15,
+          "fp": 6,
+          "fn": 26,
+          "support": 41,
+          "predicted": 21,
+          "precision": 0.7143,
+          "recall": 0.3659,
+          "f1": 0.4839
+        },
+        {
+          "id": 2,
+          "label": "LEGAL_REFERENCE",
+          "tp": 16,
+          "fp": 3,
+          "fn": 0,
+          "support": 16,
+          "predicted": 19,
+          "precision": 0.8421,
+          "recall": 1.0,
+          "f1": 0.9143
+        },
+        {
+          "id": 3,
+          "label": "LEGAL_INTERPRETATION",
+          "tp": 10,
+          "fp": 2,
+          "fn": 3,
+          "support": 13,
+          "predicted": 12,
+          "precision": 0.8333,
+          "recall": 0.7692,
+          "f1": 0.8
+        },
+        {
+          "id": 4,
+          "label": "DOCUMENT_STATUS",
+          "tp": 12,
+          "fp": 11,
+          "fn": 4,
+          "support": 16,
+          "predicted": 23,
+          "precision": 0.5217,
+          "recall": 0.75,
+          "f1": 0.6154
+        },
+        {
+          "id": 5,
+          "label": "ACTION_ITEM",
+          "tp": 49,
+          "fp": 6,
+          "fn": 9,
+          "support": 58,
+          "predicted": 55,
+          "precision": 0.8909,
+          "recall": 0.8448,
+          "f1": 0.8673
+        },
+        {
+          "id": 6,
+          "label": "DECISION",
+          "tp": 23,
+          "fp": 7,
+          "fn": 14,
+          "support": 37,
+          "predicted": 30,
+          "precision": 0.7667,
+          "recall": 0.6216,
+          "f1": 0.6866
+        },
+        {
+          "id": 7,
+          "label": "RECOMMENDATION",
+          "tp": 40,
+          "fp": 13,
+          "fn": 5,
+          "support": 45,
+          "predicted": 53,
+          "precision": 0.7547,
+          "recall": 0.8889,
+          "f1": 0.8163
+        },
+        {
+          "id": 8,
+          "label": "OPEN_QUESTION",
+          "tp": 15,
+          "fp": 5,
+          "fn": 9,
+          "support": 24,
+          "predicted": 20,
+          "precision": 0.75,
+          "recall": 0.625,
+          "f1": 0.6818
+        },
+        {
+          "id": 9,
+          "label": "RISK",
+          "tp": 13,
+          "fp": 6,
+          "fn": 1,
+          "support": 14,
+          "predicted": 19,
+          "precision": 0.6842,
+          "recall": 0.9286,
+          "f1": 0.7879
+        },
+        {
+          "id": 10,
+          "label": "SCHEDULED_EVENT",
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "support": 16,
+          "predicted": 16,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "id": 11,
+          "label": "DEADLINE",
+          "tp": 23,
+          "fp": 3,
+          "fn": 0,
+          "support": 23,
+          "predicted": 26,
+          "precision": 0.8846,
+          "recall": 1.0,
+          "f1": 0.9388
+        }
+      ],
+      "top_confusions": [
+        {
+          "true_label": "FACT",
+          "predicted_label": "DOCUMENT_STATUS",
+          "count": 10
+        },
+        {
+          "true_label": "DECISION",
+          "predicted_label": "OTHER",
+          "count": 7
+        },
+        {
+          "true_label": "OPEN_QUESTION",
+          "predicted_label": "RECOMMENDATION",
+          "count": 7
+        },
+        {
+          "true_label": "OTHER",
+          "predicted_label": "DECISION",
+          "count": 5
+        },
+        {
+          "true_label": "ACTION_ITEM",
+          "predicted_label": "OTHER",
+          "count": 5
+        },
+        {
+          "true_label": "FACT",
+          "predicted_label": "OTHER",
+          "count": 4
+        },
+        {
+          "true_label": "DOCUMENT_STATUS",
+          "predicted_label": "FACT",
+          "count": 3
+        },
+        {
+          "true_label": "FACT",
+          "predicted_label": "DEADLINE",
+          "count": 3
+        },
+        {
+          "true_label": "DECISION",
+          "predicted_label": "ACTION_ITEM",
+          "count": 3
+        },
+        {
+          "true_label": "LEGAL_INTERPRETATION",
+          "predicted_label": "RISK",
+          "count": 3
+        }
+      ]
+    }
+  },
+  "client_a_minutes_summary": {
+    "section_counts": {
+      "facts_and_statements": 4,
+      "legal_references": 0,
+      "legal_interpretations": 2,
+      "document_status": 5,
+      "decisions": 8,
+      "pending_actions": 12,
+      "tentative_suggestions_not_tasks": 5,
+      "open_questions": 0,
+      "risks": 1,
+      "scheduled_events": 0,
+      "deadlines": 4
+    },
+    "safeguard_checks": {
+      "m09_unassigned_certificate_check": true,
+      "m10_demand_letter_not_active_task": true
+    }
+  },
+  "checkpoints": {
+    "baseline": "models/meeting_classifier/baseline/",
+    "trained": "models/meeting_classifier/trained/"
+  }
+}

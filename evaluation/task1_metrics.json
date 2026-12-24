@@ -1,0 +1,398 @@
+{
+  "generated_at": "2026-12-21T16:49:41.926092+00:00",
+  "elapsed_seconds": 121.1,
+  "peak_or_final_rss_mib": 526.7,
+  "registry_summary": {
+    "logical_document_versions": 9,
+    "unique_document_ids": 8,
+    "duplicate_aliases_recorded": 1,
+    "by_scope": {
+      "shared_public": 4,
+      "matter-a": 3,
+      "matter-b": 2
+    }
+  },
+  "duplicate_check": {
+    "alias_file": "data/raw_pdfs/statute_contract_source_hi_duplicate.pdf",
+    "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+    "decision": "duplicate_of_existing",
+    "matched_primary": "data/raw_pdfs/statute_contract_source_hi.pdf",
+    "matched_document_id": "statute-contract-source-hi"
+  },
+  "ocr_evaluation": [
+    {
+      "document_id": "controlled-ocr-en",
+      "source_file": "data/raw_pdfs/controlled_ocr_en_scan.pdf",
+      "language": "en",
+      "extraction_method": "ocr_easyocr",
+      "ocr_meta": {
+        "engine": "easyocr",
+        "languages": [
+          "en"
+        ],
+        "gpu": false,
+        "detections": 8,
+        "mean_confidence": 0.7549
+      },
+      "cer_exact_linebreaks": {
+        "normalization": "NFC + CRLF->LF + strip",
+        "reference_length": 318,
+        "prediction_length": 318,
+        "edit_distance": 2,
+        "replacements": 2,
+        "deletions": 0,
+        "insertions": 0,
+        "cer": 0.006289,
+        "cer_percent": 0.63
+      },
+      "cer_whitespace_normalized": {
+        "normalization": "NFC + CRLF->LF + strip + collapse_ws",
+        "reference_length": 318,
+        "prediction_length": 318,
+        "edit_distance": 1,
+        "replacements": 1,
+        "deletions": 0,
+        "insertions": 0,
+        "cer": 0.003145,
+        "cer_percent": 0.31
+      },
+      "critical_token_preservation": {
+        "total_critical_tokens": 7,
+        "preserved_count": 7,
+        "all_preserved": true,
+        "checks": {
+          "numeric_tokens": {
+            "004": true,
+            "2026": true,
+            "480,000": true,
+            "80,000": true
+          },
+          "reference_ids": {
+            "OCR-2026-004": true
+          },
+          "negation_tokens": {
+            "NOT": true,
+            "not": true
+          }
+        },
+        "missing": []
+      },
+      "reference_text": "SYNTHETIC OCR EXERCISE\nThis is a controlled assessment page, not a court record.\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000.\nThe amount received was INR 80,000. The invoice has NOT been fully paid.\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this page.\n",
+      "extracted_text": "SYNTHETIC OCR EXERCISE\nThis is a controlled assessment page, not a court record.\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000.\nThe amount received was INR 80,000. The invoice has NOT been fully paid.\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this\npage:"
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "source_file": "data/raw_pdfs/controlled_ocr_hi_scan.pdf",
+      "language": "hi",
+      "extraction_method": "ocr_easyocr",
+      "ocr_meta": {
+        "engine": "easyocr",
+        "languages": [
+          "hi",
+          "en"
+        ],
+        "gpu": false,
+        "detections": 9,
+        "mean_confidence": 0.5906
+      },
+      "cer_exact_linebreaks": {
+        "normalization": "NFC + CRLF->LF + strip",
+        "reference_length": 307,
+        "prediction_length": 308,
+        "edit_distance": 30,
+        "replacements": 29,
+        "deletions": 0,
+        "insertions": 1,
+        "cer": 0.09772,
+        "cer_percent": 9.77
+      },
+      "cer_whitespace_normalized": {
+        "normalization": "NFC + CRLF->LF + strip + collapse_ws",
+        "reference_length": 307,
+        "prediction_length": 308,
+        "edit_distance": 30,
+        "replacements": 29,
+        "deletions": 0,
+        "insertions": 1,
+        "cer": 0.09772,
+        "cer_percent": 9.77
+      },
+      "critical_token_preservation": {
+        "total_critical_tokens": 6,
+        "preserved_count": 1,
+        "all_preserved": false,
+        "checks": {
+          "numeric_tokens": {
+            "004": false,
+            "2026": false,
+            "4,80,000": false,
+            "80,000": false
+          },
+          "reference_ids": {
+            "OCR-2026-004": false
+          },
+          "negation_tokens": {
+            "नहीं": true
+          }
+        },
+        "missing": [
+          {
+            "category": "numeric_tokens",
+            "token": "004"
+          },
+          {
+            "category": "numeric_tokens",
+            "token": "2026"
+          },
+          {
+            "category": "numeric_tokens",
+            "token": "4,80,000"
+          },
+          {
+            "category": "numeric_tokens",
+            "token": "80,000"
+          },
+          {
+            "category": "reference_ids",
+            "token": "OCR-2026-004"
+          }
+        ]
+      },
+      "reference_text": "कृत्रिम ओसीआर अभ्यास\nयह केवल मूल्यांकन के लिए बनाया गया पृष्ठ है। यह किसी अदालत का दस्तावेज नहीं है।\nचालान संख्या: OCR-2026-004। कुल चालान राशि: 4,80,000 रुपये।\nप्राप्त राशि 80,000 रुपये है। चालान का पूरा भुगतान नहीं हुआ है।\nभुगतान की तारीख दर्ज नहीं है। पाठ साफ करते समय राशि और नहीं शब्द को सुरक्षित रखें।\n",
+      "extracted_text": "कृत्रिम ओसीआर अभ्यास\nयह केवल मूल्यांकन के लिए बनाया गया पृष्ठ हैI यह किसी अदालत का दस्तावेज नहीं है|\nचालान संख्याः OCR २O२६-००४| कुल चालान राशिः ४,८०,००० रुपये|\nप्राप्त राशि ८०,००० रुपये है| चालान का पूरा भुगतान नहीं हुआ है|\nभुगतान की तारीख दर्ज नहीं है| पाठ सा़फ करते समय राशि और नहीं शब्द को सुरक्षित रखें|"
+    }
+  ],
+  "ner_evaluation": {
+    "matching_rule": "exact_span_text_and_label_multiset",
+    "sample_documents": 5,
+    "gold_entity_count": 45,
+    "predicted_entity_count": 45,
+    "overall": {
+      "tp": 44,
+      "fp": 1,
+      "fn": 1,
+      "support": 45,
+      "predicted": 45,
+      "precision": 0.9778,
+      "recall": 0.9778,
+      "f1": 0.9778
+    },
+    "per_class": {
+      "AMOUNT": {
+        "tp": 18,
+        "fp": 1,
+        "fn": 1,
+        "support": 19,
+        "predicted": 19,
+        "precision": 0.9474,
+        "recall": 0.9474,
+        "f1": 0.9474
+      },
+      "DATE": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "support": 7,
+        "predicted": 7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "LEGAL_REF": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "support": 5,
+        "predicted": 5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "PERSON": {
+        "tp": 14,
+        "fp": 0,
+        "fn": 0,
+        "support": 14,
+        "predicted": 14,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "false_positives": [
+      {
+        "doc": "matter-b-response@v1#p1",
+        "label": "AMOUNT",
+        "text": "INR\n480,000",
+        "count": 1
+      }
+    ],
+    "false_negatives": [
+      {
+        "doc": "matter-b-response@v1#p1",
+        "label": "AMOUNT",
+        "text": "INR 480,000",
+        "count": 1
+      }
+    ]
+  },
+  "corpus_chunking_summary": {
+    "source_documents": 244,
+    "unique_document_ids": 244,
+    "source_words": 1000000,
+    "total_chunks": 5845,
+    "total_chunk_words_including_overlap": 1078645,
+    "verified_exact_offsets": 5845,
+    "offset_mismatches": 0,
+    "documents_by_type": {
+      "judgment": 241,
+      "statutory_extract": 3
+    },
+    "chunks_by_type": {
+      "judgment": 5811,
+      "statutory_extract": 34
+    },
+    "chunking_params": {
+      "target_words": 200,
+      "max_words": 260,
+      "overlap_words": 35,
+      "recleaned": false
+    },
+    "chunks_file": "chunks.jsonl"
+  },
+  "extracted_pages_summary": [
+    {
+      "document_id": "statute-contract-extract-source",
+      "version_id": "download-snapshot",
+      "matter_id": null,
+      "scope": "shared_public",
+      "source_file": "data/raw_pdfs/statute-contract_source_en.pdf",
+      "page": 31,
+      "language": "en",
+      "selected_method": "native_pdf",
+      "corruption_reasons": [],
+      "chars": 4671,
+      "entity_count": 12,
+      "negation_count": 14
+    },
+    {
+      "document_id": "statute-contract-source-hi",
+      "version_id": "download-snapshot",
+      "matter_id": null,
+      "scope": "shared_public",
+      "source_file": "data/raw_pdfs/statute_contract_source_hi.pdf",
+      "page": 2,
+      "language": "hi",
+      "selected_method": "ocr_easyocr",
+      "corruption_reasons": [
+        "corrupted_devanagari_initial_matras (39/591 words = 6.6%)",
+        "corrupted_devanagari_detached_virama (74/205 = 36.1%)"
+      ],
+      "chars": 2776,
+      "entity_count": 0,
+      "negation_count": 5
+    },
+    {
+      "document_id": "controlled-ocr-en",
+      "version_id": "v1",
+      "matter_id": null,
+      "scope": "shared_public",
+      "source_file": "data/raw_pdfs/controlled_ocr_en_scan.pdf",
+      "page": 1,
+      "language": "en",
+      "selected_method": "ocr_easyocr",
+      "corruption_reasons": [
+        "missing_or_tiny_text_layer (non_ws=0, images=1)"
+      ],
+      "chars": 318,
+      "entity_count": 2,
+      "negation_count": 3
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "version_id": "v1",
+      "matter_id": null,
+      "scope": "shared_public",
+      "source_file": "data/raw_pdfs/controlled_ocr_hi_scan.pdf",
+      "page": 1,
+      "language": "hi",
+      "selected_method": "ocr_easyocr",
+      "corruption_reasons": [
+        "missing_or_tiny_text_layer (non_ws=0, images=1)"
+      ],
+      "chars": 308,
+      "entity_count": 2,
+      "negation_count": 4
+    },
+    {
+      "document_id": "matter-a-petition",
+      "version_id": "v1",
+      "matter_id": "matter-a",
+      "scope": "private_client",
+      "source_file": "data/matters/matter-a/petition.pdf",
+      "page": 1,
+      "language": "en",
+      "selected_method": "native_pdf",
+      "corruption_reasons": [],
+      "chars": 1014,
+      "entity_count": 10,
+      "negation_count": 5
+    },
+    {
+      "document_id": "matter-a-response",
+      "version_id": "v1",
+      "matter_id": "matter-a",
+      "scope": "private_client",
+      "source_file": "data/matters/matter-a/response_v1.pdf",
+      "page": 1,
+      "language": "en",
+      "selected_method": "native_pdf",
+      "corruption_reasons": [],
+      "chars": 856,
+      "entity_count": 7,
+      "negation_count": 2
+    },
+    {
+      "document_id": "matter-a-response",
+      "version_id": "v2",
+      "matter_id": "matter-a",
+      "scope": "private_client",
+      "source_file": "data/matters/matter-a/response_v2.pdf",
+      "page": 1,
+      "language": "en",
+      "selected_method": "native_pdf",
+      "corruption_reasons": [],
+      "chars": 970,
+      "entity_count": 9,
+      "negation_count": 3
+    },
+    {
+      "document_id": "matter-b-note",
+      "version_id": "v1",
+      "matter_id": "matter-b",
+      "scope": "private_client",
+      "source_file": "data/matters/matter-b/private_note.pdf",
+      "page": 1,
+      "language": "en",
+      "selected_method": "native_pdf",
+      "corruption_reasons": [],
+      "chars": 564,
+      "entity_count": 9,
+      "negation_count": 2
+    },
+    {
+      "document_id": "matter-b-response",
+      "version_id": "v1",
+      "matter_id": "matter-b",
+      "scope": "private_client",
+      "source_file": "data/matters/matter-b/response.pdf",
+      "page": 1,
+      "language": "en",
+      "selected_method": "native_pdf",
+      "corruption_reasons": [],
+      "chars": 494,
+      "entity_count": 7,
+      "negation_count": 3
+    }
+  ]
+}

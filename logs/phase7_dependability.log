@@ -1,0 +1,11 @@
+2026-12-23 22:49:58,165 | INFO | vaidh.phase7 | === Vaidh Phase 7 (Task 5: Dependability & Performance) Start ===
+2026-12-23 22:49:58,255 | INFO | vaidh.phase7 | Client isolation matrix: 9/9 PASSED
+2026-12-23 22:49:58,256 | INFO | vaidh.phase7 | Versioning check passed=True (v1=2026-03-28 -> v2=2026-03-30, pet=missing)
+2026-12-23 22:49:58,256 | INFO | vaidh.phase7 | Benchmarking BEFORE (unoptimized stateless reload + FAISS overscan, 1 full sweep of Q01-Q10)...
+2026-12-23 22:50:21,536 | INFO | vaidh.phase7 | BEFORE: mean=2306.2 ms, median=636.0 ms, total=23.06 s, peak_ram=1242.8 MiB | Doc R@5=0.9500 MRR@5=0.8250
+2026-12-23 22:50:21,536 | INFO | vaidh.phase7 | Benchmarking AFTER #1 (persistent engine + resident encoder + masked matmul, 3 repeats of Q01-Q10, no query cache)...
+2026-12-23 22:50:23,731 | INFO | vaidh.phase7 | AFTER #1 (uncached): mean=56.6 ms (-97.5%), median=52.4 ms, peak_ram=967.5 MiB | Doc R@5=0.9500 MRR@5=0.8250
+2026-12-23 22:50:24,344 | INFO | vaidh.phase7 | AFTER #2 (warm ScopedCache): mean=0.010 ms, median=0.010 ms
+2026-12-23 22:50:24,636 | INFO | vaidh.phase7 | Failure simulations: all_safe=True (7/7 scenarios)
+2026-12-23 22:50:24,679 | INFO | vaidh.phase7 | Saved Phase 7 report to D:\Kanpur\Applied_AI_Student_Pack(5)\vaidh\evaluation\task7_dependability_metrics.json (elapsed=26.52s)
+2026-12-23 22:50:24,679 | INFO | vaidh.phase7 | === Vaidh Phase 7 Complete ===

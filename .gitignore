@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets / local config
+.env
+*.key
+
+# Temporary / OS files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Streamlit local cache
+.streamlit/secrets.toml
+
+# Large regenerable binary artifacts / model weights (included in submission ZIP; reproducible via scripts/)
+models/meeting_classifier/*/model.safetensors
+artifacts/chunks.jsonl
+artifacts/indexes/*.pkl
+artifacts/indexes/*.index
+artifacts/indexes/*.npy
+

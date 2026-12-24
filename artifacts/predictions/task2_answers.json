@@ -1,0 +1,1271 @@
+{
+  "generated_at": "2026-12-21T17:49:46.070746+00:00",
+  "q10_derived_question": {
+    "document_id": "matter-a-petition",
+    "version_id": "v1",
+    "matter_id": "matter-a",
+    "page": 1,
+    "derived_question": "Under Indian law, whether a disputed no-dues certiﬁcate prevents further payment claims or arbitration — including supporting and limiting material?",
+    "rule_used": "extracted_research_request_clause",
+    "source_offset_start": 744,
+    "source_offset_end": 828,
+    "source_sentence": "whether a disputed no-dues certiﬁcate prevents further\npayment claims or arbitration"
+  },
+  "answers": [
+    {
+      "query_id": "Q01",
+      "input_type": "question",
+      "question_used": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": "2005-12-31",
+        "document_type": null
+      },
+      "method": "hybrid",
+      "answer": {
+        "query": "What limit does Section 74 place on compensation for a contractual penalty?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for. [1] Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74. [1] 74 reasonable compensation not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved. [2] 74 reasonable compensation not exceeding the penalty stipulated for. [3] In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case. [3]",
+        "sentences": [
+          {
+            "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+            "citation_id": 1,
+            "document_id": "sc-26aa2adfaf277f30",
+            "chunk_id": "sc-26aa2adfaf277f30::c0008",
+            "offset_start": 7616,
+            "offset_end": 7778,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.571
+          },
+          {
+            "text": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+            "citation_id": 1,
+            "document_id": "sc-26aa2adfaf277f30",
+            "chunk_id": "sc-26aa2adfaf277f30::c0008",
+            "offset_start": 8669,
+            "offset_end": 8799,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.571
+          },
+          {
+            "text": "74 reasonable compensation not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved.",
+            "citation_id": 2,
+            "document_id": "sc-7e4e483983b04ca5",
+            "chunk_id": "sc-7e4e483983b04ca5::c0010",
+            "offset_start": 11674,
+            "offset_end": 11991,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.571
+          },
+          {
+            "text": "74 reasonable compensation not exceeding the penalty stipulated for.",
+            "citation_id": 3,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0056",
+            "offset_start": 60242,
+            "offset_end": 60310,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.429
+          },
+          {
+            "text": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case.",
+            "citation_id": 3,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0056",
+            "offset_start": 60311,
+            "offset_end": 60509,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.429
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "sc-26aa2adfaf277f30::c0008",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "court": "Supreme Court of India",
+            "decision_date": "1969-08-19",
+            "document_type": "judgment",
+            "offset_start": 7616,
+            "offset_end": 7778,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 3
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "sc-7e4e483983b04ca5::c0010",
+            "document_id": "sc-7e4e483983b04ca5",
+            "title": "Maula Bux vs Union Of India",
+            "court": "Supreme Court of India",
+            "decision_date": "1969-08-19",
+            "document_type": "judgment",
+            "offset_start": 11674,
+            "offset_end": 11991,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 6
+          },
+          {
+            "citation_id": 3,
+            "chunk_id": "sc-2438a5933b0f5db1::c0056",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "court": "Supreme Court of India",
+            "decision_date": "2003-04-17",
+            "document_type": "judgment",
+            "offset_start": 60242,
+            "offset_end": 60310,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 2
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.714,
+          "top_dense_score": 0.5986
+        }
+      }
+    },
+    {
+      "query_id": "Q02",
+      "input_type": "question",
+      "question_used": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": "2005-12-31",
+        "document_type": null
+      },
+      "method": "hybrid",
+      "answer": {
+        "query": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him. [1] Under Section 73, when a contract has been broken, the party who suffers by such breach is entitled to receive compensation for any loss caused to him which the parties knew when they made the contract to be likely to result from the breach of it. [2] Explanation.- A stipulation for increased interest from the date of default may be a stipulation by way of penalty.\" From the aforesaid Sections, it can be held that when a contract has been broken, the party who suffers by such breach is entitled to receive compensation for any loss which naturally arise in the usual course of things from such breach. [3] Section 74 emphasizes that in case of breach of contract, the party complaining of the breach is entitled to receive reasonable compensation whether or not actual loss is proved to have been caused by such breach. [2] If the compensation named in the contract is by way of penalty, consideration would be different and the party is only entitled to reasonable compensation for the loss suffered. [2]",
+        "sentences": [
+          {
+            "text": "Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him.",
+            "citation_id": 1,
+            "document_id": "sc-7e4e483983b04ca5",
+            "chunk_id": "sc-7e4e483983b04ca5::c0015",
+            "offset_start": 16226,
+            "offset_end": 16342,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.455
+          },
+          {
+            "text": "Under Section 73, when a contract has been broken, the party who suffers by such breach is entitled to receive compensation for any loss caused to him which the parties knew when they made the contract to be likely to result from the breach of it.",
+            "citation_id": 2,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0074",
+            "offset_start": 80371,
+            "offset_end": 80618,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.455
+          },
+          {
+            "text": "Explanation.- A stipulation for increased interest from the date of default may be a stipulation by way of penalty.\" From the aforesaid Sections, it can be held that when a contract has been broken, the party who suffers by such breach is entitled to receive compensation for any loss which naturally arise in the usual course of things from such breach.",
+            "citation_id": 3,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0054",
+            "offset_start": 57905,
+            "offset_end": 58259,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.455
+          },
+          {
+            "text": "Section 74 emphasizes that in case of breach of contract, the party complaining of the breach is entitled to receive reasonable compensation whether or not actual loss is proved to have been caused by such breach.",
+            "citation_id": 2,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0074",
+            "offset_start": 81113,
+            "offset_end": 81326,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.364
+          },
+          {
+            "text": "If the compensation named in the contract is by way of penalty, consideration would be different and the party is only entitled to reasonable compensation for the loss suffered.",
+            "citation_id": 2,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0074",
+            "offset_start": 81382,
+            "offset_end": 81559,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.364
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "sc-7e4e483983b04ca5::c0015",
+            "document_id": "sc-7e4e483983b04ca5",
+            "title": "Maula Bux vs Union Of India",
+            "court": "Supreme Court of India",
+            "decision_date": "1969-08-19",
+            "document_type": "judgment",
+            "offset_start": 16226,
+            "offset_end": 16342,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 2
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "sc-2438a5933b0f5db1::c0074",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "court": "Supreme Court of India",
+            "decision_date": "2003-04-17",
+            "document_type": "judgment",
+            "offset_start": 80371,
+            "offset_end": 80618,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 1
+          },
+          {
+            "citation_id": 3,
+            "chunk_id": "sc-2438a5933b0f5db1::c0054",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "court": "Supreme Court of India",
+            "decision_date": "2003-04-17",
+            "document_type": "judgment",
+            "offset_start": 57905,
+            "offset_end": 58259,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 4
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.727,
+          "top_dense_score": 0.6029
+        }
+      }
+    },
+    {
+      "query_id": "Q03",
+      "input_type": "question",
+      "question_used": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": "2005-12-31",
+        "document_type": null
+      },
+      "method": "hybrid",
+      "answer": {
+        "query": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "Not only this, it was also agreed that:- (a) liquidated damages for delay in supplies will be recovered by paying authority from the bill for payment of cost of material submitted by the contractor; (b) liquidated damages were not by way of penalty and it was agreed to be genuine, pre-estimate of damages duly agreed by the parties; (c) This pre-estimate of liquidated damages is not assailed by the respondent as unreasonable assessment of damages by the parties. [1] In such a situation, if the parties have pre-estimated such loss after clear understanding, it would be totally unjustified to arrive at the conclusion that party who has committed breach of the contract is not liable to pay compensation. [2] The agreement between the parties specifically provides that without prejudice to any other right or remedy if the contractor fails to deliver the stores within the stipulated time, appellant will be entitled to recover from the contractor, as agreed, liquidated damages equivalent to 1% of the contract price of the whole unit per week for such delay. [1] It has been specifically mentioned that it was an agreed genuine pre-estimate of damages duly agreed by the parties. [2] In our view, in such a contract, it would be difficult to prove exact loss or damage which the parties suffer because of the breach thereof. [2]",
+        "sentences": [
+          {
+            "text": "Not only this, it was also agreed that:- (a) liquidated damages for delay in supplies will be recovered by paying authority from the bill for payment of cost of material submitted by the contractor; (b) liquidated damages were not by way of penalty and it was agreed to be genuine, pre-estimate of damages duly agreed by the parties; (c) This pre-estimate of liquidated damages is not assailed by the respondent as unreasonable assessment of damages by the parties.",
+            "citation_id": 1,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0051",
+            "offset_start": 55332,
+            "offset_end": 55797,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.545
+          },
+          {
+            "text": "In such a situation, if the parties have pre-estimated such loss after clear understanding, it would be totally unjustified to arrive at the conclusion that party who has committed breach of the contract is not liable to pay compensation.",
+            "citation_id": 2,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0078",
+            "offset_start": 85577,
+            "offset_end": 85815,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.182
+          },
+          {
+            "text": "The agreement between the parties specifically provides that without prejudice to any other right or remedy if the contractor fails to deliver the stores within the stipulated time, appellant will be entitled to recover from the contractor, as agreed, liquidated damages equivalent to 1% of the contract price of the whole unit per week for such delay.",
+            "citation_id": 1,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0051",
+            "offset_start": 54866,
+            "offset_end": 55218,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.182
+          },
+          {
+            "text": "It has been specifically mentioned that it was an agreed genuine pre-estimate of damages duly agreed by the parties.",
+            "citation_id": 2,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0078",
+            "offset_start": 86012,
+            "offset_end": 86128,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.455
+          },
+          {
+            "text": "In our view, in such a contract, it would be difficult to prove exact loss or damage which the parties suffer because of the breach thereof.",
+            "citation_id": 2,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0078",
+            "offset_start": 85436,
+            "offset_end": 85576,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.364
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "sc-2438a5933b0f5db1::c0051",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "court": "Supreme Court of India",
+            "decision_date": "2003-04-17",
+            "document_type": "judgment",
+            "offset_start": 55332,
+            "offset_end": 55797,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 1
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "sc-2438a5933b0f5db1::c0078",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "court": "Supreme Court of India",
+            "decision_date": "2003-04-17",
+            "document_type": "judgment",
+            "offset_start": 85577,
+            "offset_end": 85815,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 5
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.909,
+          "top_dense_score": 0.5565
+        }
+      }
+    },
+    {
+      "query_id": "Q04",
+      "input_type": "question",
+      "question_used": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": null,
+        "document_type": null
+      },
+      "method": "hybrid",
+      "answer": {
+        "query": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate. [1] (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". [2] 23.5) In Ambica Constructions (supra) this Court considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by No claim certificate' or demanding a reference to arbitration in respect thereof. [1] We may, however, hasten to add that such a case has to be made out and proved before the arbitrator for obtaining an award.\" This decision dealt with a case where there was some justification for the contention of the contractor that the No-demand Certificate' was not given voluntarily but under coercion, and on facts, this Court felt that the question required to be examined. [1] Consequently, any dispute raised by such party would be arbitrable.\" 9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". [2]",
+        "sentences": [
+          {
+            "text": "Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.",
+            "citation_id": 1,
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0044",
+            "offset_start": 49278,
+            "offset_end": 49461,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.429
+          },
+          {
+            "text": "(ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\".",
+            "citation_id": 2,
+            "document_id": "sc-efbf193a24e75f12",
+            "chunk_id": "sc-efbf193a24e75f12::c0014",
+            "offset_start": 14633,
+            "offset_end": 14961,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.429
+          },
+          {
+            "text": "23.5) In Ambica Constructions (supra) this Court considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by No claim certificate' or demanding a reference to arbitration in respect thereof.",
+            "citation_id": 1,
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0044",
+            "offset_start": 48755,
+            "offset_end": 49158,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.357
+          },
+          {
+            "text": "We may, however, hasten to add that such a case has to be made out and proved before the arbitrator for obtaining an award.\" This decision dealt with a case where there was some justification for the contention of the contractor that the No-demand Certificate' was not given voluntarily but under coercion, and on facts, this Court felt that the question required to be examined.",
+            "citation_id": 1,
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0044",
+            "offset_start": 48374,
+            "offset_end": 48753,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.214
+          },
+          {
+            "text": "Consequently, any dispute raised by such party would be arbitrable.\" 9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\".",
+            "citation_id": 2,
+            "document_id": "sc-efbf193a24e75f12",
+            "chunk_id": "sc-efbf193a24e75f12::c0014",
+            "offset_start": 14305,
+            "offset_end": 14632,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.286
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0044",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+            "court": "Supreme Court of India",
+            "decision_date": "2008-09-18",
+            "document_type": "judgment",
+            "offset_start": 49278,
+            "offset_end": 49461,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 1
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "sc-efbf193a24e75f12::c0014",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "court": "Supreme Court of India",
+            "decision_date": "2011-01-14",
+            "document_type": "judgment",
+            "offset_start": 14633,
+            "offset_end": 14961,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 5
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.5,
+          "top_dense_score": 0.6809
+        }
+      }
+    },
+    {
+      "query_id": "Q05",
+      "input_type": "question",
+      "question_used": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": "2005-12-31",
+        "document_type": null
+      },
+      "method": "hybrid",
+      "answer": {
+        "query": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "Mere failure or inaction to pay does not lead to the inference of the existence of dispute. [1] Only in the event a new contract came into being, the arbitration agreement cannot be invoked. [2] These words are wide enough to cover the dispute sought to be referred.\" Normally, an accord and satisfaction by itself would not affect the arbitration clause but if the dispute is that the contract itself does not subsist, the question of invoking the arbitration clause may not arise. [2] the record and when the assertion of the claim was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. [1] A dispute arises where there is a claim and a denial and repudiation of the claim. [1]",
+        "sentences": [
+          {
+            "text": "Mere failure or inaction to pay does not lead to the inference of the existence of dispute.",
+            "citation_id": 1,
+            "document_id": "sc-4c4284c9c3e39208",
+            "chunk_id": "sc-4c4284c9c3e39208::c0007",
+            "offset_start": 8300,
+            "offset_end": 8391,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.4
+          },
+          {
+            "text": "Only in the event a new contract came into being, the arbitration agreement cannot be invoked.",
+            "citation_id": 2,
+            "document_id": "sc-d49d61fc4803b680",
+            "chunk_id": "sc-d49d61fc4803b680::c0014",
+            "offset_start": 16191,
+            "offset_end": 16285,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.1
+          },
+          {
+            "text": "These words are wide enough to cover the dispute sought to be referred.\" Normally, an accord and satisfaction by itself would not affect the arbitration clause but if the dispute is that the contract itself does not subsist, the question of invoking the arbitration clause may not arise.",
+            "citation_id": 2,
+            "document_id": "sc-d49d61fc4803b680",
+            "chunk_id": "sc-d49d61fc4803b680::c0014",
+            "offset_start": 16575,
+            "offset_end": 16862,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.4
+          },
+          {
+            "text": "the record and when the assertion of the claim was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983.",
+            "citation_id": 1,
+            "document_id": "sc-4c4284c9c3e39208",
+            "chunk_id": "sc-4c4284c9c3e39208::c0007",
+            "offset_start": 7459,
+            "offset_end": 7646,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.2
+          },
+          {
+            "text": "A dispute arises where there is a claim and a denial and repudiation of the claim.",
+            "citation_id": 1,
+            "document_id": "sc-4c4284c9c3e39208",
+            "chunk_id": "sc-4c4284c9c3e39208::c0007",
+            "offset_start": 7883,
+            "offset_end": 7965,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.2
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "sc-4c4284c9c3e39208::c0007",
+            "document_id": "sc-4c4284c9c3e39208",
+            "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+            "court": "Supreme Court of India",
+            "decision_date": "1988-03-24",
+            "document_type": "judgment",
+            "offset_start": 8300,
+            "offset_end": 8391,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 1
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "sc-d49d61fc4803b680::c0014",
+            "document_id": "sc-d49d61fc4803b680",
+            "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+            "court": "Supreme Court of India",
+            "decision_date": "2004-01-05",
+            "document_type": "judgment",
+            "offset_start": 16191,
+            "offset_end": 16285,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 2
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.7,
+          "top_dense_score": 0.6481
+        }
+      }
+    },
+    {
+      "query_id": "Q06",
+      "input_type": "question",
+      "question_used": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": null,
+        "document_type": null
+      },
+      "method": "hybrid",
+      "answer": {
+        "query": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "The court at the referral stage can interfere only when it is manifest that the claims are ex facie time-barred and dead, or there is no subsisting dispute. [1] Even though limitation was a mixed question of fact and law, and is ordinarily to be decided by the arbitral tribunal, in cases where the invocation of the arbitration agreement is ex facie time barred, the Court must reject the request for appointment of an arbitrator. [2] Consequently, the notice invoking arbitration is ex facie time barred, and the disputes between the parties cannot be referred to arbitration in the facts of this case. [3] Section 9 of the Limitation Act makes it clear that: “where once the time has begun to run, no subsequent disability or inability to institute a suit or make an application stops it.” There must be a clear notice invoking arbitration setting out the “particular dispute” 21 (including claims / amounts) which must be received by the other party within a period of 3 years from the rejection of a final bill, failing which, the time bar would prevail. [3] In the present case, the notice invoking arbitration was issued 5 1⁄2 years after rejection of the claims on 04.08.2014. [3]",
+        "sentences": [
+          {
+            "text": "The court at the referral stage can interfere only when it is manifest that the claims are ex facie time-barred and dead, or there is no subsisting dispute.",
+            "citation_id": 1,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0049",
+            "offset_start": 48931,
+            "offset_end": 49087,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.6
+          },
+          {
+            "text": "Even though limitation was a mixed question of fact and law, and is ordinarily to be decided by the arbitral tribunal, in cases where the invocation of the arbitration agreement is ex facie time barred, the Court must reject the request for appointment of an arbitrator.",
+            "citation_id": 2,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0004",
+            "offset_start": 3709,
+            "offset_end": 3979,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.5
+          },
+          {
+            "text": "Consequently, the notice invoking arbitration is ex facie time barred, and the disputes between the parties cannot be referred to arbitration in the facts of this case.",
+            "citation_id": 3,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0054",
+            "offset_start": 54460,
+            "offset_end": 54628,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.5
+          },
+          {
+            "text": "Section 9 of the Limitation Act makes it clear that: “where once the time has begun to run, no subsequent disability or inability to institute a suit or make an application stops it.” There must be a clear notice invoking arbitration setting out the “particular dispute” 21 (including claims / amounts) which must be received by the other party within a period of 3 years from the rejection of a final bill, failing which, the time bar would prevail.",
+            "citation_id": 3,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0054",
+            "offset_start": 53888,
+            "offset_end": 54338,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.3
+          },
+          {
+            "text": "In the present case, the notice invoking arbitration was issued 5 1⁄2 years after rejection of the claims on 04.08.2014.",
+            "citation_id": 3,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0054",
+            "offset_start": 54339,
+            "offset_end": 54459,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.2
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0049",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "court": "Supreme Court of India",
+            "decision_date": "2021-03-10",
+            "document_type": "judgment",
+            "offset_start": 48931,
+            "offset_end": 49087,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 4
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0004",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "court": "Supreme Court of India",
+            "decision_date": "2021-03-10",
+            "document_type": "judgment",
+            "offset_start": 3709,
+            "offset_end": 3979,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 2
+          },
+          {
+            "citation_id": 3,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0054",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "court": "Supreme Court of India",
+            "decision_date": "2021-03-10",
+            "document_type": "judgment",
+            "offset_start": 54460,
+            "offset_end": 54628,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 1
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.7,
+          "top_dense_score": 0.6412
+        }
+      }
+    },
+    {
+      "query_id": "Q07",
+      "input_type": "question",
+      "question_used": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": "2005-12-31",
+        "document_type": null
+      },
+      "method": "hybrid",
+      "answer": {
+        "query": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "It would be incorrect to say that section 56 of the Contract Act applies only to cases of physical impossibility and that where this section is not applicable, recourse can be had to the principles of English law on the subject of frustration. [1] It must be borne in mind, however, that section 56 lays down a rule of positive law and does not leave the matter to be determined according to the intention of the parties. [2] In deciding cases in India the only doctrine that we have to go by is that of supervening impossibility or illegality as laid down in section 56 of the Contract Act taking the word \"Impossible\" in its practical and not literal sense. [2] The doctrine is a special case of impossibility and as such comes under section 56 of the Indian Contract Act. [3] This much is clear that the word \"impossible\" has not been used here in the sense of physical or literal impossibility. [4]",
+        "sentences": [
+          {
+            "text": "It would be incorrect to say that section 56 of the Contract Act applies only to cases of physical impossibility and that where this section is not applicable, recourse can be had to the principles of English law on the subject of frustration.",
+            "citation_id": 1,
+            "document_id": "sc-8fcec41b4f558d04",
+            "chunk_id": "sc-8fcec41b4f558d04::c0019",
+            "offset_start": 20172,
+            "offset_end": 20415,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.625
+          },
+          {
+            "text": "It must be borne in mind, however, that section 56 lays down a rule of positive law and does not leave the matter to be determined according to the intention of the parties.",
+            "citation_id": 2,
+            "document_id": "sc-8fcec41b4f558d04",
+            "chunk_id": "sc-8fcec41b4f558d04::c0028",
+            "offset_start": 27689,
+            "offset_end": 27862,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.25
+          },
+          {
+            "text": "In deciding cases in India the only doctrine that we have to go by is that of supervening impossibility or illegality as laid down in section 56 of the Contract Act taking the word \"Impossible\" in its practical and not literal sense.",
+            "citation_id": 2,
+            "document_id": "sc-8fcec41b4f558d04",
+            "chunk_id": "sc-8fcec41b4f558d04::c0028",
+            "offset_start": 27455,
+            "offset_end": 27688,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.625
+          },
+          {
+            "text": "The doctrine is a special case of impossibility and as such comes under section 56 of the Indian Contract Act.",
+            "citation_id": 3,
+            "document_id": "sc-8fcec41b4f558d04",
+            "chunk_id": "sc-8fcec41b4f558d04::c0017",
+            "offset_start": 19173,
+            "offset_end": 19283,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.5
+          },
+          {
+            "text": "This much is clear that the word \"impossible\" has not been used here in the sense of physical or literal impossibility.",
+            "citation_id": 4,
+            "document_id": "sc-8fcec41b4f558d04",
+            "chunk_id": "sc-8fcec41b4f558d04::c0016",
+            "offset_start": 17186,
+            "offset_end": 17305,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.375
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "sc-8fcec41b4f558d04::c0019",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "court": "Supreme Court of India",
+            "decision_date": "1953-11-16",
+            "document_type": "judgment",
+            "offset_start": 20172,
+            "offset_end": 20415,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 3
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "sc-8fcec41b4f558d04::c0028",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "court": "Supreme Court of India",
+            "decision_date": "1953-11-16",
+            "document_type": "judgment",
+            "offset_start": 27689,
+            "offset_end": 27862,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 6
+          },
+          {
+            "citation_id": 3,
+            "chunk_id": "sc-8fcec41b4f558d04::c0017",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "court": "Supreme Court of India",
+            "decision_date": "1953-11-16",
+            "document_type": "judgment",
+            "offset_start": 19173,
+            "offset_end": 19283,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 7
+          },
+          {
+            "citation_id": 4,
+            "chunk_id": "sc-8fcec41b4f558d04::c0016",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "court": "Supreme Court of India",
+            "decision_date": "1953-11-16",
+            "document_type": "judgment",
+            "offset_start": 17186,
+            "offset_end": 17305,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 1
+          }
+        ],
+        "has_supporting_evidence": false,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.75,
+          "top_dense_score": 0.4929
+        }
+      }
+    },
+    {
+      "query_id": "Q08",
+      "input_type": "question",
+      "question_used": "What features distinguish an arbitration agreement from a different form of expert decision?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": "2005-12-31",
+        "document_type": null
+      },
+      "method": "hybrid",
+      "answer": {
+        "query": "What features distinguish an arbitration agreement from a different form of expert decision?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "It is stated, \"Many cases have been fought over whether a contract's chosen form of dispute resolution is expert determination or arbitration. [1] \"It is pertinent to mention that there is a material difference in an arbitration agreement inasmuch as in an ordinary contract the obligation of the parties to each other cannot, in general, be specifically enforced and breach of such terms of contract results only in damages, The arbitration clause, however, can b e specifically enforced by the machinery of the Arbitration Act \". [2] Section 32 of the Arbitration Act, 1940 provides that notwithstanding any law for the time being in force, no suit shall lie on any ground whatsoever for a decision upon the existence effect or validity of an arbitration agreement or award, nor shall any arbitration agreement or award b e set aside, amended, modified or in any way affected otherwise than as provided in this Act. [3] (6) The agreement must contemplate that the tribunal will make a decision upon a dispute which is already formulated at the time when a reference is made to the tribunal. [1] The other factors which are relevant include, whether the agreement contemplates that the tribunal will receive evidence from both sides and hear their contentions or at least give the parties an opportunity to put them forward; Whether the wording of the agreement is consistent or inconsistent with the view that the process was intended to be an arbitration, and whether the agreement requires the tribunal to decide the dispute according to law. [1]",
+        "sentences": [
+          {
+            "text": "It is stated, \"Many cases have been fought over whether a contract's chosen form of dispute resolution is expert determination or arbitration.",
+            "citation_id": 1,
+            "document_id": "sc-cda23a965265eca6",
+            "chunk_id": "sc-cda23a965265eca6::c0014",
+            "offset_start": 15559,
+            "offset_end": 15701,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.375
+          },
+          {
+            "text": "\"It is pertinent to mention that there is a material difference in an arbitration agreement inasmuch as in an ordinary contract the obligation of the parties to each other cannot, in general, be specifically enforced and breach of such terms of contract results only in damages, The arbitration clause, however, can b e specifically enforced by the machinery of the Arbitration Act \".",
+            "citation_id": 2,
+            "document_id": "sc-cda23a965265eca6",
+            "chunk_id": "sc-cda23a965265eca6::c0020",
+            "offset_start": 22442,
+            "offset_end": 22826,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.25
+          },
+          {
+            "text": "Section 32 of the Arbitration Act, 1940 provides that notwithstanding any law for the time being in force, no suit shall lie on any ground whatsoever for a decision upon the existence effect or validity of an arbitration agreement or award, nor shall any arbitration agreement or award b e set aside, amended, modified or in any way affected otherwise than as provided in this Act.",
+            "citation_id": 3,
+            "document_id": "sc-cda23a965265eca6",
+            "chunk_id": "sc-cda23a965265eca6::c0037",
+            "offset_start": 42862,
+            "offset_end": 43243,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.375
+          },
+          {
+            "text": "(6) The agreement must contemplate that the tribunal will make a decision upon a dispute which is already formulated at the time when a reference is made to the tribunal.",
+            "citation_id": 1,
+            "document_id": "sc-cda23a965265eca6",
+            "chunk_id": "sc-cda23a965265eca6::c0014",
+            "offset_start": 14767,
+            "offset_end": 14937,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.25
+          },
+          {
+            "text": "The other factors which are relevant include, whether the agreement contemplates that the tribunal will receive evidence from both sides and hear their contentions or at least give the parties an opportunity to put them forward; Whether the wording of the agreement is consistent or inconsistent with the view that the process was intended to be an arbitration, and whether the agreement requires the tribunal to decide the dispute according to law.",
+            "citation_id": 1,
+            "document_id": "sc-cda23a965265eca6",
+            "chunk_id": "sc-cda23a965265eca6::c0014",
+            "offset_start": 14938,
+            "offset_end": 15387,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.25
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "sc-cda23a965265eca6::c0014",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "court": "Supreme Court of India",
+            "decision_date": "1998-02-04",
+            "document_type": "judgment",
+            "offset_start": 15559,
+            "offset_end": 15701,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 1
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "sc-cda23a965265eca6::c0020",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "court": "Supreme Court of India",
+            "decision_date": "1998-02-04",
+            "document_type": "judgment",
+            "offset_start": 22442,
+            "offset_end": 22826,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 8
+          },
+          {
+            "citation_id": 3,
+            "chunk_id": "sc-cda23a965265eca6::c0037",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "court": "Supreme Court of India",
+            "decision_date": "1998-02-04",
+            "document_type": "judgment",
+            "offset_start": 42862,
+            "offset_end": 43243,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 3
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.75,
+          "top_dense_score": 0.7164
+        }
+      }
+    },
+    {
+      "query_id": "Q09",
+      "input_type": "question",
+      "question_used": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "filters": {
+        "court": null,
+        "decision_date_to": null,
+        "document_type": "statutory_extract"
+      },
+      "method": "hybrid",
+      "answer": {
+        "query": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "B is entitled to claim compensation for the damage which he has sustained through the non-fulfilment of the contract. [CHAPTER VII.—SALES OF GOODS.] Rep.by the Indian Sale of Goods Act, 1930 (3 of 1930), s. [1] B is entitled to recover from A such compensation, not exceeding Rs. [2] Explanation.—A person who enters into a contract with Government does not necessarily thereby undertake any public duty, or promise to do an act in which the public are interested. [3] This is a stipulation by way of penalty.] 75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully rescinds a contract is entitled to compensation for any damage which he has sustained through the non-fulfilment of the contract. [1] CHAPTER VI OF THE CONSEQUENCES OF BREACH OF CONTRACT 73.Compensation for loss or damage caused by breach of contract.—When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it. [4]",
+        "sentences": [
+          {
+            "text": "B is entitled to claim compensation for the damage which he has sustained through the non-fulfilment of the contract. [CHAPTER VII.—SALES OF GOODS.] Rep.by the Indian Sale of Goods Act, 1930 (3 of 1930), s.",
+            "citation_id": 1,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0018",
+            "offset_start": 15999,
+            "offset_end": 16207,
+            "pdf_pages": [
+              32
+            ],
+            "stance": "supporting",
+            "query_coverage": 0.286
+          },
+          {
+            "text": "B is entitled to recover from A such compensation, not exceeding Rs.",
+            "citation_id": 2,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0015",
+            "offset_start": 13392,
+            "offset_end": 13461,
+            "pdf_pages": [
+              31
+            ],
+            "stance": "nuanced_both",
+            "query_coverage": 0.071
+          },
+          {
+            "text": "Explanation.—A person who enters into a contract with Government does not necessarily thereby undertake any public duty, or promise to do an act in which the public are interested.",
+            "citation_id": 3,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0014",
+            "offset_start": 13069,
+            "offset_end": 13250,
+            "pdf_pages": [
+              31
+            ],
+            "stance": "contextual",
+            "query_coverage": 0.143
+          },
+          {
+            "text": "This is a stipulation by way of penalty.] 75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully rescinds a contract is entitled to compensation for any damage which he has sustained through the non-fulfilment of the contract.",
+            "citation_id": 1,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0018",
+            "offset_start": 15401,
+            "offset_end": 15667,
+            "pdf_pages": [
+              32
+            ],
+            "stance": "supporting",
+            "query_coverage": 0.214
+          },
+          {
+            "text": "CHAPTER VI OF THE CONSEQUENCES OF BREACH OF CONTRACT 73.Compensation for loss or damage caused by breach of contract.—When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it.",
+            "citation_id": 4,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0002",
+            "offset_start": 1941,
+            "offset_end": 2433,
+            "pdf_pages": [
+              29
+            ],
+            "stance": "supporting",
+            "query_coverage": 0.214
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "statute-contract-extract::c0018",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "court": null,
+            "decision_date": null,
+            "document_type": "statutory_extract",
+            "offset_start": 15999,
+            "offset_end": 16207,
+            "original_pdf": "data/raw_pdfs/statute-contract_source_en.pdf",
+            "pdf_pages": [
+              32
+            ],
+            "passage_rank": 6
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "statute-contract-extract::c0015",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "court": null,
+            "decision_date": null,
+            "document_type": "statutory_extract",
+            "offset_start": 13392,
+            "offset_end": 13461,
+            "original_pdf": "data/raw_pdfs/statute-contract_source_en.pdf",
+            "pdf_pages": [
+              31
+            ],
+            "passage_rank": 7
+          },
+          {
+            "citation_id": 3,
+            "chunk_id": "statute-contract-extract::c0014",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "court": null,
+            "decision_date": null,
+            "document_type": "statutory_extract",
+            "offset_start": 13069,
+            "offset_end": 13250,
+            "original_pdf": "data/raw_pdfs/statute-contract_source_en.pdf",
+            "pdf_pages": [
+              31
+            ],
+            "passage_rank": 1
+          },
+          {
+            "citation_id": 4,
+            "chunk_id": "statute-contract-extract::c0002",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "court": null,
+            "decision_date": null,
+            "document_type": "statutory_extract",
+            "offset_start": 1941,
+            "offset_end": 2433,
+            "original_pdf": "data/raw_pdfs/statute-contract_source_en.pdf",
+            "pdf_pages": [
+              29
+            ],
+            "passage_rank": 4
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.5,
+          "top_dense_score": 0.6578
+        }
+      }
+    },
+    {
+      "query_id": "Q10",
+      "input_type": "petition",
+      "question_used": "Under Indian law, whether a disputed no-dues certiﬁcate prevents further payment claims or arbitration — including supporting and limiting material?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": null,
+        "document_type": null
+      },
+      "method": "hybrid",
+      "answer": {
+        "query": "Under Indian law, whether a disputed no-dues certiﬁcate prevents further payment claims or arbitration — including supporting and limiting material?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "The court at the referral stage can interfere only when it is manifest that the claims are ex facie time-barred and dead, or there is no subsisting dispute. [1] to a court having jurisdiction in the matter to which the agreement relates, that the agreement be filed in Court.\" Therefore, in order to be entitled to order of reference under section 20, it is necessary that there should be an arbitration agreement and secondly, difference must arise to which this agreement applied. [2] In this case,there is no dispute that there was an arbitration agreement. [2] The High Court proceeded on the basis that the work was completed in 1980 and, therefore, the appellant became entitled to the payment from that date and the cause of action under article 137 arose from that date. [2] Similar would be the position in case of disputed “no-claim certificate” or defence on the plea of novation and “accord and satisfaction”. [1]",
+        "sentences": [
+          {
+            "text": "The court at the referral stage can interfere only when it is manifest that the claims are ex facie time-barred and dead, or there is no subsisting dispute.",
+            "citation_id": 1,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0049",
+            "offset_start": 48931,
+            "offset_end": 49087,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.111
+          },
+          {
+            "text": "to a court having jurisdiction in the matter to which the agreement relates, that the agreement be filed in Court.\" Therefore, in order to be entitled to order of reference under section 20, it is necessary that there should be an arbitration agreement and secondly, difference must arise to which this agreement applied.",
+            "citation_id": 2,
+            "document_id": "sc-4c4284c9c3e39208",
+            "chunk_id": "sc-4c4284c9c3e39208::c0006",
+            "offset_start": 6221,
+            "offset_end": 6542,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.111
+          },
+          {
+            "text": "In this case,there is no dispute that there was an arbitration agreement.",
+            "citation_id": 2,
+            "document_id": "sc-4c4284c9c3e39208",
+            "chunk_id": "sc-4c4284c9c3e39208::c0006",
+            "offset_start": 6543,
+            "offset_end": 6616,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.111
+          },
+          {
+            "text": "The High Court proceeded on the basis that the work was completed in 1980 and, therefore, the appellant became entitled to the payment from that date and the cause of action under article 137 arose from that date.",
+            "citation_id": 2,
+            "document_id": "sc-4c4284c9c3e39208",
+            "chunk_id": "sc-4c4284c9c3e39208::c0006",
+            "offset_start": 6898,
+            "offset_end": 7111,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.111
+          },
+          {
+            "text": "Similar would be the position in case of disputed “no-claim certificate” or defence on the plea of novation and “accord and satisfaction”.",
+            "citation_id": 1,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0049",
+            "offset_start": 49172,
+            "offset_end": 49310,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.111
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0049",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "court": "Supreme Court of India",
+            "decision_date": "2021-03-10",
+            "document_type": "judgment",
+            "offset_start": 48931,
+            "offset_end": 49087,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 1
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "sc-4c4284c9c3e39208::c0006",
+            "document_id": "sc-4c4284c9c3e39208",
+            "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+            "court": "Supreme Court of India",
+            "decision_date": "1988-03-24",
+            "document_type": "judgment",
+            "offset_start": 6221,
+            "offset_end": 6542,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 2
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.333,
+          "top_dense_score": 0.6523
+        }
+      }
+    }
+  ],
+  "out_of_domain_abstention_check": {
+    "query": "What is the weather forecast and cricket match score in Mumbai tomorrow?",
+    "top1_hybrid_doc": "sc-cfa7f5bb44d427fb",
+    "top1_dense_score": 0.330285,
+    "answer": {
+      "query": "What is the weather forecast and cricket match score in Mumbai tomorrow?",
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence (max_passage_cov=0.14, best_sent_cov=0.14, top_dense=0.33205)",
+      "answer_text": "The supplied legal library does not contain sufficient relevant evidence to reliably answer this question. Please rephrase with specific legal terms or check whether the required statute/judgment is outside the provided corpus.",
+      "sentences": [],
+      "citations": [],
+      "has_supporting_evidence": false,
+      "has_limiting_or_opposing_evidence": false
+    }
+  }
+}

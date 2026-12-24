@@ -1,0 +1,15 @@
+2026-12-23 21:49:02,821 | INFO | vaidh.phase4 | === Vaidh Phase 4 (Task 3: Reranker Training & Ablation) Start ===
+2026-12-23 21:49:02,822 | INFO | vaidh.phase4 | Initial RSS RAM: 199.8 MiB
+2026-12-23 21:49:02,892 | INFO | vaidh.phase4 | Leakage audit PASS: 80 rows | 16 questions (12 train / 4 val) | 48 train fams / 18 val fams | 0 violations
+2026-12-23 21:50:50,963 | INFO | vaidh.phase4 | Loaded frozen encoder sentence-transformers/all-MiniLM-L6-v2 offline (RAM=530.3 MiB)
+2026-12-23 21:51:07,513 | INFO | vaidh.phase4 | Pairwise sets: train A=24, train B=24 | full retrain A=32, full retrain B=32 | val_questions=4
+2026-12-23 21:51:08,814 | INFO | vaidh.phase4 | Grid 1 {'hidden_dim': 128, 'dropout': 0.15, 'lr': 0.001, 'weight_decay': 0.01, 'epochs': 35} | Config A val MRR@5=0.8750 (hn_margin=3.873, loss=0.0014) | Config B val MRR@5=0.8750 (hn_margin=2.045, loss=0.0013)
+2026-12-23 21:51:10,465 | INFO | vaidh.phase4 | Grid 2 {'hidden_dim': 128, 'dropout': 0.25, 'lr': 0.0005, 'weight_decay': 0.02, 'epochs': 45} | Config A val MRR@5=0.8333 (hn_margin=2.806, loss=0.0056) | Config B val MRR@5=0.8750 (hn_margin=1.676, loss=0.0047)
+2026-12-23 21:51:12,878 | INFO | vaidh.phase4 | Grid 3 {'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.001, 'weight_decay': 0.05, 'epochs': 40} | Config A val MRR@5=0.8125 (hn_margin=2.413, loss=0.0135) | Config B val MRR@5=0.8750 (hn_margin=1.504, loss=0.0101)
+2026-12-23 21:51:12,878 | INFO | vaidh.phase4 | VALIDATION SELECTION: Selected Config A (hard negatives) on held-out validation: val MRR@5=0.8750 (hn_margin=3.8733) vs Config B val MRR@5=0.8750 (hn_margin=2.0449). | chosen_hp={'hidden_dim': 128, 'dropout': 0.15, 'lr': 0.001, 'weight_decay': 0.01, 'epochs': 35}
+2026-12-23 21:51:15,574 | INFO | vaidh.phase4 | Saved & froze checkpoints: D:\Kanpur\Applied_AI_Student_Pack(5)\vaidh\models\reranker_config_a\model.pt | D:\Kanpur\Applied_AI_Student_Pack(5)\vaidh\models\reranker_config_b\model.pt
+2026-12-23 21:52:09,754 | INFO | vaidh.phase4 | PUBLIC EVAL hybrid_baseline                  | Doc R@5=0.9500 MRR@5=0.8250 | Pas R@5=0.8000 MRR@5=0.5150
+2026-12-23 21:52:09,754 | INFO | vaidh.phase4 | PUBLIC EVAL hybrid_plus_config_a_hard_neg    | Doc R@5=0.9500 MRR@5=0.8833 | Pas R@5=0.6000 MRR@5=0.5500
+2026-12-23 21:52:09,754 | INFO | vaidh.phase4 | PUBLIC EVAL hybrid_plus_config_b_random_neg  | Doc R@5=0.9500 MRR@5=0.8833 | Pas R@5=0.6000 MRR@5=0.5250
+2026-12-23 21:52:09,765 | INFO | vaidh.phase4 | Saved Phase 4 metrics to D:\Kanpur\Applied_AI_Student_Pack(5)\vaidh\evaluation\task4_reranker_metrics.json (elapsed=186.94s)
+2026-12-23 21:52:09,766 | INFO | vaidh.phase4 | === Vaidh Phase 4 Complete ===

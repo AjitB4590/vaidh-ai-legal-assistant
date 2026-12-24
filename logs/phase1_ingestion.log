@@ -1,0 +1,32 @@
+2026-12-21 22:17:40,828 | INFO | vaidh.phase1 | === Vaidh Phase 1 (Task 1) Ingestion Pipeline Start ===
+2026-12-21 22:17:40,828 | INFO | vaidh.phase1 | Pack root (read-only): D:\Kanpur\Applied_AI_Student_Pack(5)\Applied_AI_Student_Pack
+2026-12-21 22:17:40,828 | INFO | vaidh.phase1 | Project root (writable): D:\Kanpur\Applied_AI_Student_Pack(5)\vaidh
+2026-12-21 22:17:40,828 | INFO | vaidh.phase1 | Initial RSS RAM: 56.6 MiB
+2026-12-21 22:17:40,831 | INFO | vaidh.phase1 | Processing public PDF: data/raw_pdfs/statute-contract_source_en.pdf (page 31, lang=en)
+2026-12-21 22:17:41,106 | INFO | vaidh.phase1 |   -> method=native_pdf | entities=12 | negations=14 | registry=registered | RAM=61.0 MiB
+2026-12-21 22:17:41,107 | INFO | vaidh.phase1 | Processing public PDF: data/raw_pdfs/statute_contract_source_hi.pdf (page 2, lang=hi)
+2026-12-21 22:18:56,574 | INFO | vaidh.phase1 |   -> method=ocr_easyocr | entities=0 | negations=5 | registry=registered | RAM=633.0 MiB
+2026-12-21 22:18:56,575 | INFO | vaidh.phase1 | Processing public PDF: data/raw_pdfs/controlled_ocr_en_scan.pdf (page 1, lang=en)
+2026-12-21 22:19:15,703 | INFO | vaidh.phase1 |   -> method=ocr_easyocr | entities=2 | negations=3 | registry=registered | RAM=479.6 MiB
+2026-12-21 22:19:15,704 | INFO | vaidh.phase1 | Processing public PDF: data/raw_pdfs/controlled_ocr_hi_scan.pdf (page 1, lang=hi)
+2026-12-21 22:19:40,385 | INFO | vaidh.phase1 |   -> method=ocr_easyocr | entities=2 | negations=4 | registry=registered | RAM=525.3 MiB
+2026-12-21 22:19:40,429 | INFO | vaidh.phase1 | Duplicate check: data/raw_pdfs/statute_contract_source_hi_duplicate.pdf -> decision=duplicate_of_existing (matched=data/raw_pdfs/statute_contract_source_hi.pdf, sha256=99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e)
+2026-12-21 22:19:40,429 | INFO | vaidh.phase1 | Processing client PDF: data/matters/matter-a/petition.pdf (matter=matter-a, doc=matter-a-petition@v1, active=True)
+2026-12-21 22:19:40,556 | INFO | vaidh.phase1 |   -> method=native_pdf | entities=10 | negations=5 | registry=registered | RAM=525.3 MiB
+2026-12-21 22:19:40,557 | INFO | vaidh.phase1 | Processing client PDF: data/matters/matter-a/response_v1.pdf (matter=matter-a, doc=matter-a-response@v1, active=True)
+2026-12-21 22:19:40,696 | INFO | vaidh.phase1 |   -> method=native_pdf | entities=7 | negations=2 | registry=registered | RAM=525.3 MiB
+2026-12-21 22:19:40,697 | INFO | vaidh.phase1 | Processing client PDF: data/matters/matter-a/response_v2.pdf (matter=matter-a, doc=matter-a-response@v2, active=False)
+2026-12-21 22:19:40,857 | INFO | vaidh.phase1 |   -> method=native_pdf | entities=9 | negations=3 | registry=registered | RAM=525.4 MiB
+2026-12-21 22:19:40,857 | INFO | vaidh.phase1 | Processing client PDF: data/matters/matter-b/private_note.pdf (matter=matter-b, doc=matter-b-note@v1, active=True)
+2026-12-21 22:19:41,011 | INFO | vaidh.phase1 |   -> method=native_pdf | entities=9 | negations=2 | registry=registered | RAM=525.4 MiB
+2026-12-21 22:19:41,011 | INFO | vaidh.phase1 | Processing client PDF: data/matters/matter-b/response.pdf (matter=matter-b, doc=matter-b-response@v1, active=True)
+2026-12-21 22:19:41,147 | INFO | vaidh.phase1 |   -> method=native_pdf | entities=7 | negations=3 | registry=registered | RAM=525.4 MiB
+2026-12-21 22:19:41,151 | INFO | vaidh.phase1 | Saved 9 extracted pages to D:\Kanpur\Applied_AI_Student_Pack(5)\vaidh\artifacts\extracted_docs.jsonl
+2026-12-21 22:19:41,151 | INFO | vaidh.phase1 | Saved registry ({'logical_document_versions': 9, 'unique_document_ids': 8, 'duplicate_aliases_recorded': 1, 'by_scope': {'shared_public': 4, 'matter-a': 3, 'matter-b': 2}}) to D:\Kanpur\Applied_AI_Student_Pack(5)\vaidh\artifacts\registry.json
+2026-12-21 22:19:41,151 | INFO | vaidh.phase1 | Chunking full legal corpus (244 records / 1,000,000 words)...
+2026-12-21 22:19:41,899 | INFO | vaidh.phase1 | Chunked 244 docs (1000000 words) into 5845 chunks in 0.75s (offset mismatches: 0, RAM=526.6 MiB)
+2026-12-21 22:19:41,922 | INFO | vaidh.phase1 | OCR eval [controlled-ocr-en/en]: CER(ws_norm)=0.31% | CER(exact)=0.63% | critical=7/7
+2026-12-21 22:19:41,924 | INFO | vaidh.phase1 | OCR eval [controlled-ocr-hi/hi]: CER(ws_norm)=9.77% | CER(exact)=9.77% | critical=1/6
+2026-12-21 22:19:41,925 | INFO | vaidh.phase1 | NER eval (5 docs, 46 gold entities): P=0.9778 R=0.9565 F1=0.9670 (TP=44 FP=1 FN=2)
+2026-12-21 22:19:41,927 | INFO | vaidh.phase1 | Saved Task 1 metrics to D:\Kanpur\Applied_AI_Student_Pack(5)\vaidh\evaluation\task1_metrics.json
+2026-12-21 22:19:41,927 | INFO | vaidh.phase1 | === Vaidh Phase 1 Complete in 121.10s ===

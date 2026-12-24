@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-21T17:49:44.374895+00:00",
+  "coverage": {
+    "corpus_records": 244,
+    "source_words": 1000000,
+    "total_chunks": 5845,
+    "recleaned": false
+  },
+  "sparse": {
+    "num_chunks": 5845,
+    "unique_document_ids": 244,
+    "avg_tokens_per_chunk": 113.58,
+    "index_path": "bm25_index.pkl",
+    "build_seconds": 1.29
+  },
+  "dense": {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dim": 384,
+    "num_chunks": 5845,
+    "unique_document_ids": 244,
+    "dtype": "float32",
+    "matrix_size_mib": 8.56,
+    "normalized": true,
+    "metric": "inner_product_cosine",
+    "faiss_index_file": "dense_faiss.index",
+    "embeddings_file": "dense_embeddings.npy",
+    "build_seconds": 446.54
+  },
+  "hybrid": {
+    "method": "reciprocal_rank_fusion",
+    "rrf_k": 60,
+    "candidate_depth": 100
+  }
+}

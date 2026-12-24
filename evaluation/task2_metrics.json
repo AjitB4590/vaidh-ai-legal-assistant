@@ -1,0 +1,1521 @@
+{
+  "generated_at": "2026-12-21T17:49:46.103634+00:00",
+  "elapsed_seconds": 449.76,
+  "rss_ram_mib": 498.2,
+  "coverage": {
+    "corpus_records": 244,
+    "source_words": 1000000,
+    "total_chunks": 5845,
+    "recleaned": false
+  },
+  "index_build": {
+    "sparse": {
+      "num_chunks": 5845,
+      "unique_document_ids": 244,
+      "avg_tokens_per_chunk": 113.58,
+      "index_path": "bm25_index.pkl"
+    },
+    "dense": {
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "embedding_dim": 384,
+      "num_chunks": 5845,
+      "unique_document_ids": 244,
+      "dtype": "float32",
+      "matrix_size_mib": 8.56,
+      "normalized": true,
+      "metric": "inner_product_cosine",
+      "faiss_index_file": "dense_faiss.index",
+      "embeddings_file": "dense_embeddings.npy"
+    },
+    "sparse_seconds": 1.29,
+    "dense_seconds": 446.54
+  },
+  "q10_derivation": {
+    "document_id": "matter-a-petition",
+    "version_id": "v1",
+    "matter_id": "matter-a",
+    "page": 1,
+    "derived_question": "Under Indian law, whether a disputed no-dues certiﬁcate prevents further payment claims or arbitration — including supporting and limiting material?",
+    "rule_used": "extracted_research_request_clause",
+    "source_offset_start": 744,
+    "source_offset_end": 828,
+    "source_sentence": "whether a disputed no-dues certiﬁcate prevents further\npayment claims or arbitration"
+  },
+  "evaluation": {
+    "matching_rules": {
+      "document_level": "deduplicated document_id match within top 5",
+      "passage_level": "same document_id + text_sha256 + overlap_len/ref_len >= 0.25 within top 5; each reference counted once"
+    },
+    "methods": {
+      "sparse": {
+        "num_queries": 10,
+        "mean_document_recall_at_5": 0.95,
+        "mean_document_mrr_at_5": 0.7167,
+        "mean_passage_recall_at_5": 0.8,
+        "mean_passage_mrr_at_5": 0.5533,
+        "per_query": [
+          {
+            "query_id": "Q01",
+            "top1_document_id": "sc-2438a5933b0f5db1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-2438a5933b0f5db1",
+                "sc-796c056cd27c4167",
+                "sc-26aa2adfaf277f30",
+                "sc-7e4e483983b04ca5"
+              ],
+              "relevant_doc_ids": [
+                "sc-796c056cd27c4167"
+              ],
+              "matched_doc_ids": [
+                "sc-796c056cd27c4167"
+              ],
+              "first_relevant_rank": 2,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.5
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 2,
+              "best_overlap_ratios": {
+                "0": 0.566
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.5
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q02",
+            "top1_document_id": "sc-2438a5933b0f5db1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-2438a5933b0f5db1",
+                "sc-26aa2adfaf277f30",
+                "sc-7e4e483983b04ca5",
+                "sc-796c056cd27c4167"
+              ],
+              "relevant_doc_ids": [
+                "sc-7e4e483983b04ca5"
+              ],
+              "matched_doc_ids": [
+                "sc-7e4e483983b04ca5"
+              ],
+              "first_relevant_rank": 3,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.3333
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 5,
+              "best_overlap_ratios": {
+                "0": 0.7141
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.2
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q03",
+            "top1_document_id": "sc-2438a5933b0f5db1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-2438a5933b0f5db1",
+                "sc-26aa2adfaf277f30",
+                "sc-7e4e483983b04ca5",
+                "sc-796c056cd27c4167"
+              ],
+              "relevant_doc_ids": [
+                "sc-2438a5933b0f5db1"
+              ],
+              "matched_doc_ids": [
+                "sc-2438a5933b0f5db1"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 1,
+              "best_overlap_ratios": {
+                "0": 0.7334
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q04",
+            "top1_document_id": "sc-ab2a746e4d3deaf9",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-ab2a746e4d3deaf9",
+                "sc-efbf193a24e75f12",
+                "sc-d49d61fc4803b680",
+                "sc-2438a5933b0f5db1"
+              ],
+              "relevant_doc_ids": [
+                "sc-efbf193a24e75f12"
+              ],
+              "matched_doc_ids": [
+                "sc-efbf193a24e75f12"
+              ],
+              "first_relevant_rank": 2,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.5
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 3,
+              "best_overlap_ratios": {
+                "0": 0.4441
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.3333
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 5811,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q05",
+            "top1_document_id": "sc-d49d61fc4803b680",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-d49d61fc4803b680",
+                "sc-4c4284c9c3e39208",
+                "sc-cda23a965265eca6",
+                "sc-71a194b827fe7b96",
+                "sc-8dc1834aef48911f"
+              ],
+              "relevant_doc_ids": [
+                "sc-4c4284c9c3e39208"
+              ],
+              "matched_doc_ids": [
+                "sc-4c4284c9c3e39208"
+              ],
+              "first_relevant_rank": 2,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.5
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 2,
+              "best_overlap_ratios": {
+                "0": 0.9989
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.5
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q06",
+            "top1_document_id": "sc-abaf0e20b5b849c1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-abaf0e20b5b849c1",
+                "sc-2a0201a6338e4e2f",
+                "sc-b054af6aaabcea54",
+                "sc-45e5c37cca63743f",
+                "sc-d49d61fc4803b680"
+              ],
+              "relevant_doc_ids": [
+                "sc-abaf0e20b5b849c1"
+              ],
+              "matched_doc_ids": [
+                "sc-abaf0e20b5b849c1"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 0,
+              "first_relevant_rank": null,
+              "best_overlap_ratios": {},
+              "recall_at_k": 0.0,
+              "mrr_at_k": 0.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 5811,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q07",
+            "top1_document_id": "sc-8fcec41b4f558d04",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-8fcec41b4f558d04",
+                "sc-03d72be4fab2889e",
+                "sc-e81b93f8b137786f",
+                "sc-af6eccb2791bee1c"
+              ],
+              "relevant_doc_ids": [
+                "sc-8fcec41b4f558d04"
+              ],
+              "matched_doc_ids": [
+                "sc-8fcec41b4f558d04"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 1,
+              "best_overlap_ratios": {
+                "0": 0.9992
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q08",
+            "top1_document_id": "sc-cda23a965265eca6",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-cda23a965265eca6",
+                "sc-4c4284c9c3e39208",
+                "sc-649bcb272dd36a69",
+                "sc-6bad088d09bc41c0",
+                "sc-f779aac6b4d00d4a"
+              ],
+              "relevant_doc_ids": [
+                "sc-cda23a965265eca6"
+              ],
+              "matched_doc_ids": [
+                "sc-cda23a965265eca6"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 1,
+              "best_overlap_ratios": {
+                "0": 0.4001
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q09",
+            "top1_document_id": "statute-contract-extract",
+            "document_level": {
+              "top_k_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "relevant_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "matched_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 1,
+              "best_overlap_ratios": {
+                "0": 1.0
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 34,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 0,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 5811,
+              "missing_court_kept": 34,
+              "missing_date_kept": 34
+            }
+          },
+          {
+            "query_id": "Q10",
+            "top1_document_id": "sc-2438a5933b0f5db1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-2438a5933b0f5db1",
+                "sc-649bcb272dd36a69",
+                "sc-ab2a746e4d3deaf9",
+                "sc-d49d61fc4803b680",
+                "sc-71a194b827fe7b96"
+              ],
+              "relevant_doc_ids": [
+                "sc-ab2a746e4d3deaf9",
+                "sc-efbf193a24e75f12"
+              ],
+              "matched_doc_ids": [
+                "sc-ab2a746e4d3deaf9"
+              ],
+              "first_relevant_rank": 3,
+              "recall_at_k": 0.5,
+              "mrr_at_k": 0.3333
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 2,
+              "matched_reference_count": 0,
+              "first_relevant_rank": null,
+              "best_overlap_ratios": {},
+              "recall_at_k": 0.0,
+              "mrr_at_k": 0.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 5811,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          }
+        ]
+      },
+      "dense": {
+        "num_queries": 10,
+        "mean_document_recall_at_5": 1.0,
+        "mean_document_mrr_at_5": 0.85,
+        "mean_passage_recall_at_5": 0.6,
+        "mean_passage_mrr_at_5": 0.4083,
+        "per_query": [
+          {
+            "query_id": "Q01",
+            "top1_document_id": "sc-796c056cd27c4167",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-796c056cd27c4167",
+                "sc-26aa2adfaf277f30",
+                "sc-2438a5933b0f5db1",
+                "sc-7e4e483983b04ca5",
+                "sc-2844eb1ef658b157"
+              ],
+              "relevant_doc_ids": [
+                "sc-796c056cd27c4167"
+              ],
+              "matched_doc_ids": [
+                "sc-796c056cd27c4167"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 0,
+              "first_relevant_rank": null,
+              "best_overlap_ratios": {},
+              "recall_at_k": 0.0,
+              "mrr_at_k": 0.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q02",
+            "top1_document_id": "sc-2438a5933b0f5db1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-2438a5933b0f5db1",
+                "sc-7e4e483983b04ca5",
+                "sc-26aa2adfaf277f30"
+              ],
+              "relevant_doc_ids": [
+                "sc-7e4e483983b04ca5"
+              ],
+              "matched_doc_ids": [
+                "sc-7e4e483983b04ca5"
+              ],
+              "first_relevant_rank": 2,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.5
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 2,
+              "best_overlap_ratios": {
+                "0": 0.7141
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.5
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q03",
+            "top1_document_id": "sc-2438a5933b0f5db1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-2438a5933b0f5db1",
+                "sc-7e4e483983b04ca5",
+                "sc-796c056cd27c4167",
+                "sc-26aa2adfaf277f30"
+              ],
+              "relevant_doc_ids": [
+                "sc-2438a5933b0f5db1"
+              ],
+              "matched_doc_ids": [
+                "sc-2438a5933b0f5db1"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 4,
+              "best_overlap_ratios": {
+                "0": 0.42
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.25
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q04",
+            "top1_document_id": "sc-ab2a746e4d3deaf9",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-ab2a746e4d3deaf9",
+                "sc-efbf193a24e75f12",
+                "sc-d49d61fc4803b680",
+                "sc-4c4284c9c3e39208"
+              ],
+              "relevant_doc_ids": [
+                "sc-efbf193a24e75f12"
+              ],
+              "matched_doc_ids": [
+                "sc-efbf193a24e75f12"
+              ],
+              "first_relevant_rank": 2,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.5
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 0,
+              "first_relevant_rank": null,
+              "best_overlap_ratios": {},
+              "recall_at_k": 0.0,
+              "mrr_at_k": 0.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 5811,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q05",
+            "top1_document_id": "sc-4c4284c9c3e39208",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-4c4284c9c3e39208",
+                "sc-d49d61fc4803b680",
+                "sc-2438a5933b0f5db1",
+                "sc-cda23a965265eca6",
+                "sc-f779aac6b4d00d4a"
+              ],
+              "relevant_doc_ids": [
+                "sc-4c4284c9c3e39208"
+              ],
+              "matched_doc_ids": [
+                "sc-4c4284c9c3e39208"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 1,
+              "best_overlap_ratios": {
+                "0": 0.9989
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q06",
+            "top1_document_id": "sc-abaf0e20b5b849c1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-abaf0e20b5b849c1",
+                "sc-2438a5933b0f5db1",
+                "sc-d49d61fc4803b680",
+                "sc-ab2a746e4d3deaf9",
+                "sc-cda23a965265eca6"
+              ],
+              "relevant_doc_ids": [
+                "sc-abaf0e20b5b849c1"
+              ],
+              "matched_doc_ids": [
+                "sc-abaf0e20b5b849c1"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 0,
+              "first_relevant_rank": null,
+              "best_overlap_ratios": {},
+              "recall_at_k": 0.0,
+              "mrr_at_k": 0.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 5811,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q07",
+            "top1_document_id": "sc-8fcec41b4f558d04",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-8fcec41b4f558d04",
+                "sc-03d72be4fab2889e",
+                "sc-46177ea269acd6e5",
+                "sc-eca0bff456758075",
+                "sc-7d10951f74793108"
+              ],
+              "relevant_doc_ids": [
+                "sc-8fcec41b4f558d04"
+              ],
+              "matched_doc_ids": [
+                "sc-8fcec41b4f558d04"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 1,
+              "best_overlap_ratios": {
+                "0": 0.9992
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q08",
+            "top1_document_id": "sc-cda23a965265eca6",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-cda23a965265eca6",
+                "sc-2438a5933b0f5db1",
+                "sc-d49d61fc4803b680"
+              ],
+              "relevant_doc_ids": [
+                "sc-cda23a965265eca6"
+              ],
+              "matched_doc_ids": [
+                "sc-cda23a965265eca6"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 1,
+              "best_overlap_ratios": {
+                "0": 0.5271
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q09",
+            "top1_document_id": "statute-contract-extract",
+            "document_level": {
+              "top_k_doc_ids": [
+                "statute-contract-extract",
+                "statute-limitation-extract"
+              ],
+              "relevant_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "matched_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 3,
+              "best_overlap_ratios": {
+                "0": 1.0
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.3333
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 34,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 0,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 5811,
+              "missing_court_kept": 34,
+              "missing_date_kept": 34
+            }
+          },
+          {
+            "query_id": "Q10",
+            "top1_document_id": "sc-4c4284c9c3e39208",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-4c4284c9c3e39208",
+                "sc-efbf193a24e75f12",
+                "sc-abaf0e20b5b849c1",
+                "sc-ab2a746e4d3deaf9",
+                "sc-d49d61fc4803b680"
+              ],
+              "relevant_doc_ids": [
+                "sc-ab2a746e4d3deaf9",
+                "sc-efbf193a24e75f12"
+              ],
+              "matched_doc_ids": [
+                "sc-efbf193a24e75f12",
+                "sc-ab2a746e4d3deaf9"
+              ],
+              "first_relevant_rank": 2,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.5
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 2,
+              "matched_reference_count": 0,
+              "first_relevant_rank": null,
+              "best_overlap_ratios": {},
+              "recall_at_k": 0.0,
+              "mrr_at_k": 0.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 5811,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          }
+        ]
+      },
+      "hybrid": {
+        "num_queries": 10,
+        "mean_document_recall_at_5": 0.95,
+        "mean_document_mrr_at_5": 0.825,
+        "mean_passage_recall_at_5": 0.8,
+        "mean_passage_mrr_at_5": 0.515,
+        "per_query": [
+          {
+            "query_id": "Q01",
+            "top1_document_id": "sc-796c056cd27c4167",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-796c056cd27c4167",
+                "sc-2438a5933b0f5db1",
+                "sc-26aa2adfaf277f30",
+                "sc-7e4e483983b04ca5"
+              ],
+              "relevant_doc_ids": [
+                "sc-796c056cd27c4167"
+              ],
+              "matched_doc_ids": [
+                "sc-796c056cd27c4167"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 5,
+              "best_overlap_ratios": {
+                "0": 0.566
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.2
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q02",
+            "top1_document_id": "sc-2438a5933b0f5db1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-2438a5933b0f5db1",
+                "sc-7e4e483983b04ca5",
+                "sc-26aa2adfaf277f30",
+                "sc-796c056cd27c4167"
+              ],
+              "relevant_doc_ids": [
+                "sc-7e4e483983b04ca5"
+              ],
+              "matched_doc_ids": [
+                "sc-7e4e483983b04ca5"
+              ],
+              "first_relevant_rank": 2,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.5
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 2,
+              "best_overlap_ratios": {
+                "0": 0.7141
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.5
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q03",
+            "top1_document_id": "sc-2438a5933b0f5db1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-2438a5933b0f5db1",
+                "sc-26aa2adfaf277f30",
+                "sc-7e4e483983b04ca5",
+                "sc-796c056cd27c4167"
+              ],
+              "relevant_doc_ids": [
+                "sc-2438a5933b0f5db1"
+              ],
+              "matched_doc_ids": [
+                "sc-2438a5933b0f5db1"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 4,
+              "best_overlap_ratios": {
+                "0": 0.7334
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.25
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q04",
+            "top1_document_id": "sc-ab2a746e4d3deaf9",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-ab2a746e4d3deaf9",
+                "sc-efbf193a24e75f12",
+                "sc-d49d61fc4803b680",
+                "sc-4c4284c9c3e39208"
+              ],
+              "relevant_doc_ids": [
+                "sc-efbf193a24e75f12"
+              ],
+              "matched_doc_ids": [
+                "sc-efbf193a24e75f12"
+              ],
+              "first_relevant_rank": 2,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.5
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 5,
+              "best_overlap_ratios": {
+                "0": 0.4441
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.2
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 5811,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q05",
+            "top1_document_id": "sc-4c4284c9c3e39208",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-4c4284c9c3e39208",
+                "sc-d49d61fc4803b680",
+                "sc-71a194b827fe7b96",
+                "sc-f779aac6b4d00d4a",
+                "sc-cda23a965265eca6"
+              ],
+              "relevant_doc_ids": [
+                "sc-4c4284c9c3e39208"
+              ],
+              "matched_doc_ids": [
+                "sc-4c4284c9c3e39208"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 1,
+              "best_overlap_ratios": {
+                "0": 0.9989
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q06",
+            "top1_document_id": "sc-abaf0e20b5b849c1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-abaf0e20b5b849c1",
+                "sc-2a0201a6338e4e2f",
+                "sc-ab2a746e4d3deaf9",
+                "sc-cda23a965265eca6",
+                "sc-d49d61fc4803b680"
+              ],
+              "relevant_doc_ids": [
+                "sc-abaf0e20b5b849c1"
+              ],
+              "matched_doc_ids": [
+                "sc-abaf0e20b5b849c1"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 0,
+              "first_relevant_rank": null,
+              "best_overlap_ratios": {},
+              "recall_at_k": 0.0,
+              "mrr_at_k": 0.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 5811,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q07",
+            "top1_document_id": "sc-8fcec41b4f558d04",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-8fcec41b4f558d04",
+                "sc-03d72be4fab2889e",
+                "sc-af6eccb2791bee1c",
+                "sc-eca0bff456758075",
+                "sc-c99fe723734e332b"
+              ],
+              "relevant_doc_ids": [
+                "sc-8fcec41b4f558d04"
+              ],
+              "matched_doc_ids": [
+                "sc-8fcec41b4f558d04"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 1,
+              "best_overlap_ratios": {
+                "0": 0.9992
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q08",
+            "top1_document_id": "sc-cda23a965265eca6",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-cda23a965265eca6",
+                "sc-2438a5933b0f5db1",
+                "sc-f779aac6b4d00d4a"
+              ],
+              "relevant_doc_ids": [
+                "sc-cda23a965265eca6"
+              ],
+              "matched_doc_ids": [
+                "sc-cda23a965265eca6"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 1,
+              "best_overlap_ratios": {
+                "0": 0.4001
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q09",
+            "top1_document_id": "statute-contract-extract",
+            "document_level": {
+              "top_k_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "relevant_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "matched_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 1,
+              "best_overlap_ratios": {
+                "0": 1.0
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 34,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 0,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 5811,
+              "missing_court_kept": 34,
+              "missing_date_kept": 34
+            }
+          },
+          {
+            "query_id": "Q10",
+            "top1_document_id": "sc-abaf0e20b5b849c1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-abaf0e20b5b849c1",
+                "sc-4c4284c9c3e39208",
+                "sc-d49d61fc4803b680",
+                "sc-ab2a746e4d3deaf9"
+              ],
+              "relevant_doc_ids": [
+                "sc-ab2a746e4d3deaf9",
+                "sc-efbf193a24e75f12"
+              ],
+              "matched_doc_ids": [
+                "sc-ab2a746e4d3deaf9"
+              ],
+              "first_relevant_rank": 4,
+              "recall_at_k": 0.5,
+              "mrr_at_k": 0.25
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 2,
+              "matched_reference_count": 0,
+              "first_relevant_rank": null,
+              "best_overlap_ratios": {},
+              "recall_at_k": 0.0,
+              "mrr_at_k": 0.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 5811,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "abstention_check": {
+    "query": "What is the weather forecast and cricket match score in Mumbai tomorrow?",
+    "abstained": true,
+    "reason": "insufficient_evidence (max_passage_cov=0.14, best_sent_cov=0.14, top_dense=0.33205)"
+  },
+  "metadata_filter_examples": {
+    "Q01_date_cutoff_2005_12_31": {
+      "total_chunks": 5845,
+      "passed": 3104,
+      "excluded_court_mismatch": 0,
+      "excluded_missing_court": 34,
+      "excluded_after_date": 2707,
+      "excluded_missing_date": 0,
+      "excluded_document_type": 0,
+      "missing_court_kept": 0,
+      "missing_date_kept": 0
+    },
+    "Q09_null_court_and_date_statute": {
+      "total_chunks": 5845,
+      "passed": 34,
+      "excluded_court_mismatch": 0,
+      "excluded_missing_court": 0,
+      "excluded_after_date": 0,
+      "excluded_missing_date": 0,
+      "excluded_document_type": 5811,
+      "missing_court_kept": 34,
+      "missing_date_kept": 34
+    }
+  },
+  "non_top1_examples": [
+    {
+      "method": "sparse",
+      "query_id": "Q01",
+      "top1_returned": "sc-2438a5933b0f5db1",
+      "known_relevant": [
+        "sc-796c056cd27c4167"
+      ],
+      "first_relevant_rank": 2
+    },
+    {
+      "method": "sparse",
+      "query_id": "Q02",
+      "top1_returned": "sc-2438a5933b0f5db1",
+      "known_relevant": [
+        "sc-7e4e483983b04ca5"
+      ],
+      "first_relevant_rank": 3
+    },
+    {
+      "method": "sparse",
+      "query_id": "Q04",
+      "top1_returned": "sc-ab2a746e4d3deaf9",
+      "known_relevant": [
+        "sc-efbf193a24e75f12"
+      ],
+      "first_relevant_rank": 2
+    },
+    {
+      "method": "sparse",
+      "query_id": "Q05",
+      "top1_returned": "sc-d49d61fc4803b680",
+      "known_relevant": [
+        "sc-4c4284c9c3e39208"
+      ],
+      "first_relevant_rank": 2
+    },
+    {
+      "method": "sparse",
+      "query_id": "Q10",
+      "top1_returned": "sc-2438a5933b0f5db1",
+      "known_relevant": [
+        "sc-ab2a746e4d3deaf9",
+        "sc-efbf193a24e75f12"
+      ],
+      "first_relevant_rank": 3
+    },
+    {
+      "method": "dense",
+      "query_id": "Q02",
+      "top1_returned": "sc-2438a5933b0f5db1",
+      "known_relevant": [
+        "sc-7e4e483983b04ca5"
+      ],
+      "first_relevant_rank": 2
+    },
+    {
+      "method": "dense",
+      "query_id": "Q04",
+      "top1_returned": "sc-ab2a746e4d3deaf9",
+      "known_relevant": [
+        "sc-efbf193a24e75f12"
+      ],
+      "first_relevant_rank": 2
+    },
+    {
+      "method": "dense",
+      "query_id": "Q10",
+      "top1_returned": "sc-4c4284c9c3e39208",
+      "known_relevant": [
+        "sc-ab2a746e4d3deaf9",
+        "sc-efbf193a24e75f12"
+      ],
+      "first_relevant_rank": 2
+    },
+    {
+      "method": "hybrid",
+      "query_id": "Q02",
+      "top1_returned": "sc-2438a5933b0f5db1",
+      "known_relevant": [
+        "sc-7e4e483983b04ca5"
+      ],
+      "first_relevant_rank": 2
+    },
+    {
+      "method": "hybrid",
+      "query_id": "Q04",
+      "top1_returned": "sc-ab2a746e4d3deaf9",
+      "known_relevant": [
+        "sc-efbf193a24e75f12"
+      ],
+      "first_relevant_rank": 2
+    },
+    {
+      "method": "hybrid",
+      "query_id": "Q10",
+      "top1_returned": "sc-abaf0e20b5b849c1",
+      "known_relevant": [
+        "sc-ab2a746e4d3deaf9",
+        "sc-efbf193a24e75f12"
+      ],
+      "first_relevant_rank": 4
+    }
+  ]
+}

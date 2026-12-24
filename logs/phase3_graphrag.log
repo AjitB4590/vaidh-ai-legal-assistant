@@ -1,0 +1,11 @@
+2026-12-21 23:26:55,744 | INFO | vaidh.phase3 | === Vaidh Phase 3 (Task 2 Part 2: GraphRAG Experiment) Start ===
+2026-12-21 23:26:55,744 | INFO | vaidh.phase3 | Initial RSS RAM: 55.3 MiB
+2026-12-21 23:26:55,873 | INFO | vaidh.phase3 | Built legal graph: 12 records | 36 nodes ({'document': 12, 'legal_provision': 24}) | 44 edges ({'CITES_CASE': 6, 'CITES_PROVISION': 24, 'DEFINED_IN': 14}) | ambiguous_skipped=9 | unconnected=['sc-efbf193a24e75f12']
+2026-12-21 23:26:55,915 | INFO | vaidh.phase3 | Verified exact source offsets for 44 / 44 graph edges
+2026-12-21 23:26:55,939 | INFO | vaidh.phase3 | [Q09] paths=4 (allowed=0, blocked_by_filter=4, unsuccessful=0) | boosted_chunks=0 | top1 OFF=statute-contract-extract ON=statute-contract-extract
+2026-12-21 23:26:55,960 | INFO | vaidh.phase3 | [Q01] paths=18 (allowed=15, blocked_by_filter=3, unsuccessful=4) | boosted_chunks=20 | top1 OFF=sc-796c056cd27c4167 ON=sc-796c056cd27c4167
+2026-12-21 23:26:55,976 | INFO | vaidh.phase3 | [Q06] paths=13 (allowed=10, blocked_by_filter=3, unsuccessful=1) | boosted_chunks=13 | top1 OFF=sc-abaf0e20b5b849c1 ON=sc-abaf0e20b5b849c1
+2026-12-21 23:26:55,977 | INFO | vaidh.phase3 | EVAL GRAPH OFF | Doc R@5=1.0000 MRR@5=1.0000 | Pas R@5=0.6667 MRR@5=0.4000
+2026-12-21 23:26:55,977 | INFO | vaidh.phase3 | EVAL GRAPH ON  | Doc R@5=1.0000 MRR@5=1.0000 | Pas R@5=0.6667 MRR@5=0.4000
+2026-12-21 23:26:55,985 | INFO | vaidh.phase3 | Saved GraphRAG artifacts & metrics in 0.24s
+2026-12-21 23:26:55,985 | INFO | vaidh.phase3 | === Vaidh Phase 3 Complete ===

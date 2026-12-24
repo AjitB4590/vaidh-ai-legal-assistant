@@ -1,0 +1,45 @@
+# Vaidh AI Legal Assistant - Windows / CPU-friendly dependencies (Python 3.10 recommended)
+#
+# Recommended setup (avoids installing a large CUDA PyTorch wheel):
+#   python -m venv .venv
+#   .venv\Scripts\activate
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch
+#   pip install -r requirements.txt
+
+# UI
+streamlit>=1.36,<2.0
+
+# PDF extraction & page rendering (no external Poppler required with pypdfium2)
+pdfplumber>=0.11
+pypdfium2>=4.30
+pymupdf>=1.24
+pillow>=10.3
+
+# OCR (English + Hindi Devanagari support)
+# Option A (pure pip, no binary installer): easyocr (requires torch)
+easyocr>=1.7
+# Option B (optional if Tesseract-OCR binary with eng+hin traineddata is installed):
+pytesseract>=0.3.10
+
+# Core numerical, tabular, graph & profiling
+numpy>=1.26,<2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+networkx>=3.2
+psutil>=5.9
+tqdm>=4.66
+matplotlib>=3.8
+rapidfuzz>=3.9
+
+# Retrieval (Sparse + Dense) & ML training (Reranker + Meeting Classifier)
+rank-bm25>=0.2.2
+faiss-cpu>=1.8
+torch>=2.2
+transformers>=4.42
+sentence-transformers>=3.0
+accelerate>=0.33
+datasets>=2.20
+
+# Testing
+pytest>=8.0,<9.0

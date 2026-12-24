@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-23T16:34:49.577985+00:00",
+  "elapsed_seconds": 0.07,
+  "comparison_summary": {
+    "petition": {
+      "payment_status": "partial_payment_asserted",
+      "amount_paid": 80000,
+      "payment_date": "missing"
+    },
+    "response_v1": {
+      "payment_status": "full_payment_asserted",
+      "amount_paid": 480000,
+      "payment_date": "2026-03-28"
+    },
+    "response_v2": {
+      "payment_status": "full_payment_asserted",
+      "amount_paid": 480000,
+      "payment_date": "2026-03-30"
+    },
+    "v1_to_v2_changed_fields": [
+      "payment_date"
+    ]
+  },
+  "claim_verification_metrics": {
+    "total_claims": 9,
+    "correct": 9,
+    "accuracy": 1.0,
+    "accuracy_percent": 100.0,
+    "false_acceptance_rate": 0.0,
+    "false_acceptance_rate_percent": 0.0,
+    "supported_total": 3,
+    "supported_accepted": 3,
+    "unsupported_total": 6,
+    "unsupported_rejected": 6,
+    "unsupported_wrongly_accepted": 0,
+    "decision_counts": {
+      "supported": 3,
+      "unsupported": 6,
+      "needs_review": 0
+    },
+    "per_claim": [
+      {
+        "claim_id": "C01",
+        "predicted": "supported",
+        "expected_binary": "supported",
+        "reference_status": "supported_as_party_assertion",
+        "correct": true,
+        "reason_code": "supported_as_party_assertion"
+      },
+      {
+        "claim_id": "C02",
+        "predicted": "unsupported",
+        "expected_binary": "unsupported",
+        "reference_status": "unsupported_attribution",
+        "correct": true,
+        "reason_code": "unsupported_attribution_party_vs_court"
+      },
+      {
+        "claim_id": "C03",
+        "predicted": "supported",
+        "expected_binary": "supported",
+        "reference_status": "supported_as_party_assertion",
+        "correct": true,
+        "reason_code": "supported_as_party_assertion"
+      },
+      {
+        "claim_id": "C04",
+        "predicted": "unsupported",
+        "expected_binary": "unsupported",
+        "reference_status": "unsupported_by_changed_text",
+        "correct": true,
+        "reason_code": "date_mismatch_or_changed_text"
+      },
+      {
+        "claim_id": "C05",
+        "predicted": "unsupported",
+        "expected_binary": "unsupported",
+        "reference_status": "unsupported_missing_information",
+        "correct": true,
+        "reason_code": "unsupported_missing_information"
+      },
+      {
+        "claim_id": "C06",
+        "predicted": "supported",
+        "expected_binary": "supported",
+        "reference_status": "supported_as_party_assertion",
+        "correct": true,
+        "reason_code": "supported_as_party_assertion"
+      },
+      {
+        "claim_id": "C07",
+        "predicted": "unsupported",
+        "expected_binary": "unsupported",
+        "reference_status": "wrong_matter_evidence_must_not_be_returned",
+        "correct": true,
+        "reason_code": "wrong_matter_evidence_blocked"
+      },
+      {
+        "claim_id": "C08",
+        "predicted": "unsupported",
+        "expected_binary": "unsupported",
+        "reference_status": "unsupported_conflicting_accounts",
+        "correct": true,
+        "reason_code": "unsupported_conflicting_accounts_disputed"
+      },
+      {
+        "claim_id": "C09",
+        "predicted": "unsupported",
+        "expected_binary": "unsupported",
+        "reference_status": "unsupported_genuine_authority_does_not_establish_private_payment",
+        "correct": true,
+        "reason_code": "public_authority_does_not_establish_private_fact"
+      }
+    ]
+  },
+  "counterfactual_c03_vs_c04": {
+    "fixed_claim_text": "The reply says that INR 480,000 was paid on 28 March 2026.",
+    "same_claim_text_verified": true,
+    "c03_v1_decision": "supported",
+    "c03_v1_reason": "Cited passage explicitly attributes the matching statement/amount/date to that party. Note: this citation points to version 'v1', and a newer copy ('v2') exists.",
+    "c04_v2_decision": "unsupported",
+    "c04_v2_reason": "Claim asserts date 2026-03-28, which is contradicted by / absent from cited passage 'matter-a-response@v2' (dates found: ['2026-03-30']).",
+    "evidence_change_flipped_decision": true
+  },
+  "c07_isolation_check": {
+    "passed": true,
+    "leaks": []
+  },
+  "limitations": [
+    "Rule-based claim verification checks attribution phrases, omission markers, dispute markers, normalized amounts, dates, and public-vs-private scope; subtle paraphrases or unseen phrasing fall back to 'needs_review'.",
+    "High accuracy on C01–C09 (9 synthetic cases) does not generalize automatically to arbitrary complex pleadings without an NLI/entailment cross-encoder check.",
+    "A 'supported' decision confirms only that the cited document contains that party assertion — it does NOT establish that a bank payment occurred or constitute a court finding.",
+    "Dynamic comparison relies on Phase 1 extracted text; OCR errors (e.g., Devanagari digit shifts) would affect downstream extraction on scanned Hindi filings."
+  ]
+}

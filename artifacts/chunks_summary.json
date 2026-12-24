@@ -1,0 +1,24 @@
+{
+  "source_documents": 244,
+  "unique_document_ids": 244,
+  "source_words": 1000000,
+  "total_chunks": 5845,
+  "total_chunk_words_including_overlap": 1078645,
+  "verified_exact_offsets": 5845,
+  "offset_mismatches": 0,
+  "documents_by_type": {
+    "judgment": 241,
+    "statutory_extract": 3
+  },
+  "chunks_by_type": {
+    "judgment": 5811,
+    "statutory_extract": 34
+  },
+  "chunking_params": {
+    "target_words": 200,
+    "max_words": 260,
+    "overlap_words": 35,
+    "recleaned": false
+  },
+  "chunks_file": "chunks.jsonl"
+}

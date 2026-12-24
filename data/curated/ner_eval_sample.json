@@ -1,0 +1,93 @@
+{
+  "description": "Manually checked gold NER evaluation sample for Task 1 (evaluation ONLY; never used as input to ner.py).",
+  "labels": ["AMOUNT", "DATE", "LEGAL_REF", "PERSON"],
+  "matching_rule": "exact_span_text_and_label_multiset",
+  "notes": "Includes client pleadings (matter-a & matter-b) and the English Contract Act p.31 snippet entities. 'A', 'B', 'C' single-letter placeholders in statutory illustrations and 'Central Government'/'State Government' are excluded from PERSON. Note: legal references like 's. 74', 'Act 6 of 1899', 's. 4' and amounts like 'Rs. 1,000' are checked against the exact PyMuPDF text.",
+  "samples": [
+    {
+      "document_id": "matter-a-petition",
+      "version_id": "v1",
+      "page": 1,
+      "source_file": "data/matters/matter-a/petition.pdf",
+      "entities": [
+        {"label": "PERSON", "text": "ASTER COMPONENTS"},
+        {"label": "PERSON", "text": "Aster Components"},
+        {"label": "PERSON", "text": "Horizon Assemblies"},
+        {"label": "AMOUNT", "text": "INR 480,000"},
+        {"label": "DATE", "text": "12 February 2026"},
+        {"label": "DATE", "text": "15 March 2026"},
+        {"label": "AMOUNT", "text": "INR 80,000"},
+        {"label": "AMOUNT", "text": "INR 400,000"},
+        {"label": "AMOUNT", "text": "INR 80,000"},
+        {"label": "DATE", "text": "29 March 2026"}
+      ]
+    },
+    {
+      "document_id": "matter-a-response",
+      "version_id": "v1",
+      "page": 1,
+      "source_file": "data/matters/matter-a/response_v1.pdf",
+      "entities": [
+        {"label": "PERSON", "text": "HORIZON ASSEMBLIES"},
+        {"label": "PERSON", "text": "Horizon Assemblies"},
+        {"label": "PERSON", "text": "Aster Components"},
+        {"label": "AMOUNT", "text": "INR 480,000"},
+        {"label": "AMOUNT", "text": "INR 480,000"},
+        {"label": "DATE", "text": "28 March 2026"},
+        {"label": "DATE", "text": "29 March 2026"}
+      ]
+    },
+    {
+      "document_id": "matter-b-note",
+      "version_id": "v1",
+      "page": 1,
+      "source_file": "data/matters/matter-b/private_note.pdf",
+      "entities": [
+        {"label": "PERSON", "text": "MALABAR TRADING"},
+        {"label": "PERSON", "text": "Malabar Trading"},
+        {"label": "PERSON", "text": "Coastal Devices"},
+        {"label": "AMOUNT", "text": "INR 480,000"},
+        {"label": "PERSON", "text": "Malabar Trading"},
+        {"label": "AMOUNT", "text": "INR 160,000"},
+        {"label": "DATE", "text": "7 April 2026"},
+        {"label": "AMOUNT", "text": "INR 320,000"},
+        {"label": "AMOUNT", "text": "INR 210,000"}
+      ]
+    },
+    {
+      "document_id": "matter-b-response",
+      "version_id": "v1",
+      "page": 1,
+      "source_file": "data/matters/matter-b/response.pdf",
+      "entities": [
+        {"label": "PERSON", "text": "COASTAL DEVICES"},
+        {"label": "PERSON", "text": "Coastal Devices"},
+        {"label": "PERSON", "text": "Malabar Trading"},
+        {"label": "AMOUNT", "text": "INR 480,000"},
+        {"label": "PERSON", "text": "Coastal Devices"},
+        {"label": "AMOUNT", "text": "INR 160,000"},
+        {"label": "DATE", "text": "7 April 2026"}
+      ]
+    },
+    {
+      "document_id": "statute-contract-extract-source",
+      "version_id": "download-snapshot",
+      "page": 31,
+      "source_file": "data/raw_pdfs/statute-contract_source_en.pdf",
+      "entities": [
+        {"label": "AMOUNT", "text": "Rs. 1,000"},
+        {"label": "AMOUNT", "text": "Rs. 500"},
+        {"label": "AMOUNT", "text": "Rs. 500"},
+        {"label": "AMOUNT", "text": "Rs. 1,000"},
+        {"label": "AMOUNT", "text": "Rs. 5,000"},
+        {"label": "AMOUNT", "text": "Rs. 5,000"},
+        {"label": "AMOUNT", "text": "Rs. 500"},
+        {"label": "LEGAL_REF", "text": "Act 6 of 1899"},
+        {"label": "LEGAL_REF", "text": "s. 4"},
+        {"label": "LEGAL_REF", "text": "s. 74"},
+        {"label": "LEGAL_REF", "text": "A.O. 1937"},
+        {"label": "LEGAL_REF", "text": "A.O. 1950"}
+      ]
+    }
+  ]
+}

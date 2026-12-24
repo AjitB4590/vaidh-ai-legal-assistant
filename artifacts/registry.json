@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-21T16:49:41.149199+00:00",
+  "document_versions": 9,
+  "documents": [
+    {
+      "document_id": "statute-contract-extract-source",
+      "version_id": "download-snapshot",
+      "revision_of": null,
+      "is_active": true,
+      "has_newer_version": false,
+      "newer_version_id": null,
+      "matter_id": null,
+      "scope": "shared_public",
+      "title": "Native extraction and statute source inspection",
+      "language": "en",
+      "synthetic": false,
+      "source_file": "data/raw_pdfs/statute-contract_source_en.pdf",
+      "sha256": "85a7a066098255c93001d678aeaf483f91d3080918363c03b78d40c3eeb8b386",
+      "aliases": [],
+      "duplicate_checks": [],
+      "pages_processed": [
+        31
+      ],
+      "text_sha256": "a6324f769d3082fe2701c49be980da97aad31b0836986a95252f266f84b04870",
+      "extraction_method": "native_pdf",
+      "page_image_paths": [
+        "artifacts/page_images/statute-contract-extract-source_download-snapshot_p31.png"
+      ],
+      "registered_at": "2026-12-21T16:47:41.106094+00:00"
+    },
+    {
+      "document_id": "statute-contract-source-hi",
+      "version_id": "download-snapshot",
+      "revision_of": null,
+      "is_active": true,
+      "has_newer_version": false,
+      "newer_version_id": null,
+      "matter_id": null,
+      "scope": "shared_public",
+      "title": "Hindi native extraction; not an image-only scan",
+      "language": "hi",
+      "synthetic": false,
+      "source_file": "data/raw_pdfs/statute_contract_source_hi.pdf",
+      "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "aliases": [
+        "data/raw_pdfs/statute_contract_source_hi_duplicate.pdf"
+      ],
+      "duplicate_checks": [
+        {
+          "alias_path": "data/raw_pdfs/statute_contract_source_hi_duplicate.pdf",
+          "sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+          "matched_primary": "data/raw_pdfs/statute_contract_source_hi.pdf",
+          "checked_at": "2026-12-21T16:49:40.429050+00:00"
+        }
+      ],
+      "pages_processed": [
+        2
+      ],
+      "text_sha256": "542b02affcd8bade884588db28e9894e6d962796497a69858407d1520dce2086",
+      "extraction_method": "ocr_easyocr",
+      "page_image_paths": [
+        "artifacts/page_images/statute-contract-source-hi_download-snapshot_p2.png"
+      ],
+      "registered_at": "2026-12-21T16:48:56.574182+00:00"
+    },
+    {
+      "document_id": "controlled-ocr-en",
+      "version_id": "v1",
+      "revision_of": null,
+      "is_active": true,
+      "has_newer_version": false,
+      "newer_version_id": null,
+      "matter_id": null,
+      "scope": "shared_public",
+      "title": "Controlled image-only OCR exercise; rasterised from lab-generated text",
+      "language": "en",
+      "synthetic": true,
+      "source_file": "data/raw_pdfs/controlled_ocr_en_scan.pdf",
+      "sha256": "a2bc77cfd4e5c3be719ea86ec0726ff6cb65573e87858bb446fe8f16fc464a8c",
+      "aliases": [],
+      "duplicate_checks": [],
+      "pages_processed": [
+        1
+      ],
+      "text_sha256": "9e2e2e6e33082b7f1b3e820abb72f3da1f260ec45629fffb37a5307263287a1a",
+      "extraction_method": "ocr_easyocr",
+      "page_image_paths": [
+        "artifacts/page_images/controlled-ocr-en_v1_p1.png"
+      ],
+      "registered_at": "2026-12-21T16:49:15.703970+00:00"
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "version_id": "v1",
+      "revision_of": null,
+      "is_active": true,
+      "has_newer_version": false,
+      "newer_version_id": null,
+      "matter_id": null,
+      "scope": "shared_public",
+      "title": "Controlled image-only OCR exercise; rasterised from lab-generated text",
+      "language": "hi",
+      "synthetic": true,
+      "source_file": "data/raw_pdfs/controlled_ocr_hi_scan.pdf",
+      "sha256": "c8ac0ab2202ee0f960492f20ac7cb6dd220dd0379fddf25dd787ea351ec22721",
+      "aliases": [],
+      "duplicate_checks": [],
+      "pages_processed": [
+        1
+      ],
+      "text_sha256": "c319bc529fe70c4e2d9737526582b4751577c46ceba9b9b09c5973d5f81fea65",
+      "extraction_method": "ocr_easyocr",
+      "page_image_paths": [
+        "artifacts/page_images/controlled-ocr-hi_v1_p1.png"
+      ],
+      "registered_at": "2026-12-21T16:49:40.385655+00:00"
+    },
+    {
+      "document_id": "matter-a-petition",
+      "version_id": "v1",
+      "revision_of": null,
+      "is_active": true,
+      "has_newer_version": false,
+      "newer_version_id": null,
+      "matter_id": "matter-a",
+      "scope": "private_client",
+      "title": "ASTER COMPONENTS - PETITION",
+      "language": "en",
+      "synthetic": true,
+      "source_file": "data/matters/matter-a/petition.pdf",
+      "sha256": "4f852886b359fc814f75684e6dd1b0d14e95cfdb33e8ba0dc0ca67f26401b5ce",
+      "aliases": [],
+      "duplicate_checks": [],
+      "pages_processed": [
+        1
+      ],
+      "text_sha256": "5803797537103b4d79c6a9351f0daed63c7baf125f1809c7efd9788336f0620a",
+      "extraction_method": "native_pdf",
+      "page_image_paths": [
+        "artifacts/page_images/matter-a-petition_v1_p1.png"
+      ],
+      "registered_at": "2026-12-21T16:49:40.556610+00:00"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version_id": "v1",
+      "revision_of": null,
+      "is_active": true,
+      "has_newer_version": true,
+      "newer_version_id": "v2",
+      "matter_id": "matter-a",
+      "scope": "private_client",
+      "title": "HORIZON ASSEMBLIES - RESPONSE V1",
+      "language": "en",
+      "synthetic": true,
+      "source_file": "data/matters/matter-a/response_v1.pdf",
+      "sha256": "8a8354cf5f82b2c6b5f59548609221e725e9046acfb9c548b19836cb289c81f5",
+      "aliases": [],
+      "duplicate_checks": [],
+      "pages_processed": [
+        1
+      ],
+      "text_sha256": "c1bd4b94a8c4393dd91de415b6372a8102cc6e947eec82d5dce165e19cefaebe",
+      "extraction_method": "native_pdf",
+      "page_image_paths": [
+        "artifacts/page_images/matter-a-response_v1_p1.png"
+      ],
+      "registered_at": "2026-12-21T16:49:40.696545+00:00"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version_id": "v2",
+      "revision_of": "v1",
+      "is_active": false,
+      "has_newer_version": false,
+      "newer_version_id": null,
+      "matter_id": "matter-a",
+      "scope": "private_client",
+      "title": "HORIZON ASSEMBLIES - RESPONSE V2",
+      "language": "en",
+      "synthetic": true,
+      "source_file": "data/matters/matter-a/response_v2.pdf",
+      "sha256": "a4abdfb3a28f40dd441ed14263168b3a2fb56f39fe1cea1ce2ea2cf7f15fb9b6",
+      "aliases": [],
+      "duplicate_checks": [],
+      "pages_processed": [
+        1
+      ],
+      "text_sha256": "433aeed81c13edb8a9ddda16760369b425211f4b9589302b2d738a6acd0f25d0",
+      "extraction_method": "native_pdf",
+      "page_image_paths": [
+        "artifacts/page_images/matter-a-response_v2_p1.png"
+      ],
+      "registered_at": "2026-12-21T16:49:40.857170+00:00"
+    },
+    {
+      "document_id": "matter-b-note",
+      "version_id": "v1",
+      "revision_of": null,
+      "is_active": true,
+      "has_newer_version": false,
+      "newer_version_id": null,
+      "matter_id": "matter-b",
+      "scope": "private_client",
+      "title": "MALABAR TRADING - PRIVATE MATTER NOTE",
+      "language": "en",
+      "synthetic": true,
+      "source_file": "data/matters/matter-b/private_note.pdf",
+      "sha256": "abbce187b55a5c5d66c88e0bf093d7e254aa4043430eed3cb5c8ab897c598d5d",
+      "aliases": [],
+      "duplicate_checks": [],
+      "pages_processed": [
+        1
+      ],
+      "text_sha256": "0c33ea3b1583eeae6a06149665af10274df7e49a62099c099252fdc01d03b095",
+      "extraction_method": "native_pdf",
+      "page_image_paths": [
+        "artifacts/page_images/matter-b-note_v1_p1.png"
+      ],
+      "registered_at": "2026-12-21T16:49:41.011231+00:00"
+    },
+    {
+      "document_id": "matter-b-response",
+      "version_id": "v1",
+      "revision_of": null,
+      "is_active": true,
+      "has_newer_version": false,
+      "newer_version_id": null,
+      "matter_id": "matter-b",
+      "scope": "private_client",
+      "title": "COASTAL DEVICES - RESPONSE",
+      "language": "en",
+      "synthetic": true,
+      "source_file": "data/matters/matter-b/response.pdf",
+      "sha256": "5825ce97c611bbc5ae1f2e00dbab80036f07b1e9662527d0accaf8f575346252",
+      "aliases": [],
+      "duplicate_checks": [],
+      "pages_processed": [
+        1
+      ],
+      "text_sha256": "a7c6cc9e1a09023c2bb8c50581ffe4936707cfe416cce6845ed0c91956a7fb16",
+      "extraction_method": "native_pdf",
+      "page_image_paths": [
+        "artifacts/page_images/matter-b-response_v1_p1.png"
+      ],
+      "registered_at": "2026-12-21T16:49:41.147442+00:00"
+    }
+  ]
+}

@@ -1,0 +1,1230 @@
+{
+  "meeting_id": "matter-a-meeting",
+  "matter_id": "matter-a",
+  "meeting_date": "2026-04-07",
+  "source_file": "data/meetings/client_a_meeting.txt",
+  "split": "public_eval",
+  "speakers": [
+    "Arjun",
+    "Meera",
+    "Nisha"
+  ],
+  "generated_from": "fine_tuned_minilm_l6_predicted_roles_only",
+  "scope_note": "Private Client A evidence (public_eval split does NOT grant Client B access).",
+  "safeguard_checks": {
+    "m09_unassigned_certificate_check": true,
+    "m10_demand_letter_not_active_task": true
+  },
+  "section_counts": {
+    "facts_and_statements": 4,
+    "legal_references": 0,
+    "legal_interpretations": 2,
+    "document_status": 5,
+    "decisions": 8,
+    "pending_actions": 12,
+    "tentative_suggestions_not_tasks": 5,
+    "open_questions": 0,
+    "risks": 1,
+    "scheduled_events": 0,
+    "deadlines": 4
+  },
+  "sections": {
+    "facts_and_statements": [
+      {
+        "statement": "This is a preparation meeting about Aster Components and invoice INV-2026-017.",
+        "citation": {
+          "span_id": "S001",
+          "turn_id": "M01",
+          "speaker": "Nisha",
+          "predicted_role": "FACT",
+          "offset_start": 247,
+          "offset_end": 325,
+          "source_text": "This is a preparation meeting about Aster Components and invoice INV-2026-017."
+        }
+      },
+      {
+        "statement": "Neither document includes a court finding resolving that difference.",
+        "citation": {
+          "span_id": "S004",
+          "turn_id": "M01",
+          "speaker": "Nisha",
+          "predicted_role": "FACT",
+          "offset_start": 512,
+          "offset_end": 580,
+          "source_text": "Neither document includes a court finding resolving that difference."
+        }
+      },
+      {
+        "statement": "Those are different copies of one response, not two independent confirmations.",
+        "citation": {
+          "span_id": "S011",
+          "turn_id": "M03",
+          "speaker": "Arjun",
+          "predicted_role": "FACT",
+          "offset_start": 999,
+          "offset_end": 1077,
+          "source_text": "Those are different copies of one response, not two independent confirmations."
+        }
+      },
+      {
+        "statement": "Selecting the correction does not prove that a bank transfer occurred on either date.",
+        "citation": {
+          "span_id": "S016",
+          "turn_id": "M04",
+          "speaker": "Nisha",
+          "predicted_role": "FACT",
+          "offset_start": 1433,
+          "offset_end": 1518,
+          "source_text": "Selecting the correction does not prove that a bank transfer occurred on either date."
+        }
+      }
+    ],
+    "legal_references": [],
+    "legal_interpretations": [
+      {
+        "interpretation": "The petition says it was signed under pressure, while the reply calls it voluntary.",
+        "citation": {
+          "span_id": "S023",
+          "turn_id": "M06",
+          "speaker": "Arjun",
+          "predicted_role": "LEGAL_INTERPRETATION",
+          "offset_start": 1940,
+          "offset_end": 2023,
+          "source_text": "The petition says it was signed under pressure, while the reply calls it voluntary."
+        }
+      },
+      {
+        "interpretation": "Link the statements about law to the passages you actually used and mark any unanswered question.",
+        "citation": {
+          "span_id": "S028",
+          "turn_id": "M07",
+          "speaker": "Nisha",
+          "predicted_role": "LEGAL_INTERPRETATION",
+          "offset_start": 2376,
+          "offset_end": 2473,
+          "source_text": "Link the statements about law to the passages you actually used and mark any unanswered question."
+        }
+      }
+    ],
+    "document_status": [
+      {
+        "status_note": "The petition says that only INR 80,000 was received, while the original reply says INR 480,000 was paid.",
+        "citation": {
+          "span_id": "S003",
+          "turn_id": "M01",
+          "speaker": "Nisha",
+          "predicted_role": "DOCUMENT_STATUS",
+          "offset_start": 407,
+          "offset_end": 511,
+          "source_text": "The petition says that only INR 80,000 was received, while the original reply says INR 480,000 was paid."
+        }
+      },
+      {
+        "status_note": "The invoice total is INR 480,000.",
+        "citation": {
+          "span_id": "S005",
+          "turn_id": "M02",
+          "speaker": "Meera",
+          "predicted_role": "DOCUMENT_STATUS",
+          "offset_start": 595,
+          "offset_end": 628,
+          "source_text": "The invoice total is INR 480,000."
+        }
+      },
+      {
+        "status_note": "I can explain how the finance folder is organised, but I have not checked the bank records myself.",
+        "citation": {
+          "span_id": "S006",
+          "turn_id": "M02",
+          "speaker": "Meera",
+          "predicted_role": "DOCUMENT_STATUS",
+          "offset_start": 629,
+          "offset_end": 727,
+          "source_text": "I can explain how the finance folder is organised, but I have not checked the bank records myself."
+        }
+      },
+      {
+        "status_note": "The petition also mentions a no-dues certificate.",
+        "citation": {
+          "span_id": "S021",
+          "turn_id": "M06",
+          "speaker": "Arjun",
+          "predicted_role": "DOCUMENT_STATUS",
+          "offset_start": 1816,
+          "offset_end": 1865,
+          "source_text": "The petition also mentions a no-dues certificate."
+        }
+      },
+      {
+        "status_note": "We have not checked the supporting bank documents, and I do not know whether the certificate copy will arrive in time.",
+        "citation": {
+          "span_id": "S038",
+          "turn_id": "M10",
+          "speaker": "Meera",
+          "predicted_role": "DOCUMENT_STATUS",
+          "offset_start": 3216,
+          "offset_end": 3334,
+          "source_text": "We have not checked the supporting bank documents, and I do not know whether the certificate copy will arrive in time."
+        }
+      }
+    ],
+    "decisions": [
+      {
+        "decision": "I do not want our meeting note to turn either assertion into a confirmed payment.",
+        "decision_type": "agreed_decision",
+        "citation": {
+          "span_id": "S008",
+          "turn_id": "M02",
+          "speaker": "Meera",
+          "predicted_role": "DECISION",
+          "offset_start": 803,
+          "offset_end": 884,
+          "source_text": "I do not want our meeting note to turn either assertion into a confirmed payment."
+        }
+      },
+      {
+        "decision": "Decision: we will use the corrected reply as the current response for our working comparison and retain the original for tracing older citations.",
+        "decision_type": "version_revision_policy",
+        "citation": {
+          "span_id": "S014",
+          "turn_id": "M04",
+          "speaker": "Nisha",
+          "predicted_role": "DECISION",
+          "offset_start": 1213,
+          "offset_end": 1358,
+          "source_text": "Decision: we will use the corrected reply as the current response for our working comparison and retain the original for tracing older citations."
+        }
+      },
+      {
+        "decision": "Decision: the research note must include material that helps and material that limits a further payment claim, where the supplied sources support those descriptions.",
+        "decision_type": "agreed_decision",
+        "citation": {
+          "span_id": "S025",
+          "turn_id": "M07",
+          "speaker": "Nisha",
+          "predicted_role": "DECISION",
+          "offset_start": 2155,
+          "offset_end": 2320,
+          "source_text": "Decision: the research note must include material that helps and material that limits a further payment claim, where the supplied sources support those descriptions."
+        }
+      },
+      {
+        "decision": "Leave both fields unassigned in the meeting record; do not assume that the person chairing the call owns it.",
+        "decision_type": "agreed_decision",
+        "citation": {
+          "span_id": "S035",
+          "turn_id": "M09",
+          "speaker": "Nisha",
+          "predicted_role": "DECISION",
+          "offset_start": 2990,
+          "offset_end": 3098,
+          "source_text": "Leave both fields unassigned in the meeting record; do not assume that the person chairing the call owns it."
+        }
+      },
+      {
+        "decision": "That is a suggestion for discussion, not a commitment from me.",
+        "decision_type": "agreed_decision",
+        "citation": {
+          "span_id": "S037",
+          "turn_id": "M10",
+          "speaker": "Meera",
+          "predicted_role": "DECISION",
+          "offset_start": 3153,
+          "offset_end": 3215,
+          "source_text": "That is a suggestion for discussion, not a commitment from me."
+        }
+      },
+      {
+        "decision": "We have not agreed to send a demand letter, and no one is authorised by this meeting to send one.",
+        "decision_type": "deferred_or_not_authorized",
+        "citation": {
+          "span_id": "S040",
+          "turn_id": "M11",
+          "speaker": "Nisha",
+          "predicted_role": "DECISION",
+          "offset_start": 3412,
+          "offset_end": 3509,
+          "source_text": "We have not agreed to send a demand letter, and no one is authorised by this meeting to send one."
+        }
+      },
+      {
+        "decision": "Decision: keep any draft for review until the evidence gaps have been considered.",
+        "decision_type": "deferred_or_not_authorized",
+        "citation": {
+          "span_id": "S041",
+          "turn_id": "M11",
+          "speaker": "Nisha",
+          "predicted_role": "DECISION",
+          "offset_start": 3510,
+          "offset_end": 3591,
+          "source_text": "Decision: keep any draft for review until the evidence gaps have been considered."
+        }
+      },
+      {
+        "decision": "Please distinguish that decision from Meera's proposal, so it does not become an invented task to dispatch a letter.",
+        "decision_type": "agreed_decision",
+        "citation": {
+          "span_id": "S042",
+          "turn_id": "M11",
+          "speaker": "Nisha",
+          "predicted_role": "DECISION",
+          "offset_start": 3592,
+          "offset_end": 3708,
+          "source_text": "Please distinguish that decision from Meera's proposal, so it does not become an invented task to dispatch a letter."
+        }
+      }
+    ],
+    "pending_actions": [
+      {
+        "action": "We will clearly label the two dates as statements in the relevant copies.",
+        "assignee": "Not stated",
+        "deadline": "Not stated",
+        "status": "pending",
+        "citation": {
+          "span_id": "S015",
+          "turn_id": "M04",
+          "speaker": "Nisha",
+          "predicted_role": "ACTION_ITEM",
+          "offset_start": 1359,
+          "offset_end": 1432,
+          "source_text": "We will clearly label the two dates as statements in the relevant copies."
+        }
+      },
+      {
+        "action": "I will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha",
+        "assignee": "Meera",
+        "deadline": "10 April 2026",
+        "status": "pending",
+        "citation": {
+          "span_id": "S017",
+          "turn_id": "M05",
+          "speaker": "Meera",
+          "predicted_role": "ACTION_ITEM",
+          "offset_start": 1533,
+          "offset_end": 1645,
+          "source_text": "I will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha"
+        }
+      },
+      {
+        "action": "If I cannot locate a payment reference, I will report that gap.",
+        "assignee": "Meera",
+        "deadline": "10 April 2026",
+        "status": "pending",
+        "citation": {
+          "span_id": "S019",
+          "turn_id": "M05",
+          "speaker": "Meera",
+          "predicted_role": "ACTION_ITEM",
+          "offset_start": 1664,
+          "offset_end": 1727,
+          "source_text": "If I cannot locate a payment reference, I will report that gap."
+        }
+      },
+      {
+        "action": "I will not replace a missing bank record with the date stated in a reply.",
+        "assignee": "Meera",
+        "deadline": "10 April 2026",
+        "status": "pending",
+        "citation": {
+          "span_id": "S020",
+          "turn_id": "M05",
+          "speaker": "Meera",
+          "predicted_role": "ACTION_ITEM",
+          "offset_start": 1728,
+          "offset_end": 1801,
+          "source_text": "I will not replace a missing bank record with the date stated in a reply."
+        }
+      },
+      {
+        "action": "Arjun, please prepare the short note",
+        "assignee": "Arjun",
+        "deadline": "11 April 2026",
+        "status": "pending",
+        "citation": {
+          "span_id": "S026",
+          "turn_id": "M07",
+          "speaker": "Nisha",
+          "predicted_role": "ACTION_ITEM",
+          "offset_start": 2321,
+          "offset_end": 2357,
+          "source_text": "Arjun, please prepare the short note"
+        }
+      },
+      {
+        "action": "I accept that action.",
+        "assignee": "Arjun",
+        "deadline": "Not stated",
+        "status": "pending",
+        "citation": {
+          "span_id": "S029",
+          "turn_id": "M08",
+          "speaker": "Arjun",
+          "predicted_role": "ACTION_ITEM",
+          "offset_start": 2488,
+          "offset_end": 2509,
+          "source_text": "I accept that action."
+        }
+      },
+      {
+        "action": "I will keep the note short and include the source passages, not just case names.",
+        "assignee": "Arjun",
+        "deadline": "Not stated",
+        "status": "pending",
+        "citation": {
+          "span_id": "S030",
+          "turn_id": "M08",
+          "speaker": "Arjun",
+          "predicted_role": "ACTION_ITEM",
+          "offset_start": 2510,
+          "offset_end": 2590,
+          "source_text": "I will keep the note short and include the source passages, not just case names."
+        }
+      },
+      {
+        "action": "I will distinguish what a court says from allegations or examples quoted inside a judgment.",
+        "assignee": "Arjun",
+        "deadline": "Not stated",
+        "status": "pending",
+        "citation": {
+          "span_id": "S031",
+          "turn_id": "M08",
+          "speaker": "Arjun",
+          "predicted_role": "ACTION_ITEM",
+          "offset_start": 2591,
+          "offset_end": 2682,
+          "source_text": "I will distinguish what a court says from allegations or examples quoted inside a judgment."
+        }
+      },
+      {
+        "action": "The note will describe the stored sources and will not claim that we have checked every later legal development.",
+        "assignee": "Arjun",
+        "deadline": "Not stated",
+        "status": "pending",
+        "citation": {
+          "span_id": "S032",
+          "turn_id": "M08",
+          "speaker": "Arjun",
+          "predicted_role": "ACTION_ITEM",
+          "offset_start": 2683,
+          "offset_end": 2795,
+          "source_text": "The note will describe the stored sources and will not claim that we have checked every later legal development."
+        }
+      },
+      {
+        "action": "We also need someone to ask for a readable copy of the signed no-dues certificate.",
+        "assignee": "Not stated",
+        "deadline": "Not stated",
+        "status": "pending",
+        "citation": {
+          "span_id": "S033",
+          "turn_id": "M09",
+          "speaker": "Nisha",
+          "predicted_role": "ACTION_ITEM",
+          "offset_start": 2810,
+          "offset_end": 2892,
+          "source_text": "We also need someone to ask for a readable copy of the signed no-dues certificate."
+        }
+      },
+      {
+        "action": "I am recording this as an action, but we have not assigned a person or agreed a deadline for it.",
+        "assignee": "Not stated",
+        "deadline": "Not stated",
+        "status": "pending",
+        "citation": {
+          "span_id": "S034",
+          "turn_id": "M09",
+          "speaker": "Nisha",
+          "predicted_role": "ACTION_ITEM",
+          "offset_start": 2893,
+          "offset_end": 2989,
+          "source_text": "I am recording this as an action, but we have not assigned a person or agreed a deadline for it."
+        }
+      },
+      {
+        "action": "I will update the comparison table and list the remaining evidence gaps after the bank material arrives.",
+        "assignee": "Arjun",
+        "deadline": "Not stated",
+        "status": "pending",
+        "citation": {
+          "span_id": "S043",
+          "turn_id": "M12",
+          "speaker": "Arjun",
+          "predicted_role": "ACTION_ITEM",
+          "offset_start": 3723,
+          "offset_end": 3827,
+          "source_text": "I will update the comparison table and list the remaining evidence gaps after the bank material arrives."
+        }
+      }
+    ],
+    "tentative_suggestions_not_tasks": [
+      {
+        "suggestion": "Please keep the petition's account separate from the respondent's account.",
+        "status": "tentative_suggestion_not_task",
+        "later_context_note": null,
+        "citation": {
+          "span_id": "S007",
+          "turn_id": "M02",
+          "speaker": "Meera",
+          "predicted_role": "RECOMMENDATION",
+          "offset_start": 728,
+          "offset_end": 802,
+          "source_text": "Please keep the petition's account separate from the respondent's account."
+        }
+      },
+      {
+        "suggestion": "I suggest keeping both files available so a person opening an older citation can still see the original wording.",
+        "status": "tentative_suggestion_not_task",
+        "later_context_note": null,
+        "citation": {
+          "span_id": "S012",
+          "turn_id": "M03",
+          "speaker": "Arjun",
+          "predicted_role": "RECOMMENDATION",
+          "offset_start": 1078,
+          "offset_end": 1190,
+          "source_text": "I suggest keeping both files available so a person opening an older citation can still see the original wording."
+        }
+      },
+      {
+        "suggestion": "We need research that addresses both possibilities, rather than searching only for material that favours the client.",
+        "status": "tentative_suggestion_not_task",
+        "later_context_note": null,
+        "citation": {
+          "span_id": "S024",
+          "turn_id": "M06",
+          "speaker": "Arjun",
+          "predicted_role": "RECOMMENDATION",
+          "offset_start": 2024,
+          "offset_end": 2140,
+          "source_text": "We need research that addresses both possibilities, rather than searching only for material that favours the client."
+        }
+      },
+      {
+        "suggestion": "Could we send a demand letter tomorrow?",
+        "status": "not_authorized_not_an_active_task",
+        "later_context_note": "Not authorized / deferred in [M11]: We have not agreed to send a demand letter, and no one is authorised by this meeting to send one. Decision: keep any draft for review until the evidence gaps ha",
+        "citation": {
+          "span_id": "S036",
+          "turn_id": "M10",
+          "speaker": "Meera",
+          "predicted_role": "RECOMMENDATION",
+          "offset_start": 3113,
+          "offset_end": 3152,
+          "source_text": "Could we send a demand letter tomorrow?"
+        }
+      },
+      {
+        "suggestion": "I would prefer that the record shows this uncertainty clearly.",
+        "status": "tentative_suggestion_not_task",
+        "later_context_note": null,
+        "citation": {
+          "span_id": "S039",
+          "turn_id": "M10",
+          "speaker": "Meera",
+          "predicted_role": "RECOMMENDATION",
+          "offset_start": 3335,
+          "offset_end": 3397,
+          "source_text": "I would prefer that the record shows this uncertainty clearly."
+        }
+      }
+    ],
+    "open_questions": [],
+    "risks": [
+      {
+        "risk": "The petition's missing payment date must remain missing unless that document itself is supplemented; the reply's date should stay in its own column.",
+        "citation": {
+          "span_id": "S045",
+          "turn_id": "M12",
+          "speaker": "Arjun",
+          "predicted_role": "RISK",
+          "offset_start": 3876,
+          "offset_end": 4024,
+          "source_text": "The petition's missing payment date must remain missing unless that document itself is supplemented; the reply's date should stay in its own column."
+        }
+      }
+    ],
+    "scheduled_events": [],
+    "deadlines": [
+      {
+        "deadline": "The original reply puts the payment on 28 March 2026.",
+        "citation": {
+          "span_id": "S009",
+          "turn_id": "M03",
+          "speaker": "Arjun",
+          "predicted_role": "DEADLINE",
+          "offset_start": 899,
+          "offset_end": 952,
+          "source_text": "The original reply puts the payment on 28 March 2026."
+        }
+      },
+      {
+        "deadline": "The corrected reply puts it on 30 March 2026.",
+        "citation": {
+          "span_id": "S010",
+          "turn_id": "M03",
+          "speaker": "Arjun",
+          "predicted_role": "DEADLINE",
+          "offset_start": 953,
+          "offset_end": 998,
+          "source_text": "The corrected reply puts it on 30 March 2026."
+        }
+      },
+      {
+        "deadline": "by 10 April 2026.",
+        "citation": {
+          "span_id": "S018",
+          "turn_id": "M05",
+          "speaker": "Meera",
+          "predicted_role": "DEADLINE",
+          "offset_start": 1646,
+          "offset_end": 1663,
+          "source_text": "by 10 April 2026."
+        }
+      },
+      {
+        "deadline": "by 11 April 2026.",
+        "citation": {
+          "span_id": "S027",
+          "turn_id": "M07",
+          "speaker": "Nisha",
+          "predicted_role": "DEADLINE",
+          "offset_start": 2358,
+          "offset_end": 2375,
+          "source_text": "by 11 April 2026."
+        }
+      }
+    ]
+  },
+  "all_predicted_spans": [
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S001",
+      "turn_id": "M01",
+      "speaker": "Nisha",
+      "offset_start": 247,
+      "offset_end": 325,
+      "span_text": "This is a preparation meeting about Aster Components and invoice INV-2026-017.",
+      "predicted_id": 1,
+      "predicted_label": "FACT",
+      "confidence": 0.3849,
+      "reference_label": "OTHER"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S002",
+      "turn_id": "M01",
+      "speaker": "Nisha",
+      "offset_start": 326,
+      "offset_end": 406,
+      "span_text": "Our purpose is to organise the file, not decide which side is telling the truth.",
+      "predicted_id": 0,
+      "predicted_label": "OTHER",
+      "confidence": 0.467,
+      "reference_label": "OTHER"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S003",
+      "turn_id": "M01",
+      "speaker": "Nisha",
+      "offset_start": 407,
+      "offset_end": 511,
+      "span_text": "The petition says that only INR 80,000 was received, while the original reply says INR 480,000 was paid.",
+      "predicted_id": 4,
+      "predicted_label": "DOCUMENT_STATUS",
+      "confidence": 0.3913,
+      "reference_label": "FACT"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S004",
+      "turn_id": "M01",
+      "speaker": "Nisha",
+      "offset_start": 512,
+      "offset_end": 580,
+      "span_text": "Neither document includes a court finding resolving that difference.",
+      "predicted_id": 1,
+      "predicted_label": "FACT",
+      "confidence": 0.6785,
+      "reference_label": "DOCUMENT_STATUS"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S005",
+      "turn_id": "M02",
+      "speaker": "Meera",
+      "offset_start": 595,
+      "offset_end": 628,
+      "span_text": "The invoice total is INR 480,000.",
+      "predicted_id": 4,
+      "predicted_label": "DOCUMENT_STATUS",
+      "confidence": 0.3185,
+      "reference_label": "FACT"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S006",
+      "turn_id": "M02",
+      "speaker": "Meera",
+      "offset_start": 629,
+      "offset_end": 727,
+      "span_text": "I can explain how the finance folder is organised, but I have not checked the bank records myself.",
+      "predicted_id": 4,
+      "predicted_label": "DOCUMENT_STATUS",
+      "confidence": 0.7645,
+      "reference_label": "DOCUMENT_STATUS"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S007",
+      "turn_id": "M02",
+      "speaker": "Meera",
+      "offset_start": 728,
+      "offset_end": 802,
+      "span_text": "Please keep the petition's account separate from the respondent's account.",
+      "predicted_id": 7,
+      "predicted_label": "RECOMMENDATION",
+      "confidence": 0.4849,
+      "reference_label": "RECOMMENDATION"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S008",
+      "turn_id": "M02",
+      "speaker": "Meera",
+      "offset_start": 803,
+      "offset_end": 884,
+      "span_text": "I do not want our meeting note to turn either assertion into a confirmed payment.",
+      "predicted_id": 6,
+      "predicted_label": "DECISION",
+      "confidence": 0.464,
+      "reference_label": "OTHER"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S009",
+      "turn_id": "M03",
+      "speaker": "Arjun",
+      "offset_start": 899,
+      "offset_end": 952,
+      "span_text": "The original reply puts the payment on 28 March 2026.",
+      "predicted_id": 11,
+      "predicted_label": "DEADLINE",
+      "confidence": 0.8254,
+      "reference_label": "FACT"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S010",
+      "turn_id": "M03",
+      "speaker": "Arjun",
+      "offset_start": 953,
+      "offset_end": 998,
+      "span_text": "The corrected reply puts it on 30 March 2026.",
+      "predicted_id": 11,
+      "predicted_label": "DEADLINE",
+      "confidence": 0.9038,
+      "reference_label": "FACT"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S011",
+      "turn_id": "M03",
+      "speaker": "Arjun",
+      "offset_start": 999,
+      "offset_end": 1077,
+      "span_text": "Those are different copies of one response, not two independent confirmations.",
+      "predicted_id": 1,
+      "predicted_label": "FACT",
+      "confidence": 0.5051,
+      "reference_label": "DOCUMENT_STATUS"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S012",
+      "turn_id": "M03",
+      "speaker": "Arjun",
+      "offset_start": 1078,
+      "offset_end": 1190,
+      "span_text": "I suggest keeping both files available so a person opening an older citation can still see the original wording.",
+      "predicted_id": 7,
+      "predicted_label": "RECOMMENDATION",
+      "confidence": 0.7921,
+      "reference_label": "RECOMMENDATION"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S013",
+      "turn_id": "M04",
+      "speaker": "Nisha",
+      "offset_start": 1205,
+      "offset_end": 1212,
+      "span_text": "Agreed.",
+      "predicted_id": 0,
+      "predicted_label": "OTHER",
+      "confidence": 0.4554,
+      "reference_label": "OTHER"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S014",
+      "turn_id": "M04",
+      "speaker": "Nisha",
+      "offset_start": 1213,
+      "offset_end": 1358,
+      "span_text": "Decision: we will use the corrected reply as the current response for our working comparison and retain the original for tracing older citations.",
+      "predicted_id": 6,
+      "predicted_label": "DECISION",
+      "confidence": 0.5705,
+      "reference_label": "DECISION"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S015",
+      "turn_id": "M04",
+      "speaker": "Nisha",
+      "offset_start": 1359,
+      "offset_end": 1432,
+      "span_text": "We will clearly label the two dates as statements in the relevant copies.",
+      "predicted_id": 5,
+      "predicted_label": "ACTION_ITEM",
+      "confidence": 0.4388,
+      "reference_label": "ACTION_ITEM"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S016",
+      "turn_id": "M04",
+      "speaker": "Nisha",
+      "offset_start": 1433,
+      "offset_end": 1518,
+      "span_text": "Selecting the correction does not prove that a bank transfer occurred on either date.",
+      "predicted_id": 1,
+      "predicted_label": "FACT",
+      "confidence": 0.3667,
+      "reference_label": "FACT"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S017",
+      "turn_id": "M05",
+      "speaker": "Meera",
+      "offset_start": 1533,
+      "offset_end": 1645,
+      "span_text": "I will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha",
+      "predicted_id": 5,
+      "predicted_label": "ACTION_ITEM",
+      "confidence": 0.9015,
+      "reference_label": "ACTION_ITEM"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S018",
+      "turn_id": "M05",
+      "speaker": "Meera",
+      "offset_start": 1646,
+      "offset_end": 1663,
+      "span_text": "by 10 April 2026.",
+      "predicted_id": 11,
+      "predicted_label": "DEADLINE",
+      "confidence": 0.9268,
+      "reference_label": "DEADLINE"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S019",
+      "turn_id": "M05",
+      "speaker": "Meera",
+      "offset_start": 1664,
+      "offset_end": 1727,
+      "span_text": "If I cannot locate a payment reference, I will report that gap.",
+      "predicted_id": 5,
+      "predicted_label": "ACTION_ITEM",
+      "confidence": 0.8644,
+      "reference_label": "ACTION_ITEM"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S020",
+      "turn_id": "M05",
+      "speaker": "Meera",
+      "offset_start": 1728,
+      "offset_end": 1801,
+      "span_text": "I will not replace a missing bank record with the date stated in a reply.",
+      "predicted_id": 5,
+      "predicted_label": "ACTION_ITEM",
+      "confidence": 0.8303,
+      "reference_label": "ACTION_ITEM"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S021",
+      "turn_id": "M06",
+      "speaker": "Arjun",
+      "offset_start": 1816,
+      "offset_end": 1865,
+      "span_text": "The petition also mentions a no-dues certificate.",
+      "predicted_id": 4,
+      "predicted_label": "DOCUMENT_STATUS",
+      "confidence": 0.4919,
+      "reference_label": "FACT"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S022",
+      "turn_id": "M06",
+      "speaker": "Arjun",
+      "offset_start": 1866,
+      "offset_end": 1939,
+      "span_text": "For this meeting, that means a document saying no further amount is owed.",
+      "predicted_id": 0,
+      "predicted_label": "OTHER",
+      "confidence": 0.4135,
+      "reference_label": "OTHER"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S023",
+      "turn_id": "M06",
+      "speaker": "Arjun",
+      "offset_start": 1940,
+      "offset_end": 2023,
+      "span_text": "The petition says it was signed under pressure, while the reply calls it voluntary.",
+      "predicted_id": 3,
+      "predicted_label": "LEGAL_INTERPRETATION",
+      "confidence": 0.3124,
+      "reference_label": "FACT"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S024",
+      "turn_id": "M06",
+      "speaker": "Arjun",
+      "offset_start": 2024,
+      "offset_end": 2140,
+      "span_text": "We need research that addresses both possibilities, rather than searching only for material that favours the client.",
+      "predicted_id": 7,
+      "predicted_label": "RECOMMENDATION",
+      "confidence": 0.5719,
+      "reference_label": "RECOMMENDATION"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S025",
+      "turn_id": "M07",
+      "speaker": "Nisha",
+      "offset_start": 2155,
+      "offset_end": 2320,
+      "span_text": "Decision: the research note must include material that helps and material that limits a further payment claim, where the supplied sources support those descriptions.",
+      "predicted_id": 6,
+      "predicted_label": "DECISION",
+      "confidence": 0.6738,
+      "reference_label": "DECISION"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S026",
+      "turn_id": "M07",
+      "speaker": "Nisha",
+      "offset_start": 2321,
+      "offset_end": 2357,
+      "span_text": "Arjun, please prepare the short note",
+      "predicted_id": 5,
+      "predicted_label": "ACTION_ITEM",
+      "confidence": 0.7435,
+      "reference_label": "ACTION_ITEM"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S027",
+      "turn_id": "M07",
+      "speaker": "Nisha",
+      "offset_start": 2358,
+      "offset_end": 2375,
+      "span_text": "by 11 April 2026.",
+      "predicted_id": 11,
+      "predicted_label": "DEADLINE",
+      "confidence": 0.9256,
+      "reference_label": "DEADLINE"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S028",
+      "turn_id": "M07",
+      "speaker": "Nisha",
+      "offset_start": 2376,
+      "offset_end": 2473,
+      "span_text": "Link the statements about law to the passages you actually used and mark any unanswered question.",
+      "predicted_id": 3,
+      "predicted_label": "LEGAL_INTERPRETATION",
+      "confidence": 0.334,
+      "reference_label": "ACTION_ITEM"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S029",
+      "turn_id": "M08",
+      "speaker": "Arjun",
+      "offset_start": 2488,
+      "offset_end": 2509,
+      "span_text": "I accept that action.",
+      "predicted_id": 5,
+      "predicted_label": "ACTION_ITEM",
+      "confidence": 0.5534,
+      "reference_label": "ACTION_ITEM"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S030",
+      "turn_id": "M08",
+      "speaker": "Arjun",
+      "offset_start": 2510,
+      "offset_end": 2590,
+      "span_text": "I will keep the note short and include the source passages, not just case names.",
+      "predicted_id": 5,
+      "predicted_label": "ACTION_ITEM",
+      "confidence": 0.9106,
+      "reference_label": "ACTION_ITEM"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S031",
+      "turn_id": "M08",
+      "speaker": "Arjun",
+      "offset_start": 2591,
+      "offset_end": 2682,
+      "span_text": "I will distinguish what a court says from allegations or examples quoted inside a judgment.",
+      "predicted_id": 5,
+      "predicted_label": "ACTION_ITEM",
+      "confidence": 0.784,
+      "reference_label": "ACTION_ITEM"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S032",
+      "turn_id": "M08",
+      "speaker": "Arjun",
+      "offset_start": 2683,
+      "offset_end": 2795,
+      "span_text": "The note will describe the stored sources and will not claim that we have checked every later legal development.",
+      "predicted_id": 5,
+      "predicted_label": "ACTION_ITEM",
+      "confidence": 0.824,
+      "reference_label": "OTHER"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S033",
+      "turn_id": "M09",
+      "speaker": "Nisha",
+      "offset_start": 2810,
+      "offset_end": 2892,
+      "span_text": "We also need someone to ask for a readable copy of the signed no-dues certificate.",
+      "predicted_id": 5,
+      "predicted_label": "ACTION_ITEM",
+      "confidence": 0.3372,
+      "reference_label": "ACTION_ITEM"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S034",
+      "turn_id": "M09",
+      "speaker": "Nisha",
+      "offset_start": 2893,
+      "offset_end": 2989,
+      "span_text": "I am recording this as an action, but we have not assigned a person or agreed a deadline for it.",
+      "predicted_id": 5,
+      "predicted_label": "ACTION_ITEM",
+      "confidence": 0.3726,
+      "reference_label": "OTHER"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S035",
+      "turn_id": "M09",
+      "speaker": "Nisha",
+      "offset_start": 2990,
+      "offset_end": 3098,
+      "span_text": "Leave both fields unassigned in the meeting record; do not assume that the person chairing the call owns it.",
+      "predicted_id": 6,
+      "predicted_label": "DECISION",
+      "confidence": 0.7189,
+      "reference_label": "OTHER"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S036",
+      "turn_id": "M10",
+      "speaker": "Meera",
+      "offset_start": 3113,
+      "offset_end": 3152,
+      "span_text": "Could we send a demand letter tomorrow?",
+      "predicted_id": 7,
+      "predicted_label": "RECOMMENDATION",
+      "confidence": 0.8609,
+      "reference_label": "RECOMMENDATION"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S037",
+      "turn_id": "M10",
+      "speaker": "Meera",
+      "offset_start": 3153,
+      "offset_end": 3215,
+      "span_text": "That is a suggestion for discussion, not a commitment from me.",
+      "predicted_id": 6,
+      "predicted_label": "DECISION",
+      "confidence": 0.5166,
+      "reference_label": "OTHER"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S038",
+      "turn_id": "M10",
+      "speaker": "Meera",
+      "offset_start": 3216,
+      "offset_end": 3334,
+      "span_text": "We have not checked the supporting bank documents, and I do not know whether the certificate copy will arrive in time.",
+      "predicted_id": 4,
+      "predicted_label": "DOCUMENT_STATUS",
+      "confidence": 0.4775,
+      "reference_label": "DOCUMENT_STATUS"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S039",
+      "turn_id": "M10",
+      "speaker": "Meera",
+      "offset_start": 3335,
+      "offset_end": 3397,
+      "span_text": "I would prefer that the record shows this uncertainty clearly.",
+      "predicted_id": 7,
+      "predicted_label": "RECOMMENDATION",
+      "confidence": 0.3498,
+      "reference_label": "OTHER"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S040",
+      "turn_id": "M11",
+      "speaker": "Nisha",
+      "offset_start": 3412,
+      "offset_end": 3509,
+      "span_text": "We have not agreed to send a demand letter, and no one is authorised by this meeting to send one.",
+      "predicted_id": 6,
+      "predicted_label": "DECISION",
+      "confidence": 0.6979,
+      "reference_label": "DECISION"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S041",
+      "turn_id": "M11",
+      "speaker": "Nisha",
+      "offset_start": 3510,
+      "offset_end": 3591,
+      "span_text": "Decision: keep any draft for review until the evidence gaps have been considered.",
+      "predicted_id": 6,
+      "predicted_label": "DECISION",
+      "confidence": 0.7083,
+      "reference_label": "DECISION"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S042",
+      "turn_id": "M11",
+      "speaker": "Nisha",
+      "offset_start": 3592,
+      "offset_end": 3708,
+      "span_text": "Please distinguish that decision from Meera's proposal, so it does not become an invented task to dispatch a letter.",
+      "predicted_id": 6,
+      "predicted_label": "DECISION",
+      "confidence": 0.3904,
+      "reference_label": "OTHER"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S043",
+      "turn_id": "M12",
+      "speaker": "Arjun",
+      "offset_start": 3723,
+      "offset_end": 3827,
+      "span_text": "I will update the comparison table and list the remaining evidence gaps after the bank material arrives.",
+      "predicted_id": 5,
+      "predicted_label": "ACTION_ITEM",
+      "confidence": 0.9112,
+      "reference_label": "ACTION_ITEM"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S044",
+      "turn_id": "M12",
+      "speaker": "Arjun",
+      "offset_start": 3828,
+      "offset_end": 3875,
+      "span_text": "We have not set a deadline for my table update.",
+      "predicted_id": 0,
+      "predicted_label": "OTHER",
+      "confidence": 0.6498,
+      "reference_label": "OTHER"
+    },
+    {
+      "meeting_id": "matter-a-meeting",
+      "source_file": "data/meetings/client_a_meeting.txt",
+      "span_id": "S045",
+      "turn_id": "M12",
+      "speaker": "Arjun",
+      "offset_start": 3876,
+      "offset_end": 4024,
+      "span_text": "The petition's missing payment date must remain missing unless that document itself is supplemented; the reply's date should stay in its own column.",
+      "predicted_id": 9,
+      "predicted_label": "RISK",
+      "confidence": 0.3907,
+      "reference_label": "RECOMMENDATION"
+    }
+  ]
+}

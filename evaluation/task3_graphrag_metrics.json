@@ -1,0 +1,592 @@
+{
+  "generated_at": "2026-12-21T17:56:55.984379+00:00",
+  "elapsed_seconds": 0.24,
+  "rss_ram_mib": 61.3,
+  "graph_metadata": {
+    "generated_at": "2026-12-21T17:56:55.868623+00:00",
+    "corpus_scope": "public_corpus_only",
+    "selected_record_count": 12,
+    "selected_document_ids": [
+      "statute-contract-extract",
+      "statute-arbitration-extract",
+      "statute-limitation-extract",
+      "sc-796c056cd27c4167",
+      "sc-2438a5933b0f5db1",
+      "sc-7e4e483983b04ca5",
+      "sc-26aa2adfaf277f30",
+      "sc-8fcec41b4f558d04",
+      "sc-abaf0e20b5b849c1",
+      "sc-2a0201a6338e4e2f",
+      "sc-d49d61fc4803b680",
+      "sc-efbf193a24e75f12"
+    ],
+    "statutory_extracts": [
+      "statute-contract-extract",
+      "statute-arbitration-extract",
+      "statute-limitation-extract"
+    ],
+    "judgments": [
+      "sc-796c056cd27c4167",
+      "sc-2438a5933b0f5db1",
+      "sc-7e4e483983b04ca5",
+      "sc-26aa2adfaf277f30",
+      "sc-8fcec41b4f558d04",
+      "sc-abaf0e20b5b849c1",
+      "sc-2a0201a6338e4e2f",
+      "sc-d49d61fc4803b680",
+      "sc-efbf193a24e75f12"
+    ],
+    "node_count": 36,
+    "edge_count": 44,
+    "similar_name_pairs_kept_distinct": [
+      [
+        "sc-7e4e483983b04ca5",
+        "sc-26aa2adfaf277f30"
+      ]
+    ],
+    "ambiguous_or_skipped_links": [
+      {
+        "type": "ambiguous_act_citation",
+        "source_document_id": "sc-796c056cd27c4167",
+        "target_node": "provision:unresolved_act:section_74",
+        "matched_text": "s. 74",
+        "offset_start": 24726,
+        "offset_end": 25014,
+        "reason": "No unique Act cue found within +/-350 chars; not bridged to a statute."
+      },
+      {
+        "type": "ambiguous_act_citation",
+        "source_document_id": "sc-2438a5933b0f5db1",
+        "target_node": "provision:unresolved_act:section_7",
+        "matched_text": "Section 7",
+        "offset_start": 23903,
+        "offset_end": 24195,
+        "reason": "No unique Act cue found within +/-350 chars; not bridged to a statute."
+      },
+      {
+        "type": "ambiguous_act_citation",
+        "source_document_id": "sc-2438a5933b0f5db1",
+        "target_node": "provision:unresolved_act:section_73",
+        "matched_text": "Section 73",
+        "offset_start": 33671,
+        "offset_end": 33968,
+        "reason": "No unique Act cue found within +/-350 chars; not bridged to a statute."
+      },
+      {
+        "type": "ambiguous_act_citation",
+        "source_document_id": "sc-7e4e483983b04ca5",
+        "target_node": "provision:unresolved_act:section_74",
+        "matched_text": "s. 74",
+        "offset_start": 13649,
+        "offset_end": 13949,
+        "reason": "No unique Act cue found within +/-350 chars; not bridged to a statute."
+      },
+      {
+        "type": "ambiguous_act_citation",
+        "source_document_id": "sc-26aa2adfaf277f30",
+        "target_node": "provision:unresolved_act:section_74",
+        "matched_text": "Section 74",
+        "offset_start": 9580,
+        "offset_end": 9870,
+        "reason": "No unique Act cue found within +/-350 chars; not bridged to a statute."
+      },
+      {
+        "type": "ambiguous_act_citation",
+        "source_document_id": "sc-abaf0e20b5b849c1",
+        "target_node": "provision:unresolved_act:section_8",
+        "matched_text": "Section 8",
+        "offset_start": 13968,
+        "offset_end": 14263,
+        "reason": "No unique Act cue found within +/-350 chars; not bridged to a statute."
+      },
+      {
+        "type": "ambiguous_case_name_mention",
+        "source_document_id": "sc-2438a5933b0f5db1",
+        "alias_text": "Maula Bux",
+        "candidate_document_ids": [
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30"
+        ],
+        "offset_start": 56409,
+        "offset_end": 56699,
+        "supporting_passage": "Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v.",
+        "reason": "Multiple corpus records share similar party name; skipped edge to avoid wrong entity merge."
+      },
+      {
+        "type": "ambiguous_case_name_mention",
+        "source_document_id": "sc-7e4e483983b04ca5",
+        "alias_text": "Maula Bux",
+        "candidate_document_ids": [
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30"
+        ],
+        "offset_start": 0,
+        "offset_end": 169,
+        "supporting_passage": "PETITIONER: MAULA BUX Vs.\n\nRESPONDENT: UNION OF INDIA\n\nDATE OF JUDGMENT: 19/08/1969\n\nBENCH: SHAH, J.C. (CJ)\n\nBENCH: SHAH, J.C. (CJ) RAMASWAMI, V. GROVER, A.N.\n\nCITATION:",
+        "reason": "Multiple corpus records share similar party name; skipped edge to avoid wrong entity merge."
+      },
+      {
+        "type": "ambiguous_case_name_mention",
+        "source_document_id": "sc-26aa2adfaf277f30",
+        "alias_text": "Maula Bux",
+        "candidate_document_ids": [
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30"
+        ],
+        "offset_start": 0,
+        "offset_end": 183,
+        "supporting_passage": "JUDGMENT\n\nJ.C. Shah, Ag. C.J.\n\n1. Maula Bux-hereinafter called 'the plaintiff-entered into a contract No. C/74 with the Government of India on February 20, 1947, to supply potatoes at",
+        "reason": "Multiple corpus records share similar party name; skipped edge to avoid wrong entity merge."
+      }
+    ],
+    "unconnected_document_ids": [
+      "sc-efbf193a24e75f12"
+    ],
+    "node_types": {
+      "document": 12,
+      "legal_provision": 24
+    },
+    "edge_relations": {
+      "CITES_CASE": 6,
+      "CITES_PROVISION": 24,
+      "DEFINED_IN": 14
+    }
+  },
+  "verified_edge_offsets": 44,
+  "evaluation": {
+    "matching_rules": {
+      "document_level": "deduplicated document_id match within top 5",
+      "passage_level": "same document_id + text_sha256 + overlap_len/ref_len >= 0.25 within top 5; each reference counted once"
+    },
+    "methods": {
+      "hybrid_graph_off": {
+        "num_queries": 3,
+        "mean_document_recall_at_5": 1.0,
+        "mean_document_mrr_at_5": 1.0,
+        "mean_passage_recall_at_5": 0.6667,
+        "mean_passage_mrr_at_5": 0.4,
+        "per_query": [
+          {
+            "query_id": "Q09",
+            "top1_document_id": "statute-contract-extract",
+            "document_level": {
+              "top_k_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "relevant_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "matched_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 1,
+              "best_overlap_ratios": {
+                "0": 1.0
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 34,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 0,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 5811,
+              "missing_court_kept": 34,
+              "missing_date_kept": 34
+            }
+          },
+          {
+            "query_id": "Q01",
+            "top1_document_id": "sc-796c056cd27c4167",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-796c056cd27c4167",
+                "sc-2438a5933b0f5db1",
+                "sc-26aa2adfaf277f30",
+                "sc-7e4e483983b04ca5"
+              ],
+              "relevant_doc_ids": [
+                "sc-796c056cd27c4167"
+              ],
+              "matched_doc_ids": [
+                "sc-796c056cd27c4167"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 5,
+              "best_overlap_ratios": {
+                "0": 0.566
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.2
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q06",
+            "top1_document_id": "sc-abaf0e20b5b849c1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-abaf0e20b5b849c1",
+                "sc-2a0201a6338e4e2f",
+                "sc-ab2a746e4d3deaf9",
+                "sc-cda23a965265eca6",
+                "sc-d49d61fc4803b680"
+              ],
+              "relevant_doc_ids": [
+                "sc-abaf0e20b5b849c1"
+              ],
+              "matched_doc_ids": [
+                "sc-abaf0e20b5b849c1"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 0,
+              "first_relevant_rank": null,
+              "best_overlap_ratios": {},
+              "recall_at_k": 0.0,
+              "mrr_at_k": 0.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 5811,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          }
+        ]
+      },
+      "hybrid_graph_on": {
+        "num_queries": 3,
+        "mean_document_recall_at_5": 1.0,
+        "mean_document_mrr_at_5": 1.0,
+        "mean_passage_recall_at_5": 0.6667,
+        "mean_passage_mrr_at_5": 0.4,
+        "per_query": [
+          {
+            "query_id": "Q09",
+            "top1_document_id": "statute-contract-extract",
+            "document_level": {
+              "top_k_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "relevant_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "matched_doc_ids": [
+                "statute-contract-extract"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 1,
+              "best_overlap_ratios": {
+                "0": 1.0
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 34,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 0,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 5811,
+              "missing_court_kept": 34,
+              "missing_date_kept": 34
+            }
+          },
+          {
+            "query_id": "Q01",
+            "top1_document_id": "sc-796c056cd27c4167",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-796c056cd27c4167",
+                "sc-2438a5933b0f5db1",
+                "sc-26aa2adfaf277f30",
+                "sc-7e4e483983b04ca5"
+              ],
+              "relevant_doc_ids": [
+                "sc-796c056cd27c4167"
+              ],
+              "matched_doc_ids": [
+                "sc-796c056cd27c4167"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 1,
+              "first_relevant_rank": 5,
+              "best_overlap_ratios": {
+                "0": 0.566
+              },
+              "recall_at_k": 1.0,
+              "mrr_at_k": 0.2
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 3104,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 2707,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          },
+          {
+            "query_id": "Q06",
+            "top1_document_id": "sc-abaf0e20b5b849c1",
+            "document_level": {
+              "top_k_doc_ids": [
+                "sc-abaf0e20b5b849c1",
+                "sc-2a0201a6338e4e2f",
+                "sc-d49d61fc4803b680",
+                "sc-ab2a746e4d3deaf9",
+                "sc-cda23a965265eca6"
+              ],
+              "relevant_doc_ids": [
+                "sc-abaf0e20b5b849c1"
+              ],
+              "matched_doc_ids": [
+                "sc-abaf0e20b5b849c1"
+              ],
+              "first_relevant_rank": 1,
+              "recall_at_k": 1.0,
+              "mrr_at_k": 1.0
+            },
+            "passage_level": {
+              "k": 5,
+              "overlap_threshold": 0.25,
+              "num_references": 1,
+              "matched_reference_count": 0,
+              "first_relevant_rank": null,
+              "best_overlap_ratios": {},
+              "recall_at_k": 0.0,
+              "mrr_at_k": 0.0
+            },
+            "filter_stats": {
+              "total_chunks": 5845,
+              "passed": 5811,
+              "excluded_court_mismatch": 0,
+              "excluded_missing_court": 34,
+              "excluded_after_date": 0,
+              "excluded_missing_date": 0,
+              "excluded_document_type": 0,
+              "missing_court_kept": 0,
+              "missing_date_kept": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "per_query_deltas": [
+    {
+      "query_id": "Q09",
+      "outcome": "unchanged",
+      "doc_mrr_off": 1.0,
+      "doc_mrr_on": 1.0,
+      "doc_mrr_delta": 0.0,
+      "passage_mrr_off": 1.0,
+      "passage_mrr_on": 1.0,
+      "passage_mrr_delta": 0.0,
+      "passage_rank_off": 1,
+      "passage_rank_on": 1,
+      "answer_changed": false,
+      "paths_examined": 4,
+      "blocked_by_filter": 4
+    },
+    {
+      "query_id": "Q01",
+      "outcome": "unchanged",
+      "doc_mrr_off": 1.0,
+      "doc_mrr_on": 1.0,
+      "doc_mrr_delta": 0.0,
+      "passage_mrr_off": 0.2,
+      "passage_mrr_on": 0.2,
+      "passage_mrr_delta": 0.0,
+      "passage_rank_off": 5,
+      "passage_rank_on": 5,
+      "answer_changed": false,
+      "paths_examined": 18,
+      "blocked_by_filter": 3
+    },
+    {
+      "query_id": "Q06",
+      "outcome": "unchanged",
+      "doc_mrr_off": 1.0,
+      "doc_mrr_on": 1.0,
+      "doc_mrr_delta": 0.0,
+      "passage_mrr_off": 0.0,
+      "passage_mrr_on": 0.0,
+      "passage_mrr_delta": 0.0,
+      "passage_rank_off": null,
+      "passage_rank_on": null,
+      "answer_changed": true,
+      "paths_examined": 13,
+      "blocked_by_filter": 3
+    }
+  ],
+  "unsupported_or_ambiguous_audit": {
+    "ambiguous_or_skipped_count": 9,
+    "unconnected_documents": [
+      "sc-efbf193a24e75f12"
+    ],
+    "similar_name_pairs_kept_distinct": [
+      [
+        "sc-7e4e483983b04ca5",
+        "sc-26aa2adfaf277f30"
+      ]
+    ],
+    "examples": [
+      {
+        "type": "ambiguous_act_citation",
+        "source_document_id": "sc-796c056cd27c4167",
+        "target_node": "provision:unresolved_act:section_74",
+        "matched_text": "s. 74",
+        "offset_start": 24726,
+        "offset_end": 25014,
+        "reason": "No unique Act cue found within +/-350 chars; not bridged to a statute."
+      },
+      {
+        "type": "ambiguous_act_citation",
+        "source_document_id": "sc-2438a5933b0f5db1",
+        "target_node": "provision:unresolved_act:section_7",
+        "matched_text": "Section 7",
+        "offset_start": 23903,
+        "offset_end": 24195,
+        "reason": "No unique Act cue found within +/-350 chars; not bridged to a statute."
+      },
+      {
+        "type": "ambiguous_act_citation",
+        "source_document_id": "sc-2438a5933b0f5db1",
+        "target_node": "provision:unresolved_act:section_73",
+        "matched_text": "Section 73",
+        "offset_start": 33671,
+        "offset_end": 33968,
+        "reason": "No unique Act cue found within +/-350 chars; not bridged to a statute."
+      },
+      {
+        "type": "ambiguous_act_citation",
+        "source_document_id": "sc-7e4e483983b04ca5",
+        "target_node": "provision:unresolved_act:section_74",
+        "matched_text": "s. 74",
+        "offset_start": 13649,
+        "offset_end": 13949,
+        "reason": "No unique Act cue found within +/-350 chars; not bridged to a statute."
+      },
+      {
+        "type": "ambiguous_act_citation",
+        "source_document_id": "sc-26aa2adfaf277f30",
+        "target_node": "provision:unresolved_act:section_74",
+        "matched_text": "Section 74",
+        "offset_start": 9580,
+        "offset_end": 9870,
+        "reason": "No unique Act cue found within +/-350 chars; not bridged to a statute."
+      },
+      {
+        "type": "ambiguous_act_citation",
+        "source_document_id": "sc-abaf0e20b5b849c1",
+        "target_node": "provision:unresolved_act:section_8",
+        "matched_text": "Section 8",
+        "offset_start": 13968,
+        "offset_end": 14263,
+        "reason": "No unique Act cue found within +/-350 chars; not bridged to a statute."
+      },
+      {
+        "type": "ambiguous_case_name_mention",
+        "source_document_id": "sc-2438a5933b0f5db1",
+        "alias_text": "Maula Bux",
+        "candidate_document_ids": [
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30"
+        ],
+        "offset_start": 56409,
+        "offset_end": 56699,
+        "supporting_passage": "Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v.",
+        "reason": "Multiple corpus records share similar party name; skipped edge to avoid wrong entity merge."
+      },
+      {
+        "type": "ambiguous_case_name_mention",
+        "source_document_id": "sc-7e4e483983b04ca5",
+        "alias_text": "Maula Bux",
+        "candidate_document_ids": [
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30"
+        ],
+        "offset_start": 0,
+        "offset_end": 169,
+        "supporting_passage": "PETITIONER: MAULA BUX Vs.\n\nRESPONDENT: UNION OF INDIA\n\nDATE OF JUDGMENT: 19/08/1969\n\nBENCH: SHAH, J.C. (CJ)\n\nBENCH: SHAH, J.C. (CJ) RAMASWAMI, V. GROVER, A.N.\n\nCITATION:",
+        "reason": "Multiple corpus records share similar party name; skipped edge to avoid wrong entity merge."
+      },
+      {
+        "type": "ambiguous_case_name_mention",
+        "source_document_id": "sc-26aa2adfaf277f30",
+        "alias_text": "Maula Bux",
+        "candidate_document_ids": [
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30"
+        ],
+        "offset_start": 0,
+        "offset_end": 183,
+        "supporting_passage": "JUDGMENT\n\nJ.C. Shah, Ag. C.J.\n\n1. Maula Bux-hereinafter called 'the plaintiff-entered into a contract No. C/74 with the Government of India on February 20, 1947, to supply potatoes at",
+        "reason": "Multiple corpus records share similar party name; skipped edge to avoid wrong entity merge."
+      }
+    ]
+  }
+}

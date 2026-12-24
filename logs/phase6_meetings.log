@@ -1,0 +1,32 @@
+2026-12-23 22:31:56,535 | INFO | vaidh.phase6 | === Vaidh Phase 6 (Task 4 Part 2: Meeting Role Classifier & Minutes) Start ===
+2026-12-23 22:31:56,535 | INFO | vaidh.phase6 | Initial RSS RAM: 370.6 MiB
+2026-12-23 22:31:56,661 | INFO | vaidh.phase6 | Loaded splits: train=80 meetings/3893 spans | dev=10/316 | public_eval=10/337 | Client A isolation PASS
+2026-12-23 22:32:00,097 | INFO | vaidh.phase6 | Initialized sentence-transformers/all-MiniLM-L6-v2 (params=22,717,836, RAM=552.7 MiB)
+2026-12-23 22:32:04,242 | INFO | vaidh.phase6 | BASELINE public_eval (n=337): macro-F1=0.0591 (5.91%) | acc=0.1098
+2026-12-23 22:32:04,254 | INFO | vaidh.phase6 | Class weights (sqrt inv-freq, clipped [0.5,2.5]): {'OTHER': 0.706, 'FACT': 1.237, 'LEGAL_REFERENCE': 1.637, 'LEGAL_INTERPRETATION': 1.586, 'DOCUMENT_STATUS': 1.001, 'ACTION_ITEM': 0.668, 'DECISION': 0.885, 'RECOMMENDATION': 0.791, 'OPEN_QUESTION': 1.109, 'RISK': 1.586, 'SCHEDULED_EVENT': 1.631, 'DEADLINE': 1.073}
+2026-12-23 22:32:04,255 | INFO | vaidh.phase6 | Partial fine-tuning enabled: 3,701,388 / 22,717,836 trainable params (top 2 transformer layers + pooler + head)
+2026-12-23 22:32:55,716 | INFO | vaidh.phase6 |   Epoch 1 batch 20/61 | loss=2.4264 | 51.5s | RAM=866.8 MiB
+2026-12-23 22:33:44,951 | INFO | vaidh.phase6 |   Epoch 1 batch 40/61 | loss=2.1874 | 100.7s | RAM=813.6 MiB
+2026-12-23 22:34:35,228 | INFO | vaidh.phase6 |   Epoch 1 batch 60/61 | loss=1.7156 | 151.0s | RAM=740.1 MiB
+2026-12-23 22:34:37,248 | INFO | vaidh.phase6 |   Epoch 1 batch 61/61 | loss=1.8795 | 153.0s | RAM=865.2 MiB
+2026-12-23 22:34:41,096 | INFO | vaidh.phase6 | Epoch 1/4 | train_loss=2.2777 | dev macro-F1=0.2128 | dev acc=0.2468 | 156.8s | RAM=783.8 MiB
+2026-12-23 22:35:30,324 | INFO | vaidh.phase6 |   Epoch 2 batch 20/61 | loss=1.5436 | 49.2s | RAM=836.2 MiB
+2026-12-23 22:36:19,394 | INFO | vaidh.phase6 |   Epoch 2 batch 40/61 | loss=1.4942 | 98.3s | RAM=553.7 MiB
+2026-12-23 22:38:29,532 | INFO | vaidh.phase6 |   Epoch 2 batch 60/61 | loss=1.1128 | 228.4s | RAM=586.9 MiB
+2026-12-23 22:38:32,035 | INFO | vaidh.phase6 |   Epoch 2 batch 61/61 | loss=1.0300 | 230.9s | RAM=611.2 MiB
+2026-12-23 22:38:35,864 | INFO | vaidh.phase6 | Epoch 2/4 | train_loss=1.4551 | dev macro-F1=0.6313 | dev acc=0.6361 | 234.7s | RAM=466.3 MiB
+2026-12-23 22:39:26,399 | INFO | vaidh.phase6 |   Epoch 3 batch 20/61 | loss=0.7885 | 50.5s | RAM=689.4 MiB
+2026-12-23 22:41:00,106 | INFO | vaidh.phase6 |   Epoch 3 batch 40/61 | loss=0.7622 | 144.2s | RAM=593.0 MiB
+2026-12-23 22:41:48,288 | INFO | vaidh.phase6 |   Epoch 3 batch 60/61 | loss=0.6192 | 192.4s | RAM=548.4 MiB
+2026-12-23 22:41:50,108 | INFO | vaidh.phase6 |   Epoch 3 batch 61/61 | loss=0.6070 | 194.2s | RAM=531.4 MiB
+2026-12-23 22:41:53,961 | INFO | vaidh.phase6 | Epoch 3/4 | train_loss=0.7749 | dev macro-F1=0.7540 | dev acc=0.7500 | 198.1s | RAM=496.8 MiB
+2026-12-23 22:42:44,041 | INFO | vaidh.phase6 |   Epoch 4 batch 20/61 | loss=0.5145 | 50.1s | RAM=399.4 MiB
+2026-12-23 22:43:33,527 | INFO | vaidh.phase6 |   Epoch 4 batch 40/61 | loss=0.5673 | 99.5s | RAM=466.8 MiB
+2026-12-23 22:44:23,589 | INFO | vaidh.phase6 |   Epoch 4 batch 60/61 | loss=0.4390 | 149.6s | RAM=601.1 MiB
+2026-12-23 22:44:25,785 | INFO | vaidh.phase6 |   Epoch 4 batch 61/61 | loss=0.4688 | 151.8s | RAM=599.8 MiB
+2026-12-23 22:44:29,645 | INFO | vaidh.phase6 | Epoch 4/4 | train_loss=0.5053 | dev macro-F1=0.7721 | dev acc=0.7690 | 155.7s | RAM=542.8 MiB
+2026-12-23 22:44:29,774 | INFO | vaidh.phase6 | Saved best fine-tuned checkpoint (epoch 4, dev macro-F1=0.7721) to D:\Kanpur\Applied_AI_Student_Pack(5)\vaidh\models\meeting_classifier\trained
+2026-12-23 22:44:33,973 | INFO | vaidh.phase6 | TRAINED  public_eval (n=337): macro-F1=0.7701 (77.01%, delta=+0.7110) | acc=0.7626
+2026-12-23 22:44:33,987 | INFO | vaidh.phase6 | Generated Client A minutes: counts={'facts_and_statements': 4, 'legal_references': 0, 'legal_interpretations': 2, 'document_status': 5, 'decisions': 8, 'pending_actions': 12, 'tentative_suggestions_not_tasks': 5, 'open_questions': 0, 'risks': 1, 'scheduled_events': 0, 'deadlines': 4} | safeguards={'m09_unassigned_certificate_check': True, 'm10_demand_letter_not_active_task': True}
+2026-12-23 22:44:33,991 | INFO | vaidh.phase6 | Saved Phase 6 metrics in 757.46s
+2026-12-23 22:44:33,991 | INFO | vaidh.phase6 | === Vaidh Phase 6 Complete ===

@@ -1,0 +1,737 @@
+{
+  "generated_at": "2026-12-23T16:34:49.561794+00:00",
+  "source_mode": "dynamic_extraction_from_phase1_pdf_text_no_review_example_read",
+  "petition_profile": {
+    "document_id": "matter-a-petition",
+    "version_id": "v1",
+    "matter_id": "matter-a",
+    "source_file": "data/matters/matter-a/petition.pdf",
+    "party_role": "petitioner_assertion",
+    "payment_status": {
+      "value": "partial_payment_asserted",
+      "status": "stated",
+      "attributed_as": "petitioner_assertion",
+      "evidence": {
+        "document_id": "matter-a-petition",
+        "version_id": "v1",
+        "matter_id": "matter-a",
+        "page": 1,
+        "offset_start": 335,
+        "offset_end": 387,
+        "exact_text": "The petitioner says it has received only INR 80,000.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/petition.pdf"
+      }
+    },
+    "amount_paid": {
+      "value": 80000,
+      "currency": "INR",
+      "status": "stated",
+      "attributed_as": "petitioner_assertion",
+      "evidence": {
+        "document_id": "matter-a-petition",
+        "version_id": "v1",
+        "matter_id": "matter-a",
+        "page": 1,
+        "offset_start": 335,
+        "offset_end": 387,
+        "exact_text": "The petitioner says it has received only INR 80,000.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/petition.pdf"
+      }
+    },
+    "payment_date": {
+      "value": null,
+      "status": "missing",
+      "attributed_as": "petitioner_assertion",
+      "reason": "Document explicitly states that the payment/receipt date is omitted.",
+      "evidence": {
+        "document_id": "matter-a-petition",
+        "version_id": "v1",
+        "matter_id": "matter-a",
+        "page": 1,
+        "offset_start": 424,
+        "offset_end": 487,
+        "exact_text": "The\npetition does not state the date of the INR 80,000 receipt.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/petition.pdf"
+      }
+    },
+    "extra_claims": {
+      "invoice_id": {
+        "value": "INV-2026-017",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 209,
+          "offset_end": 249,
+          "exact_text": "Invoice INV-2026-017 is for INR 480,000.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/petition.pdf"
+        }
+      },
+      "purchase_order_id": {
+        "value": "PO-2026-17",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 120,
+          "offset_end": 208,
+          "exact_text": "Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/petition.pdf"
+        }
+      },
+      "invoice_total_inr": {
+        "value": 480000,
+        "currency": "INR",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 209,
+          "offset_end": 249,
+          "exact_text": "Invoice INV-2026-017 is for INR 480,000.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/petition.pdf"
+        }
+      },
+      "invoice_issue_date": {
+        "value": "2026-02-12",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 250,
+          "offset_end": 330,
+          "exact_text": "The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/petition.pdf"
+        }
+      },
+      "invoice_due_date": {
+        "value": "2026-03-15",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 250,
+          "offset_end": 330,
+          "exact_text": "The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/petition.pdf"
+        }
+      },
+      "balance_unpaid_inr": {
+        "value": 400000,
+        "currency": "INR",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 388,
+          "offset_end": 423,
+          "exact_text": "It says INR 400,000 remains unpaid.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/petition.pdf"
+        }
+      },
+      "payment_reference": null,
+      "no_dues_certificate_date": null,
+      "no_dues_certificate_stance": {
+        "value": "disputed_voluntariness",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 611,
+          "offset_end": 703,
+          "exact_text": "It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/petition.pdf"
+        }
+      },
+      "court_finding_recorded": false
+    },
+    "disclaimer": "All values represent party assertions extracted from supplied text, NOT verified payments or court findings."
+  },
+  "response_v1_profile": {
+    "document_id": "matter-a-response",
+    "version_id": "v1",
+    "matter_id": "matter-a",
+    "source_file": "data/matters/matter-a/response_v1.pdf",
+    "party_role": "respondent_assertion",
+    "payment_status": {
+      "value": "full_payment_asserted",
+      "status": "stated",
+      "attributed_as": "respondent_assertion",
+      "evidence": {
+        "document_id": "matter-a-response",
+        "version_id": "v1",
+        "matter_id": "matter-a",
+        "page": 1,
+        "offset_start": 256,
+        "offset_end": 306,
+        "exact_text": "The respondent says payment was completed in full.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/response_v1.pdf"
+      }
+    },
+    "amount_paid": {
+      "value": 480000,
+      "currency": "INR",
+      "status": "stated",
+      "attributed_as": "respondent_assertion",
+      "evidence": {
+        "document_id": "matter-a-response",
+        "version_id": "v1",
+        "matter_id": "matter-a",
+        "page": 1,
+        "offset_start": 307,
+        "offset_end": 360,
+        "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/response_v1.pdf"
+      }
+    },
+    "payment_date": {
+      "value": "2026-03-28",
+      "status": "stated",
+      "attributed_as": "respondent_assertion",
+      "evidence": {
+        "document_id": "matter-a-response",
+        "version_id": "v1",
+        "matter_id": "matter-a",
+        "page": 1,
+        "offset_start": 307,
+        "offset_end": 360,
+        "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/response_v1.pdf"
+      }
+    },
+    "extra_claims": {
+      "invoice_id": {
+        "value": "INV-2026-017",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 125,
+          "offset_end": 251,
+          "exact_text": "Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/response_v1.pdf"
+        }
+      },
+      "purchase_order_id": {
+        "value": "PO-2026-17",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 125,
+          "offset_end": 251,
+          "exact_text": "Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/response_v1.pdf"
+        }
+      },
+      "invoice_total_inr": {
+        "value": 480000,
+        "currency": "INR",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 125,
+          "offset_end": 251,
+          "exact_text": "Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/response_v1.pdf"
+        }
+      },
+      "invoice_issue_date": null,
+      "invoice_due_date": null,
+      "balance_unpaid_inr": null,
+      "payment_reference": {
+        "value": "TXN-CEDAR-17",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 361,
+          "offset_end": 412,
+          "exact_text": "It identiﬁes the payment reference as TXN-CEDAR-17.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/response_v1.pdf"
+        }
+      },
+      "no_dues_certificate_date": null,
+      "no_dues_certificate_stance": null,
+      "court_finding_recorded": false
+    },
+    "disclaimer": "All values represent party assertions extracted from supplied text, NOT verified payments or court findings."
+  },
+  "response_v2_profile": {
+    "document_id": "matter-a-response",
+    "version_id": "v2",
+    "matter_id": "matter-a",
+    "source_file": "data/matters/matter-a/response_v2.pdf",
+    "party_role": "respondent_assertion",
+    "payment_status": {
+      "value": "full_payment_asserted",
+      "status": "stated",
+      "attributed_as": "respondent_assertion",
+      "evidence": {
+        "document_id": "matter-a-response",
+        "version_id": "v2",
+        "matter_id": "matter-a",
+        "page": 1,
+        "offset_start": 256,
+        "offset_end": 306,
+        "exact_text": "The respondent says payment was completed in full.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/response_v2.pdf"
+      }
+    },
+    "amount_paid": {
+      "value": 480000,
+      "currency": "INR",
+      "status": "stated",
+      "attributed_as": "respondent_assertion",
+      "evidence": {
+        "document_id": "matter-a-response",
+        "version_id": "v2",
+        "matter_id": "matter-a",
+        "page": 1,
+        "offset_start": 307,
+        "offset_end": 360,
+        "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/response_v2.pdf"
+      }
+    },
+    "payment_date": {
+      "value": "2026-03-30",
+      "status": "stated",
+      "attributed_as": "respondent_assertion",
+      "evidence": {
+        "document_id": "matter-a-response",
+        "version_id": "v2",
+        "matter_id": "matter-a",
+        "page": 1,
+        "offset_start": 307,
+        "offset_end": 360,
+        "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+        "offset_representation": "native_pdf_page_text",
+        "source_file": "data/matters/matter-a/response_v2.pdf"
+      }
+    },
+    "extra_claims": {
+      "invoice_id": {
+        "value": "INV-2026-017",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 125,
+          "offset_end": 251,
+          "exact_text": "Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/response_v2.pdf"
+        }
+      },
+      "purchase_order_id": {
+        "value": "PO-2026-17",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 125,
+          "offset_end": 251,
+          "exact_text": "Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/response_v2.pdf"
+        }
+      },
+      "invoice_total_inr": {
+        "value": 480000,
+        "currency": "INR",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 125,
+          "offset_end": 251,
+          "exact_text": "Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/response_v2.pdf"
+        }
+      },
+      "invoice_issue_date": null,
+      "invoice_due_date": null,
+      "balance_unpaid_inr": null,
+      "payment_reference": {
+        "value": "TXN-CEDAR-17",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 361,
+          "offset_end": 412,
+          "exact_text": "It identiﬁes the payment reference as TXN-CEDAR-17.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/response_v2.pdf"
+        }
+      },
+      "no_dues_certificate_date": null,
+      "no_dues_certificate_stance": null,
+      "court_finding_recorded": false
+    },
+    "disclaimer": "All values represent party assertions extracted from supplied text, NOT verified payments or court findings."
+  },
+  "comparison_petition_vs_v1": {
+    "matter_id": "matter-a",
+    "petition_document": "matter-a-petition@v1",
+    "response_document": "matter-a-response@v1",
+    "fields": [
+      {
+        "field": "payment_status",
+        "petition": {
+          "value": "partial_payment_asserted",
+          "status": "stated",
+          "attributed_as": "petitioner_assertion",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "offset_representation": "native_pdf_page_text",
+            "source_file": "data/matters/matter-a/petition.pdf"
+          }
+        },
+        "response": {
+          "value": "full_payment_asserted",
+          "status": "stated",
+          "attributed_as": "respondent_assertion",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 256,
+            "offset_end": 306,
+            "exact_text": "The respondent says payment was completed in full.",
+            "offset_representation": "native_pdf_page_text",
+            "source_file": "data/matters/matter-a/response_v1.pdf"
+          }
+        },
+        "response_version_id": "v1",
+        "comparison": "conflicting_assertions_no_court_finding",
+        "disagreement_flagged": true
+      },
+      {
+        "field": "amount_paid",
+        "petition": {
+          "value": 80000,
+          "currency": "INR",
+          "status": "stated",
+          "attributed_as": "petitioner_assertion",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "offset_representation": "native_pdf_page_text",
+            "source_file": "data/matters/matter-a/petition.pdf"
+          }
+        },
+        "response": {
+          "value": 480000,
+          "currency": "INR",
+          "status": "stated",
+          "attributed_as": "respondent_assertion",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+            "offset_representation": "native_pdf_page_text",
+            "source_file": "data/matters/matter-a/response_v1.pdf"
+          }
+        },
+        "response_version_id": "v1",
+        "comparison": "conflicting_assertions_no_court_finding",
+        "disagreement_flagged": true
+      },
+      {
+        "field": "payment_date",
+        "petition": {
+          "value": null,
+          "status": "missing",
+          "attributed_as": "petitioner_assertion",
+          "reason": "Document explicitly states that the payment/receipt date is omitted.",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 424,
+            "offset_end": 487,
+            "exact_text": "The\npetition does not state the date of the INR 80,000 receipt.",
+            "offset_representation": "native_pdf_page_text",
+            "source_file": "data/matters/matter-a/petition.pdf"
+          }
+        },
+        "response": {
+          "value": "2026-03-28",
+          "status": "stated",
+          "attributed_as": "respondent_assertion",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+            "offset_representation": "native_pdf_page_text",
+            "source_file": "data/matters/matter-a/response_v1.pdf"
+          }
+        },
+        "response_version_id": "v1",
+        "comparison": "one_missing_one_asserted",
+        "disagreement_flagged": true
+      }
+    ],
+    "no_dues_comparison": {
+      "petition": {
+        "value": "disputed_voluntariness",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 611,
+          "offset_end": 703,
+          "exact_text": "It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/petition.pdf"
+        }
+      },
+      "response": null
+    },
+    "disclaimer": "Conflicting values are attributed to their respective parties. Missing receipt dates remain 'missing' and are never inferred from invoice/due dates."
+  },
+  "comparison_petition_vs_v2": {
+    "matter_id": "matter-a",
+    "petition_document": "matter-a-petition@v1",
+    "response_document": "matter-a-response@v2",
+    "fields": [
+      {
+        "field": "payment_status",
+        "petition": {
+          "value": "partial_payment_asserted",
+          "status": "stated",
+          "attributed_as": "petitioner_assertion",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "offset_representation": "native_pdf_page_text",
+            "source_file": "data/matters/matter-a/petition.pdf"
+          }
+        },
+        "response": {
+          "value": "full_payment_asserted",
+          "status": "stated",
+          "attributed_as": "respondent_assertion",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 256,
+            "offset_end": 306,
+            "exact_text": "The respondent says payment was completed in full.",
+            "offset_representation": "native_pdf_page_text",
+            "source_file": "data/matters/matter-a/response_v2.pdf"
+          }
+        },
+        "response_version_id": "v2",
+        "comparison": "conflicting_assertions_no_court_finding",
+        "disagreement_flagged": true
+      },
+      {
+        "field": "amount_paid",
+        "petition": {
+          "value": 80000,
+          "currency": "INR",
+          "status": "stated",
+          "attributed_as": "petitioner_assertion",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "offset_representation": "native_pdf_page_text",
+            "source_file": "data/matters/matter-a/petition.pdf"
+          }
+        },
+        "response": {
+          "value": 480000,
+          "currency": "INR",
+          "status": "stated",
+          "attributed_as": "respondent_assertion",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+            "offset_representation": "native_pdf_page_text",
+            "source_file": "data/matters/matter-a/response_v2.pdf"
+          }
+        },
+        "response_version_id": "v2",
+        "comparison": "conflicting_assertions_no_court_finding",
+        "disagreement_flagged": true
+      },
+      {
+        "field": "payment_date",
+        "petition": {
+          "value": null,
+          "status": "missing",
+          "attributed_as": "petitioner_assertion",
+          "reason": "Document explicitly states that the payment/receipt date is omitted.",
+          "evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 424,
+            "offset_end": 487,
+            "exact_text": "The\npetition does not state the date of the INR 80,000 receipt.",
+            "offset_representation": "native_pdf_page_text",
+            "source_file": "data/matters/matter-a/petition.pdf"
+          }
+        },
+        "response": {
+          "value": "2026-03-30",
+          "status": "stated",
+          "attributed_as": "respondent_assertion",
+          "evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "matter_id": "matter-a",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+            "offset_representation": "native_pdf_page_text",
+            "source_file": "data/matters/matter-a/response_v2.pdf"
+          }
+        },
+        "response_version_id": "v2",
+        "comparison": "one_missing_one_asserted",
+        "disagreement_flagged": true
+      }
+    ],
+    "no_dues_comparison": {
+      "petition": {
+        "value": "disputed_voluntariness",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 611,
+          "offset_end": 703,
+          "exact_text": "It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/petition.pdf"
+        }
+      },
+      "response": null
+    },
+    "disclaimer": "Conflicting values are attributed to their respective parties. Missing receipt dates remain 'missing' and are never inferred from invoice/due dates."
+  },
+  "revision_diff_v1_to_v2": {
+    "document_id": "matter-a-response",
+    "from_version": "v1",
+    "to_version": "v2",
+    "changed_field_count": 1,
+    "changes": [
+      {
+        "field": "payment_date",
+        "v1_value": "2026-03-28",
+        "v2_value": "2026-03-30",
+        "v1_evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 307,
+          "offset_end": 360,
+          "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/response_v1.pdf"
+        },
+        "v2_evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "matter_id": "matter-a",
+          "page": 1,
+          "offset_start": 307,
+          "offset_end": 360,
+          "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+          "offset_representation": "native_pdf_page_text",
+          "source_file": "data/matters/matter-a/response_v2.pdf"
+        }
+      }
+    ],
+    "old_citation_policy": "Original v1 references remain tied to response_v1.pdf and display a notice that a newer revision (v2) exists."
+  },
+  "revision_link_check": {
+    "active_after_switch": "matter-a-response@v2",
+    "old_v1_still_opens": "matter-a-response@v1",
+    "old_v1_has_newer_version": true,
+    "old_v1_newer_version_id": "v2"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "architecture": "PairwiseMLPReranker",
+  "objective": "RankNet logistic pairwise loss (Burges et al., 2005)",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "hyperparams": {
+    "hidden_dim": 128,
+    "dropout": 0.15,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "epochs": 35
+  },
+  "frozen_before_public_eval": true,
+  "dataset_rows_total": 80,
+  "distinct_questions": 16,
+  "case_families": 66,
+  "config_name": "config_a_hard_neg",
+  "negative_type": "hard_negative",
+  "train_pair_count": 32
+}

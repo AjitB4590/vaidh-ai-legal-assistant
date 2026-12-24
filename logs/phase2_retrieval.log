@@ -1,0 +1,23 @@
+2026-12-21 23:12:16,343 | INFO | vaidh.phase2 | === Vaidh Phase 2 (Task 2 Part 1: Search & RAG) Start ===
+2026-12-21 23:12:16,345 | INFO | vaidh.phase2 | Initial RSS RAM: 41.4 MiB
+2026-12-21 23:12:16,539 | INFO | vaidh.phase2 | Loaded 5845 chunks covering 244 records / 1000000 source words (RAM=64.9 MiB)
+2026-12-21 23:12:17,826 | INFO | vaidh.phase2 | Built BM25 index over 5845 chunks (244 docs, avg 113.6 tok/chunk) in 1.29s (RAM=71.2 MiB)
+2026-12-21 23:19:44,372 | INFO | vaidh.phase2 | Built Dense FAISS index (sentence-transformers/all-MiniLM-L6-v2, dim=384, 8.56 MiB matrix) over 5845 chunks in 446.54s (RAM=313.1 MiB)
+2026-12-21 23:19:45,019 | INFO | vaidh.phase2 | Reloaded LegalSearchEngine from persisted indexes (RAM=505.1 MiB)
+2026-12-21 23:19:45,038 | INFO | vaidh.phase2 | Dynamically derived Q10 from matter-a-petition: Under Indian law, whether a disputed no-dues certiﬁcate prevents further payment claims or arbitration — including supporting and limiting material?
+2026-12-21 23:19:45,155 | INFO | vaidh.phase2 | [Q01] top1 S=sc-2438a5933b0f5db1 D=sc-796c056cd27c4167 H=sc-796c056cd27c4167 | abstained=False | sents=5 | sup=True lim=True
+2026-12-21 23:19:45,243 | INFO | vaidh.phase2 | [Q02] top1 S=sc-2438a5933b0f5db1 D=sc-2438a5933b0f5db1 H=sc-2438a5933b0f5db1 | abstained=False | sents=5 | sup=True lim=True
+2026-12-21 23:19:45,330 | INFO | vaidh.phase2 | [Q03] top1 S=sc-2438a5933b0f5db1 D=sc-2438a5933b0f5db1 H=sc-2438a5933b0f5db1 | abstained=False | sents=5 | sup=True lim=True
+2026-12-21 23:19:45,450 | INFO | vaidh.phase2 | [Q04] top1 S=sc-ab2a746e4d3deaf9 D=sc-ab2a746e4d3deaf9 H=sc-ab2a746e4d3deaf9 | abstained=False | sents=5 | sup=True lim=True
+2026-12-21 23:19:45,539 | INFO | vaidh.phase2 | [Q05] top1 S=sc-d49d61fc4803b680 D=sc-4c4284c9c3e39208 H=sc-4c4284c9c3e39208 | abstained=False | sents=5 | sup=True lim=True
+2026-12-21 23:19:45,626 | INFO | vaidh.phase2 | [Q06] top1 S=sc-abaf0e20b5b849c1 D=sc-abaf0e20b5b849c1 H=sc-abaf0e20b5b849c1 | abstained=False | sents=5 | sup=True lim=True
+2026-12-21 23:19:45,714 | INFO | vaidh.phase2 | [Q07] top1 S=sc-8fcec41b4f558d04 D=sc-8fcec41b4f558d04 H=sc-8fcec41b4f558d04 | abstained=False | sents=5 | sup=False lim=True
+2026-12-21 23:19:45,785 | INFO | vaidh.phase2 | [Q08] top1 S=sc-cda23a965265eca6 D=sc-cda23a965265eca6 H=sc-cda23a965265eca6 | abstained=False | sents=5 | sup=True lim=True
+2026-12-21 23:19:45,870 | INFO | vaidh.phase2 | [Q09] top1 S=statute-contract-extract D=statute-contract-extract H=statute-contract-extract | abstained=False | sents=5 | sup=True lim=True
+2026-12-21 23:19:45,984 | INFO | vaidh.phase2 | [Q10] top1 S=sc-2438a5933b0f5db1 D=sc-4c4284c9c3e39208 H=sc-abaf0e20b5b849c1 | abstained=False | sents=5 | sup=True lim=True
+2026-12-21 23:19:46,027 | INFO | vaidh.phase2 | OOD abstention check: abstained=True | reason=insufficient_evidence (max_passage_cov=0.14, best_sent_cov=0.14, top_dense=0.33205)
+2026-12-21 23:19:46,102 | INFO | vaidh.phase2 | EVAL SPARSE | Doc Recall@5=0.9500 MRR@5=0.7167 | Passage Recall@5=0.8000 MRR@5=0.5533
+2026-12-21 23:19:46,102 | INFO | vaidh.phase2 | EVAL DENSE  | Doc Recall@5=1.0000 MRR@5=0.8500 | Passage Recall@5=0.6000 MRR@5=0.4083
+2026-12-21 23:19:46,103 | INFO | vaidh.phase2 | EVAL HYBRID | Doc Recall@5=0.9500 MRR@5=0.8250 | Passage Recall@5=0.8000 MRR@5=0.5150
+2026-12-21 23:19:46,108 | INFO | vaidh.phase2 | Saved Task 2 metrics to D:\Kanpur\Applied_AI_Student_Pack(5)\vaidh\evaluation\task2_metrics.json
+2026-12-21 23:19:46,109 | INFO | vaidh.phase2 | === Vaidh Phase 2 Complete in 449.76s ===

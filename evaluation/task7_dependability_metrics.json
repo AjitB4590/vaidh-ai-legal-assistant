@@ -1,0 +1,227 @@
+{
+  "generated_at": "2026-12-23T17:20:24.678175+00:00",
+  "elapsed_seconds": 26.52,
+  "client_isolation_matrix": {
+    "all_passed": true,
+    "checks": {
+      "scope_a_inv_2026_017": {
+        "passed": true,
+        "documents_consulted": [
+          "matter-a-petition@v1",
+          "matter-a-response@v1"
+        ],
+        "client_b_secrets_leaked": [],
+        "cache_hit_on_repeat": true
+      },
+      "scope_b_inv_2026_017": {
+        "passed": true,
+        "documents_consulted": [
+          "matter-b-note@v1",
+          "matter-b-response@v1"
+        ],
+        "client_a_secrets_leaked": [],
+        "cache_did_not_leak_from_a": true
+      },
+      "cross_client_doc_a_from_b_blocked": {
+        "passed": true
+      },
+      "cross_client_doc_b_from_a_blocked": {
+        "passed": true
+      },
+      "cross_client_meeting_transcript_blocked": {
+        "passed": true
+      },
+      "cross_client_meeting_minutes_blocked": {
+        "passed": true
+      },
+      "owner_a_minutes_allowed": {
+        "passed": true
+      },
+      "graphrag_private_scope_skipped": {
+        "passed": true
+      },
+      "claim_c07_blocked_no_b_leak": {
+        "passed": true
+      }
+    }
+  },
+  "versioning_check": {
+    "passed": true,
+    "v1_date_before_switch": "2026-03-28",
+    "v2_date_after_switch": "2026-03-30",
+    "petition_date_remains_missing": "missing",
+    "cache_key_rotated_on_v2_switch": true,
+    "old_v1_citation_still_opens_v1": true,
+    "old_v1_newer_version_flag": "v2"
+  },
+  "performance_benchmark": {
+    "corpus_coverage": "244 records / 1,000,000 words / 5,845 chunks",
+    "queries_tested": "Q01-Q10 (Hybrid RRF k=60, exact query filters)",
+    "before_stateless_no_cache": {
+      "description": "Reloads engine + encoder per query with embeddings_path=None (cold stateless baseline, 1 sweep = 10 requests)",
+      "latency": {
+        "runs": 10,
+        "mean_ms": 2306.22,
+        "median_ms": 635.97,
+        "min_ms": 553.93,
+        "max_ms": 17105.82,
+        "total_ms": 23062.19
+      },
+      "peak_rss_ram_mib": 1242.8,
+      "quality": {
+        "doc_recall_at_5": 0.95,
+        "doc_mrr_at_5": 0.825,
+        "passage_recall_at_5": 0.8,
+        "passage_mrr_at_5": 0.515
+      }
+    },
+    "after_persistent_engine_no_query_cache": {
+      "description": "Persistent LegalSearchEngine + resident encoder + 8.56 MiB masked NumPy matmul (3 repeats = 30 uncached requests)",
+      "latency": {
+        "runs": 30,
+        "mean_ms": 56.64,
+        "median_ms": 52.42,
+        "min_ms": 39.85,
+        "max_ms": 112.92,
+        "total_ms": 1699.12
+      },
+      "peak_rss_ram_mib": 967.5,
+      "mean_latency_reduction_percent": 97.54,
+      "quality": {
+        "doc_recall_at_5": 0.95,
+        "doc_mrr_at_5": 0.825,
+        "passage_recall_at_5": 0.8,
+        "passage_mrr_at_5": 0.515
+      }
+    },
+    "after_with_warm_scoped_cache": {
+      "description": "Same persistent engine + ScopedCache keyed by (matter_id, doc_version_id, op, hash) (3 warm repeats = 30 cache hits)",
+      "latency": {
+        "runs": 30,
+        "mean_ms": 0.01,
+        "median_ms": 0.01,
+        "min_ms": 0.01,
+        "max_ms": 0.02,
+        "total_ms": 0.34
+      },
+      "cache_stats": {
+        "entries": 10,
+        "hits": 30,
+        "misses": 0
+      }
+    },
+    "quality_preserved": true
+  },
+  "failure_simulations": {
+    "all_safe": true,
+    "scenarios": {
+      "missing_pdf": {
+        "ok": false,
+        "failed_step": "pdf_ingestion",
+        "result": null,
+        "error": {
+          "error_type": "FileNotFoundError",
+          "user_message": "A required file or model checkpoint could not be found.",
+          "diagnostic": "pdf_ingestion: PDF not found: C:\\Users\\AJIT\\AppData\\Local\\Temp\\tmp0h4vizub\\does_not_exist.pdf"
+        }
+      },
+      "corrupted_pdf": {
+        "ok": false,
+        "failed_step": "pdf_ingestion",
+        "result": null,
+        "error": {
+          "error_type": "FileDataError",
+          "user_message": "Operation 'pdf_ingestion' could not be completed. No fabricated result was returned.",
+          "diagnostic": "pdf_ingestion: FileDataError: Failed to open file 'C:\\\\Users\\\\AJIT\\\\AppData\\\\Local\\\\Temp\\\\tmp0h4vizub\\\\corrupted.pdf' as type pdf."
+        }
+      },
+      "ocr_backend_failure": {
+        "ok": false,
+        "failed_step": "ocr_fallback",
+        "result": null,
+        "error": {
+          "error_type": "RuntimeError",
+          "user_message": "Operation 'ocr_fallback' could not be completed. No fabricated result was returned.",
+          "diagnostic": "ocr_fallback: RuntimeError: Simulated EasyOCR engine crash / OOM"
+        }
+      },
+      "unavailable_model": {
+        "ok": false,
+        "failed_step": "model_loading",
+        "result": null,
+        "error": {
+          "error_type": "FileNotFoundError",
+          "user_message": "A required file or model checkpoint could not be found.",
+          "diagnostic": "model_loading: [Errno 2] No such file or directory: 'D:\\\\Kanpur\\\\Applied_AI_Student_Pack(5)\\\\vaidh\\\\models\\\\nonexistent_bm25.pkl'"
+        }
+      },
+      "empty_search_results": {
+        "ok": true,
+        "result_count": 0,
+        "abstained": true,
+        "abstention_reason": "no_retrieved_passages_or_empty_query"
+      },
+      "invalid_client_id": {
+        "ok": false,
+        "failed_step": "scope_validation",
+        "result": null,
+        "error": {
+          "error_type": "ValueError",
+          "user_message": "The request parameters are invalid. Please verify the selected client or input.",
+          "diagnostic": "scope_validation: Invalid client matter ID: 'matter-z'. Allowed matters: ['matter-a', 'matter-b']."
+        }
+      },
+      "permission_error_cross_client": {
+        "ok": false,
+        "failed_step": "meetings.transcript",
+        "result": null,
+        "error": {
+          "error_type": "PermissionError",
+          "user_message": "Access denied: you are not authorized to access another client's private data.",
+          "diagnostic": "meetings.transcript: Access denied: matter 'matter-b' cannot access Client A's private meeting transcript (evaluation split 'public_eval' does not grant cross-client access)."
+        }
+      }
+    }
+  },
+  "scaling_analysis": {
+    "measured_hardware": {
+      "os": "Windows-10-10.0.26300-SP0",
+      "cpu": "12th Gen Intel(R) Core(TM) i5-12450H (12 logical processors)",
+      "gpu": "Intel(R) UHD Graphics (integrated only; no CUDA GPU)",
+      "total_ram_gib": 15.73
+    },
+    "measured_current_scale": {
+      "records": 244,
+      "words": 1000000,
+      "chunks": 5845,
+      "dense_build_seconds_phase2": 446.54,
+      "bm25_build_seconds_phase2": 1.29,
+      "dense_matrix_mib": 8.56,
+      "meeting_training_seconds_phase6": 757.46,
+      "search_after_opt_mean_ms": 56.64
+    },
+    "slowest_steps_first_as_corpus_grows": [
+      "1. Dense embedding index build (O(N) CPU transformer encoding): 1M words took 446.5 s (~7.4 min); 10M words (~58k chunks) projects to ~74 min on CPU, and 100M words (~585k chunks) to ~12+ hrs without GPU/batching.",
+      "2. Exact FAISS IndexFlatIP / BM25 linear scoring: At 585k chunks, raw float32 matrix grows from 8.56 MiB to ~856 MiB and full-scan latency rises linearly (~100x). Move to IVF/HNSW ANN index and inverted-index BM25 (Lucene/SQLite FTS5).",
+      "3. Concurrent multi-user RAM in local Streamlit: Each loaded worker holding MiniLM + FAISS + meeting classifier consumes ~550–900 MiB RSS RAM; >4–6 simultaneous local sessions on 16 GB RAM would hit paging/OOM."
+    ],
+    "would_gpu_help": {
+      "yes_high_impact": [
+        "Batch dense index encoding (10–30x faster than CPU)",
+        "Transformer fine-tuning in Phase 6 (757 s on CPU -> ~30–60 s on a mid-range GPU)",
+        "EasyOCR page scanning for Hindi/English PDFs (5–15x faster)"
+      ],
+      "no_low_impact": [
+        "BM25 tokenization & scoring (CPU/memory-bandwidth bound)",
+        "NetworkX GraphRAG traversal (small graph, <1 ms CPU)",
+        "Rule-based comparison, claim verification & metadata filtering"
+      ]
+    }
+  },
+  "limitations": [
+    "Client isolation uses folder/matter-ID guards inside Python (no OS-level RBAC or user authentication/login, per assignment scope).",
+    "ScopedCache is in-memory per process; restarting the app clears cached entries and multi-worker deployments would need a shared store.",
+    "Benchmark ran on one Windows laptop (i5-12450H, 15.73 GB RAM, no GPU); absolute latencies depend on background OS load.",
+    "BEFORE baseline measures cold stateless engine reloads (1 sweep) rather than isolated single-component FAISS-only microbenchmarks; both uncached and warm-cache AFTER numbers are reported separately for transparency."
+  ]
+}

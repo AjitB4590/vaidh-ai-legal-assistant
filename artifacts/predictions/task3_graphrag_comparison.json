@@ -1,0 +1,2315 @@
+{
+  "generated_at": "2026-12-21T17:56:55.977819+00:00",
+  "graph_test_queries": [
+    "Q09",
+    "Q01",
+    "Q06"
+  ],
+  "graph_boost_weight": 0.008,
+  "comparisons": [
+    {
+      "query_id": "Q09",
+      "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "filters": {
+        "court": null,
+        "decision_date_to": null,
+        "document_type": "statutory_extract"
+      },
+      "graph_trace": {
+        "seed_document_ids": [
+          "statute-contract-extract"
+        ],
+        "query_provisions": [
+          "section 74"
+        ],
+        "examined_path_count": 4,
+        "allowed_path_count": 0,
+        "blocked_by_filter_count": 4,
+        "unsuccessful_attempt_count": 0,
+        "boosted_chunk_count": 0,
+        "examined_paths": [
+          {
+            "path_nodes": [
+              "doc:statute-contract-extract",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-796c056cd27c4167"
+            ],
+            "path_relations": [
+              "DEFINED_IN",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "statute-contract-extract",
+              "offset_start": 11839,
+              "offset_end": 12148,
+              "pdf_pages": [
+                31
+              ],
+              "supporting_passage": "second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach,"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-796c056cd27c4167",
+              "offset_start": 2736,
+              "offset_end": 3033,
+              "pdf_pages": [],
+              "supporting_passage": "property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited"
+            },
+            "target_document_id": "sc-796c056cd27c4167",
+            "target_title": "Fateh Chand vs Balkishan Das",
+            "filter_allowed": false,
+            "filter_block_reason": "document_type_mismatch (judgment != statutory_extract)"
+          },
+          {
+            "path_nodes": [
+              "doc:statute-contract-extract",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-2438a5933b0f5db1"
+            ],
+            "path_relations": [
+              "DEFINED_IN",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "statute-contract-extract",
+              "offset_start": 11839,
+              "offset_end": 12148,
+              "pdf_pages": [
+                31
+              ],
+              "supporting_passage": "second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach,"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48427,
+              "offset_end": 48725,
+              "pdf_pages": [],
+              "supporting_passage": "be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract."
+            },
+            "target_document_id": "sc-2438a5933b0f5db1",
+            "target_title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "filter_allowed": false,
+            "filter_block_reason": "document_type_mismatch (judgment != statutory_extract)"
+          },
+          {
+            "path_nodes": [
+              "doc:statute-contract-extract",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-7e4e483983b04ca5"
+            ],
+            "path_relations": [
+              "DEFINED_IN",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "statute-contract-extract",
+              "offset_start": 11839,
+              "offset_end": 12148,
+              "pdf_pages": [
+                31
+              ],
+              "supporting_passage": "second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach,"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-7e4e483983b04ca5",
+              "offset_start": 170,
+              "offset_end": 465,
+              "pdf_pages": [],
+              "supporting_passage": "1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered"
+            },
+            "target_document_id": "sc-7e4e483983b04ca5",
+            "target_title": "Maula Bux vs Union Of India",
+            "filter_allowed": false,
+            "filter_block_reason": "document_type_mismatch (judgment != statutory_extract)"
+          },
+          {
+            "path_nodes": [
+              "doc:statute-contract-extract",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-26aa2adfaf277f30"
+            ],
+            "path_relations": [
+              "DEFINED_IN",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "statute-contract-extract",
+              "offset_start": 11839,
+              "offset_end": 12148,
+              "pdf_pages": [
+                31
+              ],
+              "supporting_passage": "second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach,"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2957,
+              "offset_end": 3249,
+              "pdf_pages": [],
+              "supporting_passage": "Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport"
+            },
+            "target_document_id": "sc-26aa2adfaf277f30",
+            "target_title": "Maula Bux vs Union Of India (Uoi)",
+            "filter_allowed": false,
+            "filter_block_reason": "document_type_mismatch (judgment != statutory_extract)"
+          }
+        ],
+        "blocked_by_filter_paths": [
+          {
+            "path_nodes": [
+              "doc:statute-contract-extract",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-796c056cd27c4167"
+            ],
+            "path_relations": [
+              "DEFINED_IN",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "statute-contract-extract",
+              "offset_start": 11839,
+              "offset_end": 12148,
+              "pdf_pages": [
+                31
+              ],
+              "supporting_passage": "second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach,"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-796c056cd27c4167",
+              "offset_start": 2736,
+              "offset_end": 3033,
+              "pdf_pages": [],
+              "supporting_passage": "property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited"
+            },
+            "target_document_id": "sc-796c056cd27c4167",
+            "target_title": "Fateh Chand vs Balkishan Das",
+            "filter_allowed": false,
+            "filter_block_reason": "document_type_mismatch (judgment != statutory_extract)"
+          },
+          {
+            "path_nodes": [
+              "doc:statute-contract-extract",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-2438a5933b0f5db1"
+            ],
+            "path_relations": [
+              "DEFINED_IN",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "statute-contract-extract",
+              "offset_start": 11839,
+              "offset_end": 12148,
+              "pdf_pages": [
+                31
+              ],
+              "supporting_passage": "second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach,"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48427,
+              "offset_end": 48725,
+              "pdf_pages": [],
+              "supporting_passage": "be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract."
+            },
+            "target_document_id": "sc-2438a5933b0f5db1",
+            "target_title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "filter_allowed": false,
+            "filter_block_reason": "document_type_mismatch (judgment != statutory_extract)"
+          },
+          {
+            "path_nodes": [
+              "doc:statute-contract-extract",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-7e4e483983b04ca5"
+            ],
+            "path_relations": [
+              "DEFINED_IN",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "statute-contract-extract",
+              "offset_start": 11839,
+              "offset_end": 12148,
+              "pdf_pages": [
+                31
+              ],
+              "supporting_passage": "second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach,"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-7e4e483983b04ca5",
+              "offset_start": 170,
+              "offset_end": 465,
+              "pdf_pages": [],
+              "supporting_passage": "1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered"
+            },
+            "target_document_id": "sc-7e4e483983b04ca5",
+            "target_title": "Maula Bux vs Union Of India",
+            "filter_allowed": false,
+            "filter_block_reason": "document_type_mismatch (judgment != statutory_extract)"
+          },
+          {
+            "path_nodes": [
+              "doc:statute-contract-extract",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-26aa2adfaf277f30"
+            ],
+            "path_relations": [
+              "DEFINED_IN",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "statute-contract-extract",
+              "offset_start": 11839,
+              "offset_end": 12148,
+              "pdf_pages": [
+                31
+              ],
+              "supporting_passage": "second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach,"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2957,
+              "offset_end": 3249,
+              "pdf_pages": [],
+              "supporting_passage": "Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport"
+            },
+            "target_document_id": "sc-26aa2adfaf277f30",
+            "target_title": "Maula Bux vs Union Of India (Uoi)",
+            "filter_allowed": false,
+            "filter_block_reason": "document_type_mismatch (judgment != statutory_extract)"
+          }
+        ],
+        "unsuccessful_attempts": []
+      },
+      "graph_off_top5": [
+        {
+          "rank": 1,
+          "document_id": "statute-contract-extract",
+          "chunk_id": "statute-contract-extract::c0014",
+          "score": 0.032266
+        },
+        {
+          "rank": 2,
+          "document_id": "statute-contract-extract",
+          "chunk_id": "statute-contract-extract::c0010",
+          "score": 0.031754
+        },
+        {
+          "rank": 3,
+          "document_id": "statute-contract-extract",
+          "chunk_id": "statute-contract-extract::c0003",
+          "score": 0.031545
+        },
+        {
+          "rank": 4,
+          "document_id": "statute-contract-extract",
+          "chunk_id": "statute-contract-extract::c0002",
+          "score": 0.031514
+        },
+        {
+          "rank": 5,
+          "document_id": "statute-contract-extract",
+          "chunk_id": "statute-contract-extract::c0009",
+          "score": 0.030159
+        }
+      ],
+      "graph_on_top5": [
+        {
+          "rank": 1,
+          "document_id": "statute-contract-extract",
+          "chunk_id": "statute-contract-extract::c0014",
+          "base_score": 0.032266,
+          "graph_boost": 0.0,
+          "graph_reason": null,
+          "score": 0.032266
+        },
+        {
+          "rank": 2,
+          "document_id": "statute-contract-extract",
+          "chunk_id": "statute-contract-extract::c0010",
+          "base_score": 0.031754,
+          "graph_boost": 0.0,
+          "graph_reason": null,
+          "score": 0.031754
+        },
+        {
+          "rank": 3,
+          "document_id": "statute-contract-extract",
+          "chunk_id": "statute-contract-extract::c0003",
+          "base_score": 0.031545,
+          "graph_boost": 0.0,
+          "graph_reason": null,
+          "score": 0.031545
+        },
+        {
+          "rank": 4,
+          "document_id": "statute-contract-extract",
+          "chunk_id": "statute-contract-extract::c0002",
+          "base_score": 0.031514,
+          "graph_boost": 0.0,
+          "graph_reason": null,
+          "score": 0.031514
+        },
+        {
+          "rank": 5,
+          "document_id": "statute-contract-extract",
+          "chunk_id": "statute-contract-extract::c0009",
+          "base_score": 0.030159,
+          "graph_boost": 0.0,
+          "graph_reason": null,
+          "score": 0.030159
+        }
+      ],
+      "answer_graph_off": {
+        "query": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "B is entitled to claim compensation for the damage which he has sustained through the non-fulfilment of the contract. [CHAPTER VII.—SALES OF GOODS.] Rep.by the Indian Sale of Goods Act, 1930 (3 of 1930), s. [1] B is entitled to recover from A such compensation, not exceeding Rs. [2] Explanation.—A person who enters into a contract with Government does not necessarily thereby undertake any public duty, or promise to do an act in which the public are interested. [3] This is a stipulation by way of penalty.] 75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully rescinds a contract is entitled to compensation for any damage which he has sustained through the non-fulfilment of the contract. [1] CHAPTER VI OF THE CONSEQUENCES OF BREACH OF CONTRACT 73.Compensation for loss or damage caused by breach of contract.—When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it. [4]",
+        "sentences": [
+          {
+            "text": "B is entitled to claim compensation for the damage which he has sustained through the non-fulfilment of the contract. [CHAPTER VII.—SALES OF GOODS.] Rep.by the Indian Sale of Goods Act, 1930 (3 of 1930), s.",
+            "citation_id": 1,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0018",
+            "offset_start": 15999,
+            "offset_end": 16207,
+            "pdf_pages": [
+              32
+            ],
+            "stance": "supporting",
+            "query_coverage": 0.286
+          },
+          {
+            "text": "B is entitled to recover from A such compensation, not exceeding Rs.",
+            "citation_id": 2,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0015",
+            "offset_start": 13392,
+            "offset_end": 13461,
+            "pdf_pages": [
+              31
+            ],
+            "stance": "nuanced_both",
+            "query_coverage": 0.071
+          },
+          {
+            "text": "Explanation.—A person who enters into a contract with Government does not necessarily thereby undertake any public duty, or promise to do an act in which the public are interested.",
+            "citation_id": 3,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0014",
+            "offset_start": 13069,
+            "offset_end": 13250,
+            "pdf_pages": [
+              31
+            ],
+            "stance": "contextual",
+            "query_coverage": 0.143
+          },
+          {
+            "text": "This is a stipulation by way of penalty.] 75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully rescinds a contract is entitled to compensation for any damage which he has sustained through the non-fulfilment of the contract.",
+            "citation_id": 1,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0018",
+            "offset_start": 15401,
+            "offset_end": 15667,
+            "pdf_pages": [
+              32
+            ],
+            "stance": "supporting",
+            "query_coverage": 0.214
+          },
+          {
+            "text": "CHAPTER VI OF THE CONSEQUENCES OF BREACH OF CONTRACT 73.Compensation for loss or damage caused by breach of contract.—When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it.",
+            "citation_id": 4,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0002",
+            "offset_start": 1941,
+            "offset_end": 2433,
+            "pdf_pages": [
+              29
+            ],
+            "stance": "supporting",
+            "query_coverage": 0.214
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "statute-contract-extract::c0018",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "court": null,
+            "decision_date": null,
+            "document_type": "statutory_extract",
+            "offset_start": 15999,
+            "offset_end": 16207,
+            "original_pdf": "data/raw_pdfs/statute-contract_source_en.pdf",
+            "pdf_pages": [
+              32
+            ],
+            "passage_rank": 6
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "statute-contract-extract::c0015",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "court": null,
+            "decision_date": null,
+            "document_type": "statutory_extract",
+            "offset_start": 13392,
+            "offset_end": 13461,
+            "original_pdf": "data/raw_pdfs/statute-contract_source_en.pdf",
+            "pdf_pages": [
+              31
+            ],
+            "passage_rank": 7
+          },
+          {
+            "citation_id": 3,
+            "chunk_id": "statute-contract-extract::c0014",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "court": null,
+            "decision_date": null,
+            "document_type": "statutory_extract",
+            "offset_start": 13069,
+            "offset_end": 13250,
+            "original_pdf": "data/raw_pdfs/statute-contract_source_en.pdf",
+            "pdf_pages": [
+              31
+            ],
+            "passage_rank": 1
+          },
+          {
+            "citation_id": 4,
+            "chunk_id": "statute-contract-extract::c0002",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "court": null,
+            "decision_date": null,
+            "document_type": "statutory_extract",
+            "offset_start": 1941,
+            "offset_end": 2433,
+            "original_pdf": "data/raw_pdfs/statute-contract_source_en.pdf",
+            "pdf_pages": [
+              29
+            ],
+            "passage_rank": 4
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.5,
+          "top_dense_score": 0.6578
+        }
+      },
+      "answer_graph_on": {
+        "query": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "B is entitled to claim compensation for the damage which he has sustained through the non-fulfilment of the contract. [CHAPTER VII.—SALES OF GOODS.] Rep.by the Indian Sale of Goods Act, 1930 (3 of 1930), s. [1] B is entitled to recover from A such compensation, not exceeding Rs. [2] Explanation.—A person who enters into a contract with Government does not necessarily thereby undertake any public duty, or promise to do an act in which the public are interested. [3] This is a stipulation by way of penalty.] 75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully rescinds a contract is entitled to compensation for any damage which he has sustained through the non-fulfilment of the contract. [1] CHAPTER VI OF THE CONSEQUENCES OF BREACH OF CONTRACT 73.Compensation for loss or damage caused by breach of contract.—When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it. [4]",
+        "sentences": [
+          {
+            "text": "B is entitled to claim compensation for the damage which he has sustained through the non-fulfilment of the contract. [CHAPTER VII.—SALES OF GOODS.] Rep.by the Indian Sale of Goods Act, 1930 (3 of 1930), s.",
+            "citation_id": 1,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0018",
+            "offset_start": 15999,
+            "offset_end": 16207,
+            "pdf_pages": [
+              32
+            ],
+            "stance": "supporting",
+            "query_coverage": 0.286
+          },
+          {
+            "text": "B is entitled to recover from A such compensation, not exceeding Rs.",
+            "citation_id": 2,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0015",
+            "offset_start": 13392,
+            "offset_end": 13461,
+            "pdf_pages": [
+              31
+            ],
+            "stance": "nuanced_both",
+            "query_coverage": 0.071
+          },
+          {
+            "text": "Explanation.—A person who enters into a contract with Government does not necessarily thereby undertake any public duty, or promise to do an act in which the public are interested.",
+            "citation_id": 3,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0014",
+            "offset_start": 13069,
+            "offset_end": 13250,
+            "pdf_pages": [
+              31
+            ],
+            "stance": "contextual",
+            "query_coverage": 0.143
+          },
+          {
+            "text": "This is a stipulation by way of penalty.] 75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully rescinds a contract is entitled to compensation for any damage which he has sustained through the non-fulfilment of the contract.",
+            "citation_id": 1,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0018",
+            "offset_start": 15401,
+            "offset_end": 15667,
+            "pdf_pages": [
+              32
+            ],
+            "stance": "supporting",
+            "query_coverage": 0.214
+          },
+          {
+            "text": "CHAPTER VI OF THE CONSEQUENCES OF BREACH OF CONTRACT 73.Compensation for loss or damage caused by breach of contract.—When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it.",
+            "citation_id": 4,
+            "document_id": "statute-contract-extract",
+            "chunk_id": "statute-contract-extract::c0002",
+            "offset_start": 1941,
+            "offset_end": 2433,
+            "pdf_pages": [
+              29
+            ],
+            "stance": "supporting",
+            "query_coverage": 0.214
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "statute-contract-extract::c0018",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "court": null,
+            "decision_date": null,
+            "document_type": "statutory_extract",
+            "offset_start": 15999,
+            "offset_end": 16207,
+            "original_pdf": "data/raw_pdfs/statute-contract_source_en.pdf",
+            "pdf_pages": [
+              32
+            ],
+            "passage_rank": 6
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "statute-contract-extract::c0015",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "court": null,
+            "decision_date": null,
+            "document_type": "statutory_extract",
+            "offset_start": 13392,
+            "offset_end": 13461,
+            "original_pdf": "data/raw_pdfs/statute-contract_source_en.pdf",
+            "pdf_pages": [
+              31
+            ],
+            "passage_rank": 7
+          },
+          {
+            "citation_id": 3,
+            "chunk_id": "statute-contract-extract::c0014",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "court": null,
+            "decision_date": null,
+            "document_type": "statutory_extract",
+            "offset_start": 13069,
+            "offset_end": 13250,
+            "original_pdf": "data/raw_pdfs/statute-contract_source_en.pdf",
+            "pdf_pages": [
+              31
+            ],
+            "passage_rank": 1
+          },
+          {
+            "citation_id": 4,
+            "chunk_id": "statute-contract-extract::c0002",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "court": null,
+            "decision_date": null,
+            "document_type": "statutory_extract",
+            "offset_start": 1941,
+            "offset_end": 2433,
+            "original_pdf": "data/raw_pdfs/statute-contract_source_en.pdf",
+            "pdf_pages": [
+              29
+            ],
+            "passage_rank": 4
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.5,
+          "top_dense_score": 0.6578
+        }
+      },
+      "answer_changed": false
+    },
+    {
+      "query_id": "Q01",
+      "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": "2005-12-31",
+        "document_type": null
+      },
+      "graph_trace": {
+        "seed_document_ids": [
+          "sc-796c056cd27c4167",
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30"
+        ],
+        "query_provisions": [
+          "section 74"
+        ],
+        "examined_path_count": 18,
+        "allowed_path_count": 15,
+        "blocked_by_filter_count": 3,
+        "unsuccessful_attempt_count": 4,
+        "boosted_chunk_count": 20,
+        "examined_paths": [
+          {
+            "path_nodes": [
+              "doc:sc-796c056cd27c4167",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-2438a5933b0f5db1"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-796c056cd27c4167",
+              "offset_start": 2736,
+              "offset_end": 3033,
+              "pdf_pages": [],
+              "supporting_passage": "property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48427,
+              "offset_end": 48725,
+              "pdf_pages": [],
+              "supporting_passage": "be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract."
+            },
+            "target_document_id": "sc-2438a5933b0f5db1",
+            "target_title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-796c056cd27c4167",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-7e4e483983b04ca5"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-796c056cd27c4167",
+              "offset_start": 2736,
+              "offset_end": 3033,
+              "pdf_pages": [],
+              "supporting_passage": "property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-7e4e483983b04ca5",
+              "offset_start": 170,
+              "offset_end": 465,
+              "pdf_pages": [],
+              "supporting_passage": "1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered"
+            },
+            "target_document_id": "sc-7e4e483983b04ca5",
+            "target_title": "Maula Bux vs Union Of India",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-796c056cd27c4167",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-26aa2adfaf277f30"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-796c056cd27c4167",
+              "offset_start": 2736,
+              "offset_end": 3033,
+              "pdf_pages": [],
+              "supporting_passage": "property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2957,
+              "offset_end": 3249,
+              "pdf_pages": [],
+              "supporting_passage": "Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport"
+            },
+            "target_document_id": "sc-26aa2adfaf277f30",
+            "target_title": "Maula Bux vs Union Of India (Uoi)",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-796c056cd27c4167",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:statute-contract-extract"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "DEFINED_IN"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-796c056cd27c4167",
+              "offset_start": 2736,
+              "offset_end": 3033,
+              "pdf_pages": [],
+              "supporting_passage": "property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited"
+            },
+            "edge2_evidence": {
+              "source_document_id": "statute-contract-extract",
+              "offset_start": 11839,
+              "offset_end": 12148,
+              "pdf_pages": [
+                31
+              ],
+              "supporting_passage": "second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach,"
+            },
+            "target_document_id": "statute-contract-extract",
+            "target_title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "filter_allowed": false,
+            "filter_block_reason": "missing_court_metadata"
+          },
+          {
+            "path_nodes": [
+              "doc:sc-796c056cd27c4167",
+              "doc:sc-2438a5933b0f5db1"
+            ],
+            "path_relations": [
+              "CITES_CASE"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 56350,
+              "offset_end": 56647,
+              "pdf_pages": [],
+              "supporting_passage": "of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical"
+            },
+            "target_document_id": "sc-2438a5933b0f5db1",
+            "target_title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-796c056cd27c4167",
+              "doc:sc-7e4e483983b04ca5"
+            ],
+            "path_relations": [
+              "CITES_CASE"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-7e4e483983b04ca5",
+              "offset_start": 2407,
+              "offset_end": 2708,
+              "pdf_pages": [],
+              "supporting_passage": "paid to the party complaining of a breach of contract, the undertaking is in the nature of a penalty and, s. 74 applied thereto. [933 E- F] Fateh Chand v. Balkishan Dass, [1964] 1 S.C.R. 515, relied on. Contrary view in Natesa Aiyar v. Appavu Padayachi,\n\n(1913) LL.R. 38 Mad. 178, Singer Manufacturing"
+            },
+            "target_document_id": "sc-7e4e483983b04ca5",
+            "target_title": "Maula Bux vs Union Of India",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-796c056cd27c4167",
+              "doc:sc-26aa2adfaf277f30"
+            ],
+            "path_relations": [
+              "CITES_CASE"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 3061,
+              "offset_end": 3359,
+              "pdf_pages": [],
+              "supporting_passage": "amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that earnest money deposited by way of security"
+            },
+            "target_document_id": "sc-26aa2adfaf277f30",
+            "target_title": "Maula Bux vs Union Of India (Uoi)",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-2438a5933b0f5db1",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-796c056cd27c4167"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48427,
+              "offset_end": 48725,
+              "pdf_pages": [],
+              "supporting_passage": "be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract."
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-796c056cd27c4167",
+              "offset_start": 2736,
+              "offset_end": 3033,
+              "pdf_pages": [],
+              "supporting_passage": "property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited"
+            },
+            "target_document_id": "sc-796c056cd27c4167",
+            "target_title": "Fateh Chand vs Balkishan Das",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-2438a5933b0f5db1",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-7e4e483983b04ca5"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48427,
+              "offset_end": 48725,
+              "pdf_pages": [],
+              "supporting_passage": "be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract."
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-7e4e483983b04ca5",
+              "offset_start": 170,
+              "offset_end": 465,
+              "pdf_pages": [],
+              "supporting_passage": "1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586\n\nCITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss suffered"
+            },
+            "target_document_id": "sc-7e4e483983b04ca5",
+            "target_title": "Maula Bux vs Union Of India",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-2438a5933b0f5db1",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-26aa2adfaf277f30"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48427,
+              "offset_end": 48725,
+              "pdf_pages": [],
+              "supporting_passage": "be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract."
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2957,
+              "offset_end": 3249,
+              "pdf_pages": [],
+              "supporting_passage": "Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport"
+            },
+            "target_document_id": "sc-26aa2adfaf277f30",
+            "target_title": "Maula Bux vs Union Of India (Uoi)",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-2438a5933b0f5db1",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:statute-contract-extract"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "DEFINED_IN"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48427,
+              "offset_end": 48725,
+              "pdf_pages": [],
+              "supporting_passage": "be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract."
+            },
+            "edge2_evidence": {
+              "source_document_id": "statute-contract-extract",
+              "offset_start": 11839,
+              "offset_end": 12148,
+              "pdf_pages": [
+                31
+              ],
+              "supporting_passage": "second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach,"
+            },
+            "target_document_id": "statute-contract-extract",
+            "target_title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "filter_allowed": false,
+            "filter_block_reason": "missing_court_metadata"
+          },
+          {
+            "path_nodes": [
+              "doc:sc-2438a5933b0f5db1",
+              "doc:sc-796c056cd27c4167"
+            ],
+            "path_relations": [
+              "CITES_CASE"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 56350,
+              "offset_end": 56647,
+              "pdf_pages": [],
+              "supporting_passage": "of the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical"
+            },
+            "target_document_id": "sc-796c056cd27c4167",
+            "target_title": "Fateh Chand vs Balkishan Das",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-2438a5933b0f5db1",
+              "doc:sc-d49d61fc4803b680"
+            ],
+            "path_relations": [
+              "CITES_CASE"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 61,
+              "offset_end": 348,
+              "pdf_pages": [],
+              "supporting_passage": "Natural Gas Corporation Ltd.\n\nRESPONDENT: SAW Pipes Ltd.\n\nDATE OF JUDGMENT: 17/04/2003\n\nBENCH: M.B. SHAH & ARUN KUMAR.\n\nJUDGMENT:\n\nJ U D G M E N T Shah, J. COURT'S JURISDICTION UNDER SECTION 34 OF THE ARBITRATION AND CONCILIATION ACT, 1966 Before dealing with the issues involved in this"
+            },
+            "target_document_id": "sc-d49d61fc4803b680",
+            "target_title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-26aa2adfaf277f30",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-796c056cd27c4167"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2957,
+              "offset_end": 3249,
+              "pdf_pages": [],
+              "supporting_passage": "Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-796c056cd27c4167",
+              "offset_start": 2736,
+              "offset_end": 3033,
+              "pdf_pages": [],
+              "supporting_passage": "property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited"
+            },
+            "target_document_id": "sc-796c056cd27c4167",
+            "target_title": "Fateh Chand vs Balkishan Das",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-26aa2adfaf277f30",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:sc-2438a5933b0f5db1"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2957,
+              "offset_end": 3249,
+              "pdf_pages": [],
+              "supporting_passage": "Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48427,
+              "offset_end": 48725,
+              "pdf_pages": [],
+              "supporting_passage": "be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract."
+            },
+            "target_document_id": "sc-2438a5933b0f5db1",
+            "target_title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          }
+        ],
+        "blocked_by_filter_paths": [
+          {
+            "path_nodes": [
+              "doc:sc-796c056cd27c4167",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:statute-contract-extract"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "DEFINED_IN"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-796c056cd27c4167",
+              "offset_start": 2736,
+              "offset_end": 3033,
+              "pdf_pages": [],
+              "supporting_passage": "property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited"
+            },
+            "edge2_evidence": {
+              "source_document_id": "statute-contract-extract",
+              "offset_start": 11839,
+              "offset_end": 12148,
+              "pdf_pages": [
+                31
+              ],
+              "supporting_passage": "second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach,"
+            },
+            "target_document_id": "statute-contract-extract",
+            "target_title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "filter_allowed": false,
+            "filter_block_reason": "missing_court_metadata"
+          },
+          {
+            "path_nodes": [
+              "doc:sc-2438a5933b0f5db1",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:statute-contract-extract"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "DEFINED_IN"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 48427,
+              "offset_end": 48725,
+              "pdf_pages": [],
+              "supporting_passage": "be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract."
+            },
+            "edge2_evidence": {
+              "source_document_id": "statute-contract-extract",
+              "offset_start": 11839,
+              "offset_end": 12148,
+              "pdf_pages": [
+                31
+              ],
+              "supporting_passage": "second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach,"
+            },
+            "target_document_id": "statute-contract-extract",
+            "target_title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "filter_allowed": false,
+            "filter_block_reason": "missing_court_metadata"
+          },
+          {
+            "path_nodes": [
+              "doc:sc-26aa2adfaf277f30",
+              "provision:indian_contract_act_1872:section_74",
+              "doc:statute-contract-extract"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "DEFINED_IN"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-26aa2adfaf277f30",
+              "offset_start": 2957,
+              "offset_end": 3249,
+              "pdf_pages": [],
+              "supporting_passage": "Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport"
+            },
+            "edge2_evidence": {
+              "source_document_id": "statute-contract-extract",
+              "offset_start": 11839,
+              "offset_end": 12148,
+              "pdf_pages": [
+                31
+              ],
+              "supporting_passage": "second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach,"
+            },
+            "target_document_id": "statute-contract-extract",
+            "target_title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "filter_allowed": false,
+            "filter_block_reason": "missing_court_metadata"
+          }
+        ],
+        "unsuccessful_attempts": [
+          {
+            "seed_document_id": "sc-796c056cd27c4167",
+            "provision": "provision:unresolved_act:section_74",
+            "reason": "ambiguous_act_citation_not_bridged_to_statute"
+          },
+          {
+            "seed_document_id": "sc-2438a5933b0f5db1",
+            "provision": "provision:unresolved_act:section_7",
+            "reason": "ambiguous_act_citation_not_bridged_to_statute"
+          },
+          {
+            "seed_document_id": "sc-2438a5933b0f5db1",
+            "provision": "provision:unresolved_act:section_73",
+            "reason": "ambiguous_act_citation_not_bridged_to_statute"
+          },
+          {
+            "seed_document_id": "sc-26aa2adfaf277f30",
+            "provision": "provision:unresolved_act:section_74",
+            "reason": "ambiguous_act_citation_not_bridged_to_statute"
+          }
+        ]
+      },
+      "graph_off_top5": [
+        {
+          "rank": 1,
+          "document_id": "sc-796c056cd27c4167",
+          "chunk_id": "sc-796c056cd27c4167::c0023",
+          "score": 0.032018
+        },
+        {
+          "rank": 2,
+          "document_id": "sc-2438a5933b0f5db1",
+          "chunk_id": "sc-2438a5933b0f5db1::c0056",
+          "score": 0.031778
+        },
+        {
+          "rank": 3,
+          "document_id": "sc-26aa2adfaf277f30",
+          "chunk_id": "sc-26aa2adfaf277f30::c0008",
+          "score": 0.031498
+        },
+        {
+          "rank": 4,
+          "document_id": "sc-796c056cd27c4167",
+          "chunk_id": "sc-796c056cd27c4167::c0025",
+          "score": 0.030798
+        },
+        {
+          "rank": 5,
+          "document_id": "sc-796c056cd27c4167",
+          "chunk_id": "sc-796c056cd27c4167::c0022",
+          "score": 0.030622
+        }
+      ],
+      "graph_on_top5": [
+        {
+          "rank": 1,
+          "document_id": "sc-796c056cd27c4167",
+          "chunk_id": "sc-796c056cd27c4167::c0023",
+          "base_score": 0.032018,
+          "graph_boost": 0.008,
+          "graph_reason": "graph_linked_provision:Section 74",
+          "score": 0.040018
+        },
+        {
+          "rank": 2,
+          "document_id": "sc-2438a5933b0f5db1",
+          "chunk_id": "sc-2438a5933b0f5db1::c0056",
+          "base_score": 0.031778,
+          "graph_boost": 0.008,
+          "graph_reason": "graph_linked_provision:Section 74",
+          "score": 0.039778
+        },
+        {
+          "rank": 3,
+          "document_id": "sc-26aa2adfaf277f30",
+          "chunk_id": "sc-26aa2adfaf277f30::c0008",
+          "base_score": 0.031498,
+          "graph_boost": 0.008,
+          "graph_reason": "graph_linked_provision:Section 74",
+          "score": 0.039498
+        },
+        {
+          "rank": 4,
+          "document_id": "sc-796c056cd27c4167",
+          "chunk_id": "sc-796c056cd27c4167::c0025",
+          "base_score": 0.030798,
+          "graph_boost": 0.008,
+          "graph_reason": "graph_linked_provision:Section 74",
+          "score": 0.038798
+        },
+        {
+          "rank": 5,
+          "document_id": "sc-796c056cd27c4167",
+          "chunk_id": "sc-796c056cd27c4167::c0022",
+          "base_score": 0.030622,
+          "graph_boost": 0.008,
+          "graph_reason": "graph_linked_provision:Section 74",
+          "score": 0.038622
+        }
+      ],
+      "answer_graph_off": {
+        "query": "What limit does Section 74 place on compensation for a contractual penalty?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for. [1] Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74. [1] 74 reasonable compensation not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved. [2] 74 reasonable compensation not exceeding the penalty stipulated for. [3] In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case. [3]",
+        "sentences": [
+          {
+            "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+            "citation_id": 1,
+            "document_id": "sc-26aa2adfaf277f30",
+            "chunk_id": "sc-26aa2adfaf277f30::c0008",
+            "offset_start": 7616,
+            "offset_end": 7778,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.571
+          },
+          {
+            "text": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+            "citation_id": 1,
+            "document_id": "sc-26aa2adfaf277f30",
+            "chunk_id": "sc-26aa2adfaf277f30::c0008",
+            "offset_start": 8669,
+            "offset_end": 8799,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.571
+          },
+          {
+            "text": "74 reasonable compensation not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved.",
+            "citation_id": 2,
+            "document_id": "sc-7e4e483983b04ca5",
+            "chunk_id": "sc-7e4e483983b04ca5::c0010",
+            "offset_start": 11674,
+            "offset_end": 11991,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.571
+          },
+          {
+            "text": "74 reasonable compensation not exceeding the penalty stipulated for.",
+            "citation_id": 3,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0056",
+            "offset_start": 60242,
+            "offset_end": 60310,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.429
+          },
+          {
+            "text": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case.",
+            "citation_id": 3,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0056",
+            "offset_start": 60311,
+            "offset_end": 60509,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.429
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "sc-26aa2adfaf277f30::c0008",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "court": "Supreme Court of India",
+            "decision_date": "1969-08-19",
+            "document_type": "judgment",
+            "offset_start": 7616,
+            "offset_end": 7778,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 3
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "sc-7e4e483983b04ca5::c0010",
+            "document_id": "sc-7e4e483983b04ca5",
+            "title": "Maula Bux vs Union Of India",
+            "court": "Supreme Court of India",
+            "decision_date": "1969-08-19",
+            "document_type": "judgment",
+            "offset_start": 11674,
+            "offset_end": 11991,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 6
+          },
+          {
+            "citation_id": 3,
+            "chunk_id": "sc-2438a5933b0f5db1::c0056",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "court": "Supreme Court of India",
+            "decision_date": "2003-04-17",
+            "document_type": "judgment",
+            "offset_start": 60242,
+            "offset_end": 60310,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 2
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.714,
+          "top_dense_score": 0.5986
+        }
+      },
+      "answer_graph_on": {
+        "query": "What limit does Section 74 place on compensation for a contractual penalty?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for. [1] Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74. [1] 74 reasonable compensation not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved. [2] 74 reasonable compensation not exceeding the penalty stipulated for. [3] In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case. [3]",
+        "sentences": [
+          {
+            "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+            "citation_id": 1,
+            "document_id": "sc-26aa2adfaf277f30",
+            "chunk_id": "sc-26aa2adfaf277f30::c0008",
+            "offset_start": 7616,
+            "offset_end": 7778,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.571
+          },
+          {
+            "text": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+            "citation_id": 1,
+            "document_id": "sc-26aa2adfaf277f30",
+            "chunk_id": "sc-26aa2adfaf277f30::c0008",
+            "offset_start": 8669,
+            "offset_end": 8799,
+            "pdf_pages": [],
+            "stance": "supporting",
+            "query_coverage": 0.571
+          },
+          {
+            "text": "74 reasonable compensation not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved.",
+            "citation_id": 2,
+            "document_id": "sc-7e4e483983b04ca5",
+            "chunk_id": "sc-7e4e483983b04ca5::c0010",
+            "offset_start": 11674,
+            "offset_end": 11991,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.571
+          },
+          {
+            "text": "74 reasonable compensation not exceeding the penalty stipulated for.",
+            "citation_id": 3,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0056",
+            "offset_start": 60242,
+            "offset_end": 60310,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.429
+          },
+          {
+            "text": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case.",
+            "citation_id": 3,
+            "document_id": "sc-2438a5933b0f5db1",
+            "chunk_id": "sc-2438a5933b0f5db1::c0056",
+            "offset_start": 60311,
+            "offset_end": 60509,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.429
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "sc-26aa2adfaf277f30::c0008",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "court": "Supreme Court of India",
+            "decision_date": "1969-08-19",
+            "document_type": "judgment",
+            "offset_start": 7616,
+            "offset_end": 7778,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 3
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "sc-7e4e483983b04ca5::c0010",
+            "document_id": "sc-7e4e483983b04ca5",
+            "title": "Maula Bux vs Union Of India",
+            "court": "Supreme Court of India",
+            "decision_date": "1969-08-19",
+            "document_type": "judgment",
+            "offset_start": 11674,
+            "offset_end": 11991,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 6
+          },
+          {
+            "citation_id": 3,
+            "chunk_id": "sc-2438a5933b0f5db1::c0056",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "court": "Supreme Court of India",
+            "decision_date": "2003-04-17",
+            "document_type": "judgment",
+            "offset_start": 60242,
+            "offset_end": 60310,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 2
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.714,
+          "top_dense_score": 0.5986
+        }
+      },
+      "answer_changed": false
+    },
+    {
+      "query_id": "Q06",
+      "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": null,
+        "document_type": null
+      },
+      "graph_trace": {
+        "seed_document_ids": [
+          "sc-abaf0e20b5b849c1",
+          "sc-2a0201a6338e4e2f"
+        ],
+        "query_provisions": [],
+        "examined_path_count": 13,
+        "allowed_path_count": 10,
+        "blocked_by_filter_count": 3,
+        "unsuccessful_attempt_count": 1,
+        "boosted_chunk_count": 13,
+        "examined_paths": [
+          {
+            "path_nodes": [
+              "doc:sc-abaf0e20b5b849c1",
+              "provision:arbitration_act_1996:section_11",
+              "doc:sc-2a0201a6338e4e2f"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-abaf0e20b5b849c1",
+              "offset_start": 290,
+              "offset_end": 585,
+              "pdf_pages": [],
+              "supporting_passage": "granted.\n\n1. The present Appeals raise two important issues for our consideration: (i) the period of limitation for filing an application under Section 11 of the Arbitration and Conciliation Act, 1996 (“the 1996 Act”); and (ii) whether the Court may refuse to make the reference under Section 11"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-2a0201a6338e4e2f",
+              "offset_start": 8408,
+              "offset_end": 8714,
+              "pdf_pages": [],
+              "supporting_passage": "judgment which distinguished SBP & Co. (supra) in a case in which an article 227 petition was held to be maintainable against an order rejecting a Section 11 application for appointment of an Arbitrator. He then referred to several judgments stating that the power under Article 227, though to be sparingly"
+            },
+            "target_document_id": "sc-2a0201a6338e4e2f",
+            "target_title": "M/S Deep Industries Ltd. vs Oil And Natural Gas Corporation Ltd.",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-abaf0e20b5b849c1",
+              "provision:arbitration_act_1996:section_8",
+              "doc:sc-2a0201a6338e4e2f"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-abaf0e20b5b849c1",
+              "offset_start": 5929,
+              "offset_end": 6229,
+              "pdf_pages": [],
+              "supporting_passage": "ensure that the arbitral proceedings are conducted in a time-bound manner. Various time lines have been provided in the 1996 Act such as: (i) Section 8 provides that an application for reference of disputes to arbitration, shall be filed not later than submitting the first statement on the substance"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-2a0201a6338e4e2f",
+              "offset_start": 9852,
+              "offset_end": 10145,
+              "pdf_pages": [],
+              "supporting_passage": "by law to hear appeals from original decrees of the Court passing the order, namely:- (a) refusing to refer the parties to arbitration under section 8; (b) granting or refusing to grant any measure under section 9; (c) setting aside or refusing to set aside an arbitral award under section 34."
+            },
+            "target_document_id": "sc-2a0201a6338e4e2f",
+            "target_title": "M/S Deep Industries Ltd. vs Oil And Natural Gas Corporation Ltd.",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-abaf0e20b5b849c1",
+              "provision:arbitration_act_1996:section_8",
+              "doc:statute-arbitration-extract"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "DEFINED_IN"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-abaf0e20b5b849c1",
+              "offset_start": 5929,
+              "offset_end": 6229,
+              "pdf_pages": [],
+              "supporting_passage": "ensure that the arbitral proceedings are conducted in a time-bound manner. Various time lines have been provided in the 1996 Act such as: (i) Section 8 provides that an application for reference of disputes to arbitration, shall be filed not later than submitting the first statement on the substance"
+            },
+            "edge2_evidence": {
+              "source_document_id": "statute-arbitration-extract",
+              "offset_start": 3462,
+              "offset_end": 3793,
+              "pdf_pages": [
+                10
+              ],
+              "supporting_passage": "agreement if the contract is in writing and the reference is such as to make that arbitration \nclause part of the contract. \n8. Power to refer parties to arbitration where there is an arbitration agreement.—1[(1) A \njudicial authority, before which an action is brought in a matter which is the subject of an arbitration \nagreement"
+            },
+            "target_document_id": "statute-arbitration-extract",
+            "target_title": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+            "filter_allowed": false,
+            "filter_block_reason": "missing_court_metadata"
+          },
+          {
+            "path_nodes": [
+              "doc:sc-abaf0e20b5b849c1",
+              "provision:arbitration_act_1996:section_37",
+              "doc:sc-2a0201a6338e4e2f"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-abaf0e20b5b849c1",
+              "offset_start": 8504,
+              "offset_end": 8796,
+              "pdf_pages": [],
+              "supporting_passage": "Division in High Courts, and Commercial Courts at the district level. Section 13 of the Commercial Courts Act provides that an appeal under Section 37 of the Arbitration Act, 1996 shall be filed before the Commercial Appellate Court or Commercial Appellate Division, as the case may be within"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-2a0201a6338e4e2f",
+              "offset_start": 3758,
+              "offset_end": 4058,
+              "pdf_pages": [],
+              "supporting_passage": "the City Civil Court, Ahmedabad on 31.05.2018 by which the learned Arbitrator’s order was upheld. Consequently, the first appeal filed under Section 37 was dismissed. At this stage, and which is the major bone of contention between the parties before us, a Special Civil Application being Application"
+            },
+            "target_document_id": "sc-2a0201a6338e4e2f",
+            "target_title": "M/S Deep Industries Ltd. vs Oil And Natural Gas Corporation Ltd.",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-abaf0e20b5b849c1",
+              "provision:arbitration_act_1940:section_20",
+              "doc:sc-2438a5933b0f5db1"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-abaf0e20b5b849c1",
+              "offset_start": 12863,
+              "offset_end": 13158,
+              "pdf_pages": [],
+              "supporting_passage": "disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-2438a5933b0f5db1",
+              "offset_start": 10083,
+              "offset_end": 10377,
+              "pdf_pages": [],
+              "supporting_passage": "on agreed terms under section 30.\n\n(4) The arbitral award shall state its date and the place of arbitration as determined in accordance with section 20 and the award shall be deemed to have been made at that place.\n\n(5) After the arbitral award is made, a signed copy shall be delivered to each"
+            },
+            "target_document_id": "sc-2438a5933b0f5db1",
+            "target_title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-abaf0e20b5b849c1",
+              "provision:arbitration_act_1940:section_20",
+              "doc:sc-d49d61fc4803b680"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-abaf0e20b5b849c1",
+              "offset_start": 12863,
+              "offset_end": 13158,
+              "pdf_pages": [],
+              "supporting_passage": "disputes is necessarily distinct from that of filing an application for appointment of an arbitrator. This position was recognized even under [Section 20] of the Arbitration Act 1940. Reference may be made to the judgment of this Court in C. Budhraja v. Chairman, Orissa Mining Corporation Ltd.4"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-d49d61fc4803b680",
+              "offset_start": 8848,
+              "offset_end": 9142,
+              "pdf_pages": [],
+              "supporting_passage": "when the contract came to an end. In all other respects the reply notice earlier sent stands.\" The respondent herein filed an application under Section 20 of the Arbitration Act, 1940 before the Hon'ble Subordinate Judge's Court Mavelikkara and in terms of a judgment and order dated\n\n30.6.1994"
+            },
+            "target_document_id": "sc-d49d61fc4803b680",
+            "target_title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-abaf0e20b5b849c1",
+              "provision:arbitration_act_1996:section_7",
+              "doc:statute-arbitration-extract"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "DEFINED_IN"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-abaf0e20b5b849c1",
+              "offset_start": 24329,
+              "offset_end": 24626,
+              "pdf_pages": [],
+              "supporting_passage": "Justice, or his designate, to 10 Section 11(9) of the 1996 Act. 11 (2005) 8 SCC 618.\n\ndecide whether there is an arbitration agreement in terms of Section 7, before exercising the default power for making the appointment of the arbitrator. The scope of power at the pre-reference stage would be as"
+            },
+            "edge2_evidence": {
+              "source_document_id": "statute-arbitration-extract",
+              "offset_start": 2268,
+              "offset_end": 2544,
+              "pdf_pages": [
+                9
+              ],
+              "supporting_passage": "parties, may arrange for administrative assistance \nby a suitable institution or person. \nCHAPTER II \nArbitration agreement \n7. Arbitration agreement.—(1) In this Part, “arbitration agreement” means an agreement by the \nparties to submit to arbitration all or certain disputes"
+            },
+            "target_document_id": "statute-arbitration-extract",
+            "target_title": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+            "filter_allowed": false,
+            "filter_block_reason": "missing_court_metadata"
+          },
+          {
+            "path_nodes": [
+              "doc:sc-abaf0e20b5b849c1",
+              "doc:sc-d49d61fc4803b680"
+            ],
+            "path_relations": [
+              "CITES_CASE"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-abaf0e20b5b849c1",
+              "offset_start": 120,
+              "offset_end": 405,
+              "pdf_pages": [],
+              "supporting_passage": "SLP (C) No. 1531-32/ 2021) BHARAT SANCHAR NIGAM LTD. & ANR....APPELLANTS Versus M/S NORTEL NETWORKS INDIA PVT. LTD....RESPONDENT J U D G M E N T\n\nINDU MALHOTRA, J. Leave granted.\n\n1. The present Appeals raise two important issues for our consideration: (i) the period of limitation for"
+            },
+            "target_document_id": "sc-d49d61fc4803b680",
+            "target_title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-2a0201a6338e4e2f",
+              "provision:arbitration_act_1996:section_37",
+              "doc:sc-abaf0e20b5b849c1"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2a0201a6338e4e2f",
+              "offset_start": 3758,
+              "offset_end": 4058,
+              "pdf_pages": [],
+              "supporting_passage": "the City Civil Court, Ahmedabad on 31.05.2018 by which the learned Arbitrator’s order was upheld. Consequently, the first appeal filed under Section 37 was dismissed. At this stage, and which is the major bone of contention between the parties before us, a Special Civil Application being Application"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-abaf0e20b5b849c1",
+              "offset_start": 8504,
+              "offset_end": 8796,
+              "pdf_pages": [],
+              "supporting_passage": "Division in High Courts, and Commercial Courts at the district level. Section 13 of the Commercial Courts Act provides that an appeal under Section 37 of the Arbitration Act, 1996 shall be filed before the Commercial Appellate Court or Commercial Appellate Division, as the case may be within"
+            },
+            "target_document_id": "sc-abaf0e20b5b849c1",
+            "target_title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-2a0201a6338e4e2f",
+              "provision:arbitration_act_1996:section_11",
+              "doc:sc-abaf0e20b5b849c1"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2a0201a6338e4e2f",
+              "offset_start": 8408,
+              "offset_end": 8714,
+              "pdf_pages": [],
+              "supporting_passage": "judgment which distinguished SBP & Co. (supra) in a case in which an article 227 petition was held to be maintainable against an order rejecting a Section 11 application for appointment of an Arbitrator. He then referred to several judgments stating that the power under Article 227, though to be sparingly"
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-abaf0e20b5b849c1",
+              "offset_start": 290,
+              "offset_end": 585,
+              "pdf_pages": [],
+              "supporting_passage": "granted.\n\n1. The present Appeals raise two important issues for our consideration: (i) the period of limitation for filing an application under Section 11 of the Arbitration and Conciliation Act, 1996 (“the 1996 Act”); and (ii) whether the Court may refuse to make the reference under Section 11"
+            },
+            "target_document_id": "sc-abaf0e20b5b849c1",
+            "target_title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-2a0201a6338e4e2f",
+              "provision:arbitration_act_1996:section_8",
+              "doc:sc-abaf0e20b5b849c1"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "CITES_PROVISION"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2a0201a6338e4e2f",
+              "offset_start": 9852,
+              "offset_end": 10145,
+              "pdf_pages": [],
+              "supporting_passage": "by law to hear appeals from original decrees of the Court passing the order, namely:- (a) refusing to refer the parties to arbitration under section 8; (b) granting or refusing to grant any measure under section 9; (c) setting aside or refusing to set aside an arbitral award under section 34."
+            },
+            "edge2_evidence": {
+              "source_document_id": "sc-abaf0e20b5b849c1",
+              "offset_start": 5929,
+              "offset_end": 6229,
+              "pdf_pages": [],
+              "supporting_passage": "ensure that the arbitral proceedings are conducted in a time-bound manner. Various time lines have been provided in the 1996 Act such as: (i) Section 8 provides that an application for reference of disputes to arbitration, shall be filed not later than submitting the first statement on the substance"
+            },
+            "target_document_id": "sc-abaf0e20b5b849c1",
+            "target_title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          },
+          {
+            "path_nodes": [
+              "doc:sc-2a0201a6338e4e2f",
+              "provision:arbitration_act_1996:section_8",
+              "doc:statute-arbitration-extract"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "DEFINED_IN"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2a0201a6338e4e2f",
+              "offset_start": 9852,
+              "offset_end": 10145,
+              "pdf_pages": [],
+              "supporting_passage": "by law to hear appeals from original decrees of the Court passing the order, namely:- (a) refusing to refer the parties to arbitration under section 8; (b) granting or refusing to grant any measure under section 9; (c) setting aside or refusing to set aside an arbitral award under section 34."
+            },
+            "edge2_evidence": {
+              "source_document_id": "statute-arbitration-extract",
+              "offset_start": 3462,
+              "offset_end": 3793,
+              "pdf_pages": [
+                10
+              ],
+              "supporting_passage": "agreement if the contract is in writing and the reference is such as to make that arbitration \nclause part of the contract. \n8. Power to refer parties to arbitration where there is an arbitration agreement.—1[(1) A \njudicial authority, before which an action is brought in a matter which is the subject of an arbitration \nagreement"
+            },
+            "target_document_id": "statute-arbitration-extract",
+            "target_title": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+            "filter_allowed": false,
+            "filter_block_reason": "missing_court_metadata"
+          },
+          {
+            "path_nodes": [
+              "doc:sc-2a0201a6338e4e2f",
+              "doc:sc-d49d61fc4803b680"
+            ],
+            "path_relations": [
+              "CITES_CASE"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2a0201a6338e4e2f",
+              "offset_start": 139,
+              "offset_end": 428,
+              "pdf_pages": [],
+              "supporting_passage": "(C) No. 22324/2018) M/S DEEP INDUSTRIES LIMITED Appellant(s) VERSUS OIL AND NATURAL GAS CORPORATION LIMITED & ANR. Respondent(s) J U D G M E N T\n\nR.F. Nariman, J. 1) Leave granted. 2) The present appeal raises important questions relating to the High Court’s exercise of jurisdiction under"
+            },
+            "target_document_id": "sc-d49d61fc4803b680",
+            "target_title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+            "filter_allowed": true,
+            "filter_block_reason": null
+          }
+        ],
+        "blocked_by_filter_paths": [
+          {
+            "path_nodes": [
+              "doc:sc-abaf0e20b5b849c1",
+              "provision:arbitration_act_1996:section_8",
+              "doc:statute-arbitration-extract"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "DEFINED_IN"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-abaf0e20b5b849c1",
+              "offset_start": 5929,
+              "offset_end": 6229,
+              "pdf_pages": [],
+              "supporting_passage": "ensure that the arbitral proceedings are conducted in a time-bound manner. Various time lines have been provided in the 1996 Act such as: (i) Section 8 provides that an application for reference of disputes to arbitration, shall be filed not later than submitting the first statement on the substance"
+            },
+            "edge2_evidence": {
+              "source_document_id": "statute-arbitration-extract",
+              "offset_start": 3462,
+              "offset_end": 3793,
+              "pdf_pages": [
+                10
+              ],
+              "supporting_passage": "agreement if the contract is in writing and the reference is such as to make that arbitration \nclause part of the contract. \n8. Power to refer parties to arbitration where there is an arbitration agreement.—1[(1) A \njudicial authority, before which an action is brought in a matter which is the subject of an arbitration \nagreement"
+            },
+            "target_document_id": "statute-arbitration-extract",
+            "target_title": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+            "filter_allowed": false,
+            "filter_block_reason": "missing_court_metadata"
+          },
+          {
+            "path_nodes": [
+              "doc:sc-abaf0e20b5b849c1",
+              "provision:arbitration_act_1996:section_7",
+              "doc:statute-arbitration-extract"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "DEFINED_IN"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-abaf0e20b5b849c1",
+              "offset_start": 24329,
+              "offset_end": 24626,
+              "pdf_pages": [],
+              "supporting_passage": "Justice, or his designate, to 10 Section 11(9) of the 1996 Act. 11 (2005) 8 SCC 618.\n\ndecide whether there is an arbitration agreement in terms of Section 7, before exercising the default power for making the appointment of the arbitrator. The scope of power at the pre-reference stage would be as"
+            },
+            "edge2_evidence": {
+              "source_document_id": "statute-arbitration-extract",
+              "offset_start": 2268,
+              "offset_end": 2544,
+              "pdf_pages": [
+                9
+              ],
+              "supporting_passage": "parties, may arrange for administrative assistance \nby a suitable institution or person. \nCHAPTER II \nArbitration agreement \n7. Arbitration agreement.—(1) In this Part, “arbitration agreement” means an agreement by the \nparties to submit to arbitration all or certain disputes"
+            },
+            "target_document_id": "statute-arbitration-extract",
+            "target_title": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+            "filter_allowed": false,
+            "filter_block_reason": "missing_court_metadata"
+          },
+          {
+            "path_nodes": [
+              "doc:sc-2a0201a6338e4e2f",
+              "provision:arbitration_act_1996:section_8",
+              "doc:statute-arbitration-extract"
+            ],
+            "path_relations": [
+              "CITES_PROVISION",
+              "DEFINED_IN"
+            ],
+            "edge1_evidence": {
+              "source_document_id": "sc-2a0201a6338e4e2f",
+              "offset_start": 9852,
+              "offset_end": 10145,
+              "pdf_pages": [],
+              "supporting_passage": "by law to hear appeals from original decrees of the Court passing the order, namely:- (a) refusing to refer the parties to arbitration under section 8; (b) granting or refusing to grant any measure under section 9; (c) setting aside or refusing to set aside an arbitral award under section 34."
+            },
+            "edge2_evidence": {
+              "source_document_id": "statute-arbitration-extract",
+              "offset_start": 3462,
+              "offset_end": 3793,
+              "pdf_pages": [
+                10
+              ],
+              "supporting_passage": "agreement if the contract is in writing and the reference is such as to make that arbitration \nclause part of the contract. \n8. Power to refer parties to arbitration where there is an arbitration agreement.—1[(1) A \njudicial authority, before which an action is brought in a matter which is the subject of an arbitration \nagreement"
+            },
+            "target_document_id": "statute-arbitration-extract",
+            "target_title": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+            "filter_allowed": false,
+            "filter_block_reason": "missing_court_metadata"
+          }
+        ],
+        "unsuccessful_attempts": [
+          {
+            "seed_document_id": "sc-abaf0e20b5b849c1",
+            "provision": "provision:unresolved_act:section_8",
+            "reason": "ambiguous_act_citation_not_bridged_to_statute"
+          }
+        ]
+      },
+      "graph_off_top5": [
+        {
+          "rank": 1,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "chunk_id": "sc-abaf0e20b5b849c1::c0054",
+          "score": 0.032018
+        },
+        {
+          "rank": 2,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "chunk_id": "sc-abaf0e20b5b849c1::c0004",
+          "score": 0.028577
+        },
+        {
+          "rank": 3,
+          "document_id": "sc-2a0201a6338e4e2f",
+          "chunk_id": "sc-2a0201a6338e4e2f::c0010",
+          "score": 0.027402
+        },
+        {
+          "rank": 4,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "chunk_id": "sc-abaf0e20b5b849c1::c0049",
+          "score": 0.027237
+        },
+        {
+          "rank": 5,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "chunk_id": "sc-abaf0e20b5b849c1::c0012",
+          "score": 0.02712
+        }
+      ],
+      "graph_on_top5": [
+        {
+          "rank": 1,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "chunk_id": "sc-abaf0e20b5b849c1::c0054",
+          "base_score": 0.032018,
+          "graph_boost": 0.008,
+          "graph_reason": "graph_linked_provision:Section 20",
+          "score": 0.040018
+        },
+        {
+          "rank": 2,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "chunk_id": "sc-abaf0e20b5b849c1::c0004",
+          "base_score": 0.028577,
+          "graph_boost": 0.008,
+          "graph_reason": "graph_linked_provision:Section 11",
+          "score": 0.036577
+        },
+        {
+          "rank": 3,
+          "document_id": "sc-2a0201a6338e4e2f",
+          "chunk_id": "sc-2a0201a6338e4e2f::c0010",
+          "base_score": 0.027402,
+          "graph_boost": 0.008,
+          "graph_reason": "graph_linked_provision:Section 37",
+          "score": 0.035402
+        },
+        {
+          "rank": 4,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "chunk_id": "sc-abaf0e20b5b849c1::c0012",
+          "base_score": 0.02712,
+          "graph_boost": 0.008,
+          "graph_reason": "graph_linked_provision:Section 20",
+          "score": 0.03512
+        },
+        {
+          "rank": 5,
+          "document_id": "sc-abaf0e20b5b849c1",
+          "chunk_id": "sc-abaf0e20b5b849c1::c0005",
+          "base_score": 0.026133,
+          "graph_boost": 0.008,
+          "graph_reason": "graph_linked_provision:Section 11",
+          "score": 0.034133
+        }
+      ],
+      "answer_graph_off": {
+        "query": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "The court at the referral stage can interfere only when it is manifest that the claims are ex facie time-barred and dead, or there is no subsisting dispute. [1] Even though limitation was a mixed question of fact and law, and is ordinarily to be decided by the arbitral tribunal, in cases where the invocation of the arbitration agreement is ex facie time barred, the Court must reject the request for appointment of an arbitrator. [2] Consequently, the notice invoking arbitration is ex facie time barred, and the disputes between the parties cannot be referred to arbitration in the facts of this case. [3] Section 9 of the Limitation Act makes it clear that: “where once the time has begun to run, no subsequent disability or inability to institute a suit or make an application stops it.” There must be a clear notice invoking arbitration setting out the “particular dispute” 21 (including claims / amounts) which must be received by the other party within a period of 3 years from the rejection of a final bill, failing which, the time bar would prevail. [3] In the present case, the notice invoking arbitration was issued 5 1⁄2 years after rejection of the claims on 04.08.2014. [3]",
+        "sentences": [
+          {
+            "text": "The court at the referral stage can interfere only when it is manifest that the claims are ex facie time-barred and dead, or there is no subsisting dispute.",
+            "citation_id": 1,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0049",
+            "offset_start": 48931,
+            "offset_end": 49087,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.6
+          },
+          {
+            "text": "Even though limitation was a mixed question of fact and law, and is ordinarily to be decided by the arbitral tribunal, in cases where the invocation of the arbitration agreement is ex facie time barred, the Court must reject the request for appointment of an arbitrator.",
+            "citation_id": 2,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0004",
+            "offset_start": 3709,
+            "offset_end": 3979,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.5
+          },
+          {
+            "text": "Consequently, the notice invoking arbitration is ex facie time barred, and the disputes between the parties cannot be referred to arbitration in the facts of this case.",
+            "citation_id": 3,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0054",
+            "offset_start": 54460,
+            "offset_end": 54628,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.5
+          },
+          {
+            "text": "Section 9 of the Limitation Act makes it clear that: “where once the time has begun to run, no subsequent disability or inability to institute a suit or make an application stops it.” There must be a clear notice invoking arbitration setting out the “particular dispute” 21 (including claims / amounts) which must be received by the other party within a period of 3 years from the rejection of a final bill, failing which, the time bar would prevail.",
+            "citation_id": 3,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0054",
+            "offset_start": 53888,
+            "offset_end": 54338,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.3
+          },
+          {
+            "text": "In the present case, the notice invoking arbitration was issued 5 1⁄2 years after rejection of the claims on 04.08.2014.",
+            "citation_id": 3,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0054",
+            "offset_start": 54339,
+            "offset_end": 54459,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.2
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0049",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "court": "Supreme Court of India",
+            "decision_date": "2021-03-10",
+            "document_type": "judgment",
+            "offset_start": 48931,
+            "offset_end": 49087,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 4
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0004",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "court": "Supreme Court of India",
+            "decision_date": "2021-03-10",
+            "document_type": "judgment",
+            "offset_start": 3709,
+            "offset_end": 3979,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 2
+          },
+          {
+            "citation_id": 3,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0054",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "court": "Supreme Court of India",
+            "decision_date": "2021-03-10",
+            "document_type": "judgment",
+            "offset_start": 54460,
+            "offset_end": 54628,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 1
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.7,
+          "top_dense_score": 0.6412
+        }
+      },
+      "answer_graph_on": {
+        "query": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+        "abstained": false,
+        "abstention_reason": null,
+        "sentence_count": 5,
+        "answer_text": "Consequently, the notice invoking arbitration is ex facie time barred, and the disputes between the parties cannot be referred to arbitration in the facts of this case. [1] Even though limitation was a mixed question of fact and law, and is ordinarily to be decided by the arbitral tribunal, in cases where the invocation of the arbitration agreement is ex facie time barred, the Court must reject the request for appointment of an arbitrator. [2] The present Appeals raise two important issues for our consideration: (i) the period of limitation for filing an application under Section 11 of the Arbitration and Conciliation Act, 1996 (“the 1996 Act”); and (ii) whether the Court may refuse to make the reference under Section 11 where the claims are ex facie time-barred? [3] Section 9 of the Limitation Act makes it clear that: “where once the time has begun to run, no subsequent disability or inability to institute a suit or make an application stops it.” There must be a clear notice invoking arbitration setting out the “particular dispute” 21 (including claims / amounts) which must be received by the other party within a period of 3 years from the rejection of a final bill, failing which, the time bar would prevail. [1] application under this provision, which is in consonance with the object of expeditious disposal of arbitration proceedings; (ii) In rare and exceptional cases, where the claims are ex facie timebarred, and it is manifest that there is no subsisting dispute, the Court may refuse to make the reference. [4]",
+        "sentences": [
+          {
+            "text": "Consequently, the notice invoking arbitration is ex facie time barred, and the disputes between the parties cannot be referred to arbitration in the facts of this case.",
+            "citation_id": 1,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0054",
+            "offset_start": 54460,
+            "offset_end": 54628,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.5
+          },
+          {
+            "text": "Even though limitation was a mixed question of fact and law, and is ordinarily to be decided by the arbitral tribunal, in cases where the invocation of the arbitration agreement is ex facie time barred, the Court must reject the request for appointment of an arbitrator.",
+            "citation_id": 2,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0004",
+            "offset_start": 3709,
+            "offset_end": 3979,
+            "pdf_pages": [],
+            "stance": "nuanced_both",
+            "query_coverage": 0.5
+          },
+          {
+            "text": "The present Appeals raise two important issues for our consideration: (i) the period of limitation for filing an application under Section 11 of the Arbitration and Conciliation Act, 1996 (“the 1996 Act”); and (ii) whether the Court may refuse to make the reference under Section 11 where the claims are ex facie time-barred?",
+            "citation_id": 3,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0000",
+            "offset_start": 303,
+            "offset_end": 628,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.6
+          },
+          {
+            "text": "Section 9 of the Limitation Act makes it clear that: “where once the time has begun to run, no subsequent disability or inability to institute a suit or make an application stops it.” There must be a clear notice invoking arbitration setting out the “particular dispute” 21 (including claims / amounts) which must be received by the other party within a period of 3 years from the rejection of a final bill, failing which, the time bar would prevail.",
+            "citation_id": 1,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0054",
+            "offset_start": 53888,
+            "offset_end": 54338,
+            "pdf_pages": [],
+            "stance": "contextual",
+            "query_coverage": 0.3
+          },
+          {
+            "text": "application under this provision, which is in consonance with the object of expeditious disposal of arbitration proceedings; (ii) In rare and exceptional cases, where the claims are ex facie timebarred, and it is manifest that there is no subsisting dispute, the Court may refuse to make the reference.",
+            "citation_id": 4,
+            "document_id": "sc-abaf0e20b5b849c1",
+            "chunk_id": "sc-abaf0e20b5b849c1::c0055",
+            "offset_start": 55336,
+            "offset_end": 55638,
+            "pdf_pages": [],
+            "stance": "limiting_or_opposing",
+            "query_coverage": 0.4
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": 1,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0054",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "court": "Supreme Court of India",
+            "decision_date": "2021-03-10",
+            "document_type": "judgment",
+            "offset_start": 54460,
+            "offset_end": 54628,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 1
+          },
+          {
+            "citation_id": 2,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0004",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "court": "Supreme Court of India",
+            "decision_date": "2021-03-10",
+            "document_type": "judgment",
+            "offset_start": 3709,
+            "offset_end": 3979,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 2
+          },
+          {
+            "citation_id": 3,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0000",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "court": "Supreme Court of India",
+            "decision_date": "2021-03-10",
+            "document_type": "judgment",
+            "offset_start": 303,
+            "offset_end": 628,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 6
+          },
+          {
+            "citation_id": 4,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0055",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "court": "Supreme Court of India",
+            "decision_date": "2021-03-10",
+            "document_type": "judgment",
+            "offset_start": 55336,
+            "offset_end": 55638,
+            "original_pdf": null,
+            "pdf_pages": [],
+            "passage_rank": 8
+          }
+        ],
+        "has_supporting_evidence": true,
+        "has_limiting_or_opposing_evidence": true,
+        "evidence_summary": {
+          "max_passage_query_coverage": 0.6,
+          "top_dense_score": 0.6412
+        }
+      },
+      "answer_changed": true
+    }
+  ]
+}
